@@ -3,3 +3,8 @@
   * [Quickstart](https://github.com/Stefanius67/Formgenerator/wiki/Quickstart)
     * [Designing the form](https://github.com/Stefanius67/Formgenerator/wiki/Quickstart#chapter-1)
     * [Connecting the form with Data](https://github.com/Stefanius67/Formgenerator/wiki/Quickstart#chapter-2)
+  * [Class Hierarchy](https://github.com/Stefanius67/Formgenerator/wiki/Classhierarchy)
+    * [Form Elements](https://github.com/Stefanius67/Formgenerator/wiki/Classhierarchy)
+      * [Structural Elements](https://github.com/Stefanius67/Formgenerator/wiki/Classhierarchy)
+      * [Static Elements](https://github.com/Stefanius67/Formgenerator/wiki/Classhierarchy)
+      * [Input Elements](https://github.com/Stefanius67/Formgenerator/wiki/Classhierarchy)
