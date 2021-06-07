@@ -89,7 +89,7 @@ $oFG->setTarget('_blank');
 ### 1.2. Basic structure of the Form 
 Let's take a look at our example form and then break it down into its basic structure:
 
-<img src="QuickStartStructure.png" alt="QuickStartStructure"/>
+<img src="https://raw.githubusercontent.com/Stefanius67/Formgenerator/main/doc/QuickStartStructure.png" alt="QuickStartStructure"/>
 
 ...and now let us build this structur with the appropriate objects:
 
