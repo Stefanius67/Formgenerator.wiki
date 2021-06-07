@@ -38,3 +38,18 @@ The package is structured with the following class hierarchy:
     <area target="" alt="FormFlags" title="FormFlags" href="#FormFlags" coords="374,180,522,204" shape="rect">
     <area target="" alt="XMLHelper" title="XMLHelper" href="#XMLHelper" coords="374,212,522,235" shape="rect">
 </map>
+
+### The Formelements
+
+#### FormElementInterface <a name="FormElementInterface"/>
+This is the basic interface on which all available elements are based.
+
+#### FormElement <a name="FormElement"/>
+The abstract class contains all methods that are needed by each of the available 
+elements.
+
+#### FormCollection <a name="FormCollection"/>
+This abstract class ist the base for all structural elements and can hold any count 
+of child elements of any element class to arrange the form elements in cols, fieldsets 
+and lines. The FormGenerator class itself is also a collection element since it is 
+the starting point for each form.
