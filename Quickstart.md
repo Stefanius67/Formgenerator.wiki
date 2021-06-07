@@ -319,12 +319,12 @@ layout of the website.
 
 Using the MSO-Theme stylesheet the result of this quick start looks as follows:
 
-<img src="QuickStartMSO.png" alt="QuickStartMSO"/>
+<img src="https://raw.githubusercontent.com/Stefanius67/Formgenerator/main/doc/QuickStartMSO.png" alt="QuickStartMSO"/>
 
 by only changing the stylesheet (... and some values in the configuration) the result
 changes to:
 
-<img src="QuickStartSKien.png" alt="QuickStartSKien"/>
+<img src="https://raw.githubusercontent.com/Stefanius67/Formgenerator/main/doc/QuickStartSKien.png" alt="QuickStartSKien"/>
 
 <a name="chapter-2"></a>
 ## 2. Connecting the form with Data
