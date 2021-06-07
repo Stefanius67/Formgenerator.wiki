@@ -1,6 +1,9 @@
 The package is structured with the following class hierarchy:
 
-<img src="https://raw.githubusercontent.com/Stefanius67/Formgenerator/main/doc/Formgenerator.svg" alt="Formgenerator" usemap="#Formgenerator-map"/>
+<p style="position: relative;">
+    <a style="border: 1px solid red; position: absolute; top: 1%; left: 2%; width: 20%; height: 5%" href="#FormElementInterface">test</a>
+    <img style="position: absolute;" src="https://raw.githubusercontent.com/Stefanius67/Formgenerator/main/doc/Formgenerator.svg" alt="Formgenerator"/>
+</p>
 
 <map name="Formgenerator-map">
     <area target="" alt="FormElementInterface" title="FormElementInterface" href="#FormElementInterface" coords="25,54,177,82" shape="rect">
