@@ -1,5 +1,3 @@
-# Overview
-
 This package can be used to create complex input forms. Multiple input fields can be arranged in rows or in several columns.
 
 In addition to the 'usual' form elements, the package contains an element for entering color values and a range element to which a label can be assigned, in which the current selection of the slider is automatically displayed.
