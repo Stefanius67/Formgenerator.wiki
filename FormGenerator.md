@@ -15,7 +15,7 @@ Before doing the formdefinition, some minimum prerequisites have to be fulfilled
         <th>Description</th>
     </tr>
     <tr>
-        <td>__construct() : mixed</td>
+        <td><a href="#__construct">__construct()</a> : mixed</td>
         <td>Create a FormGenerator.</td>
     </tr>
     <tr>
@@ -115,4 +115,15 @@ Before doing the formdefinition, some minimum prerequisites have to be fulfilled
         <td>Set the target</td>
     </tr>
 </tbody></table>
+
+### __construct()
+Create a FormGenerator.
+```php
+public __construct(FormDataInterface $oData[, string $strID = 'FormGenerator' ]) : mixed
+```
+#### Parameters
+
+`$oData : FormDataInterface`
+
+`$strID : string = 'FormGenerator'`
 
