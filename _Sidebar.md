@@ -5,7 +5,7 @@
     * [Connecting the form with Data](https://github.com/Stefanius67/Formgenerator/wiki/Quickstart#chapter-2)
   * [Class Hierarchy](https://github.com/Stefanius67/Formgenerator/wiki/Classhierarchy)
     * [Form Elements](https://github.com/Stefanius67/Formgenerator/wiki/The-Formelements)
-      * [Structural Elements](https://github.com/Stefanius67/Formgenerator/wiki/The-Formelements#Collections)
+      * [Collections](https://github.com/Stefanius67/Formgenerator/wiki/The-Formelements#Collections)
         * [FormGenerator](https://github.com/Stefanius67/Formgenerator/wiki/FormGenerator)
           * [XMLForm](https://github.com/Stefanius67/Formgenerator/wiki/XMLForm)
         * [FormDiv](https://github.com/Stefanius67/Formgenerator/wiki/FormDiv)
