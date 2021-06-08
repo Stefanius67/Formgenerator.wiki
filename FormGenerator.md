@@ -116,6 +116,8 @@ Before doing the formdefinition, some minimum prerequisites have to be fulfilled
     </tr>
 </tbody></table>
 
+***
+
 ### __construct()
 Create a FormGenerator.
 ```php
