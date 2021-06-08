@@ -19,99 +19,99 @@ Before doing the formdefinition, some minimum prerequisites have to be fulfilled
         <td>Create a FormGenerator.</td>
     </tr>
     <tr>
-        <td>add() : FormElementInterface</td>
+        <td><a href="#add">add()</a> : FormElementInterface</td>
         <td>Add a child to this element.</td>
     </tr>
     <tr>
-        <td>addAttribute() : void</td>
+        <td><a href="#addAttribute">addAttribute()</a> : void</td>
         <td>Add any attribute.</td>
     </tr>
     <tr>
-        <td>addClass() : void</td>
+        <td><a href="#addClass">addClass()</a> : void</td>
         <td>Add additional class to element.</td>
     </tr>
     <tr>
-        <td>addDiv() : FormDiv</td>
+        <td><a href="#addDiv">addDiv()</a> : FormDiv</td>
         <td>Add a new div as child.</td>
     </tr>
     <tr>
-        <td>addFieldSet() : FormFieldSet</td>
+        <td><a href="#addFieldSet">addFieldSet()</a> : FormFieldSet</td>
         <td>Add a new fieldset to the element.</td>
     </tr>
     <tr>
-        <td>addLine() : FormLine</td>
+        <td><a href="#addLine">addLine()</a> : FormLine</td>
         <td>Add new line to this fieldset</td>
     </tr>
     <tr>
-        <td>addStyle() : void</td>
+        <td><a href="#addStyle">addStyle()</a> : void</td>
         <td>Add any style.</td>
     </tr>
     <tr>
-        <td>adjustColHeight() : void</td>
+        <td><a href="#adjustColHeight">adjustColHeight()</a> : void</td>
         <td>Adjust the height of the two specified columns.</td>
     </tr>
     <tr>
-        <td>getConfig() : ConfigInterface</td>
+        <td><a href="#getConfig">getConfig()</a> : ConfigInterface</td>
         <td></td>
     </tr>
     <tr>
-        <td>getData() : FormDataInterface</td>
+        <td><a href="#getData">getData()</a> : FormDataInterface</td>
         <td></td>
     </tr>
     <tr>
-        <td>getDebugMode() : bool</td>
+        <td><a href="#getDebugMode">getDebugMode()</a> : bool</td>
         <td>Get state of the debug mode.</td>
     </tr>
     <tr>
-        <td>getForm() : string</td>
+        <td><a href="#getForm">getForm()</a> : string</td>
         <td>Create HTML for defined form.</td>
     </tr>
     <tr>
-        <td>getScript() : string</td>
+        <td><a href="#getScript">getScript()</a> : string</td>
         <td>Build needed configuration for JS scripts.</td>
     </tr>
     <tr>
-        <td>getStyle() : string</td>
+        <td><a href="#getStyle">getStyle()</a> : string</td>
         <td>Build needed CSS styles.</td>
     </tr>
     <tr>
-        <td>setAction() : void</td>
+        <td><a href="#setAction">setAction()</a> : void</td>
         <td>Set the action executed when submit the form.</td>
     </tr>
     <tr>
-        <td>setClass() : void</td>
+        <td><a href="#setClass">setClass()</a> : void</td>
         <td>Set the CSS class of the element.</td>
     </tr>
     <tr>
-        <td>setColWidth() : void</td>
+        <td><a href="#setColWidth">setColWidth()</a> : void</td>
         <td>Set width for the cols included in this element.</td>
     </tr>
     <tr>
-        <td>setConfig() : void</td>
+        <td><a href="#setConfig">setConfig()</a> : void</td>
         <td></td>
     </tr>
     <tr>
-        <td>setData() : void</td>
+        <td><a href="#setData">setData()</a> : void</td>
         <td></td>
     </tr>
     <tr>
-        <td>setDebugMode() : void</td>
+        <td><a href="#setDebugMode">setDebugMode()</a> : void</td>
         <td>Sets the debug mode to output more information.</td>
     </tr>
     <tr>
-        <td>setFormWidth() : void</td>
+        <td><a href="#setFormWidth">setFormWidth()</a> : void</td>
         <td>Set explicit width of the form.</td>
     </tr>
     <tr>
-        <td>setID() : void</td>
+        <td><a href="#setID">setID()</a> : void</td>
         <td>Set ID for the element.</td>
     </tr>
     <tr>
-        <td>setReadOnly() : void</td>
+        <td><a href="#setReadOnly">setReadOnly()</a> : void</td>
         <td>Sets the whole form to readonly.</td>
     </tr>
     <tr>
-        <td>setTarget() : void</td>
+        <td><a href="#setTarget">setTarget()</a> : void</td>
         <td>Set the target</td>
     </tr>
 </tbody></table>
