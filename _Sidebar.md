@@ -3,5 +3,4 @@
   * [Quickstart](https://github.com/Stefanius67/Formgenerator/wiki/Quickstart)
     * [Designing the form](https://github.com/Stefanius67/Formgenerator/wiki/Quickstart#chapter-1)
     * [Connecting the form with Data](https://github.com/Stefanius67/Formgenerator/wiki/Quickstart#chapter-2)
-  * [Class Hierarchy abs](/classes/index.md)
-  * [Class Hierarchy rel](./classes/index.md)
+  * [Class Hierarchy rel](./classes/index)
