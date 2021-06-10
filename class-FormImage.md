@@ -1,4 +1,4 @@
-## FormImage
+<a name="formimage"></a>
 Full name:     **\SKien\Formgenerator\FormImage**    
 Parent class:    **[\SKien\Formgenerator\FormElement](./class-FormElement)**  
 

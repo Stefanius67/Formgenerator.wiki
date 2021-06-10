@@ -1,4 +1,4 @@
-## FormFloat
+<a name="formfloat"></a>
 Full name:     **\SKien\Formgenerator\FormFloat**    
 Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**  
 

@@ -1,4 +1,4 @@
-## FormButton
+<a name="formbutton"></a>
 Full name:     **\SKien\Formgenerator\FormButton**    
 Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**  
 

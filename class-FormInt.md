@@ -1,4 +1,4 @@
-## FormInt
+<a name="formint"></a>
 Full name:     **\SKien\Formgenerator\FormInt**    
 Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**  
 

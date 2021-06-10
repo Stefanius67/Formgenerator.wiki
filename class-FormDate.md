@@ -1,4 +1,4 @@
-## FormDate
+<a name="formdate"></a>
 Full name:     **\SKien\Formgenerator\FormDate**    
 Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**  
 

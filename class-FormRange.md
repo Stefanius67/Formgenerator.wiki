@@ -1,4 +1,4 @@
-## FormRange
+<a name="formrange"></a>
 Full name:     **\SKien\Formgenerator\FormRange**    
 Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**  
 

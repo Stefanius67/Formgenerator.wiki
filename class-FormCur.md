@@ -1,4 +1,4 @@
-## FormCur
+<a name="formcur"></a>
 Full name:     **\SKien\Formgenerator\FormCur**    
 Parent class:    **[\SKien\Formgenerator\FormFloat](./class-FormFloat)**  
 

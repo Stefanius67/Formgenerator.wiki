@@ -1,4 +1,4 @@
-## FormCheck
+<a name="formcheck"></a>
 Full name:     **\SKien\Formgenerator\FormCheck**    
 Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**  
 

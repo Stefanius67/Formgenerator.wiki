@@ -1,4 +1,4 @@
-## FormRadioGroup
+<a name="formradiogroup"></a>
 Full name:     **\SKien\Formgenerator\FormRadioGroup**    
 Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**  
 

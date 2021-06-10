@@ -1,4 +1,4 @@
-## FormCollection
+<a name="formcollection"></a>
 Full name:     **\SKien\Formgenerator\FormCollection**    
 Parent class:    **[\SKien\Formgenerator\FormElement](./class-FormElement)**  
 *This is an **abstract** class that cannot be instantiated directly*   

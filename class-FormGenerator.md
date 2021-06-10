@@ -1,4 +1,4 @@
-## FormGenerator
+<a name="formgenerator"></a>
 Full name:     **\SKien\Formgenerator\FormGenerator**    
 Parent class:    **[\SKien\Formgenerator\FormCollection](./class-FormCollection)**  
 

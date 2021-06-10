@@ -1,4 +1,4 @@
-## FormStatic
+<a name="formstatic"></a>
 Full name:     **\SKien\Formgenerator\FormStatic**    
 Parent class:    **[\SKien\Formgenerator\FormElement](./class-FormElement)**  
 

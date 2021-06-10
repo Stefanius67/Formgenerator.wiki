@@ -1,4 +1,4 @@
-## FormTime
+<a name="formtime"></a>
 Full name:     **\SKien\Formgenerator\FormTime**    
 Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**  
 

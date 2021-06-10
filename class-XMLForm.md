@@ -1,4 +1,4 @@
-## XMLForm
+<a name="xmlform"></a>
 Full name:     **\SKien\Formgenerator\XMLForm**    
 Parent class:    **[\SKien\Formgenerator\FormGenerator](./class-FormGenerator)**  
 

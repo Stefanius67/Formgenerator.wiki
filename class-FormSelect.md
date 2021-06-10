@@ -1,4 +1,4 @@
-## FormSelect
+<a name="formselect"></a>
 Full name:     **\SKien\Formgenerator\FormSelect**    
 Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**  
 

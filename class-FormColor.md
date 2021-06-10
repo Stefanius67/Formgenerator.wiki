@@ -1,4 +1,4 @@
-## FormColor
+<a name="formcolor"></a>
 Full name:     **\SKien\Formgenerator\FormColor**    
 Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**  
 
