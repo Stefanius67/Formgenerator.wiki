@@ -40,7 +40,7 @@ public ArrayFormData::__construct(array $aData, array $aSelectOptions = [])
 | `aSelectOptions` | **array** | associative array &#039;name&#039; =&gt; selectoptions-array |
 
 
-<div style="text-align: right"><a href="#arrayformdata">[go to top]</a></div>
+[[go to top]](#arrayformdata)
 
 ---
 
@@ -65,7 +65,7 @@ public AbstractFormData::getSelectOptions(string $strName) : array
 
 empty array, if no options for requested element available
 
-<div style="text-align: right"><a href="#arrayformdata">[go to top]</a></div>
+[[go to top]](#arrayformdata)
 
 ---
 ### getValue
@@ -86,7 +86,7 @@ public AbstractFormData::getValue(string $strName) : mixed
 
 empty string, if no value for requested element available
 
-<div style="text-align: right"><a href="#arrayformdata">[go to top]</a></div>
+[[go to top]](#arrayformdata)
 
 ---
 ### setSelectOptions
@@ -105,7 +105,7 @@ public AbstractFormData::setSelectOptions(string $strName, array $aOptions) : vo
 | `aOptions` | **array** | associative array of &#039;option&#039; =&gt; value |
 
 
-<div style="text-align: right"><a href="#arrayformdata">[go to top]</a></div>
+[[go to top]](#arrayformdata)
 
 ---
 ### setValue
@@ -124,7 +124,7 @@ public AbstractFormData::setValue(string $strName, mixed $value) : void
 | `value` | **mixed** | value to set |
 
 
-<div style="text-align: right"><a href="#arrayformdata">[go to top]</a></div>
+[[go to top]](#arrayformdata)
 
 ---
 

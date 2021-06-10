@@ -34,7 +34,7 @@ public NullFormData::__construct()
 
 
 
-<div style="text-align: right"><a href="#nullformdata">[go to top]</a></div>
+[[go to top]](#nullformdata)
 
 ---
 
@@ -59,7 +59,7 @@ public AbstractFormData::getSelectOptions(string $strName) : array
 
 empty array, if no options for requested element available
 
-<div style="text-align: right"><a href="#nullformdata">[go to top]</a></div>
+[[go to top]](#nullformdata)
 
 ---
 ### getValue
@@ -80,7 +80,7 @@ public AbstractFormData::getValue(string $strName) : mixed
 
 empty string, if no value for requested element available
 
-<div style="text-align: right"><a href="#nullformdata">[go to top]</a></div>
+[[go to top]](#nullformdata)
 
 ---
 ### setSelectOptions
@@ -99,7 +99,7 @@ public AbstractFormData::setSelectOptions(string $strName, array $aOptions) : vo
 | `aOptions` | **array** | associative array of &#039;option&#039; =&gt; value |
 
 
-<div style="text-align: right"><a href="#nullformdata">[go to top]</a></div>
+[[go to top]](#nullformdata)
 
 ---
 ### setValue
@@ -118,7 +118,7 @@ public AbstractFormData::setValue(string $strName, mixed $value) : void
 | `value` | **mixed** | value to set |
 
 
-<div style="text-align: right"><a href="#nullformdata">[go to top]</a></div>
+[[go to top]](#nullformdata)
 
 ---
 

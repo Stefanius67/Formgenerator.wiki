@@ -65,7 +65,7 @@ Set some values to default.
 | `strID` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### adjustColHeight
@@ -86,7 +86,7 @@ smaller columns is set to the height of the bigger one.
 | `strCol2` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### getConfig
@@ -102,7 +102,7 @@ public FormGenerator::getConfig() : \SKien\Config\ConfigInterface
 
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### getData
@@ -118,7 +118,7 @@ public FormGenerator::getData() : \SKien\Formgenerator\FormDataInterface
 
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### getDebugMode
@@ -134,7 +134,7 @@ public FormGenerator::getDebugMode() : bool
 
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### getForm
@@ -150,7 +150,7 @@ public FormGenerator::getForm() : string
 
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### getScript
@@ -167,7 +167,7 @@ public FormGenerator::getScript() : string
 
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### getStyle
@@ -184,7 +184,7 @@ public FormGenerator::getStyle() : string
 
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### setAction
@@ -202,7 +202,7 @@ If not changed here, <i><b>$_SERVER['QUERY_STRING']</b></i> is used.
 | `strAction` | **string** | (default = &#039;&#039;) |
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### setConfig
@@ -220,7 +220,7 @@ public FormGenerator::setConfig(\SKien\Config\ConfigInterface $oConfig) : void
 | `oConfig` | **\SKien\Config\ConfigInterface** |  |
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### setData
@@ -238,7 +238,7 @@ public FormGenerator::setData(\SKien\Formgenerator\FormDataInterface $oData) : v
 | `oData` | **\SKien\Formgenerator\FormDataInterface** |  |
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### setDebugMode
@@ -257,7 +257,7 @@ turn on the debug mode.
 | `bDebugMode` | **bool** |  |
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### setFormWidth
@@ -275,7 +275,7 @@ public FormGenerator::setFormWidth(int $iWidth) : void
 | `iWidth` | **int** | width (-1 for default) |
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### setImagePath
@@ -293,7 +293,7 @@ public FormGenerator::setImagePath(string $strPath) : void
 | `strPath` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### setReadOnly
@@ -312,7 +312,7 @@ with Close-Button
 | `bReadOnly` | **bool** |  |
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### setTarget
@@ -330,7 +330,7 @@ public FormGenerator::setTarget(string $strFormTarget) : void
 | `strFormTarget` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 
@@ -351,7 +351,7 @@ public FormElement::__construct(int $wFlags)
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### add
@@ -372,7 +372,7 @@ public FormCollection::add(\SKien\Formgenerator\FormElementInterface $oElement) 
 
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### addAttribute
@@ -391,7 +391,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### addClass
@@ -409,7 +409,7 @@ Class is added to the existing classname separated with a blank
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### addDiv
@@ -432,7 +432,7 @@ public FormCollection::addDiv(int $iWidth, int $iAlign = FormDiv::CLEAR, string 
 
 created div element
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### addFieldSet
@@ -455,7 +455,7 @@ public FormCollection::addFieldSet(string $strLegend, string $strID = '', int $i
 
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### addFlags
@@ -473,7 +473,7 @@ public FormElement::addFlags(int $wFlags) : void
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### addLine
@@ -494,7 +494,7 @@ public FormCollection::addLine(string $strLabel = '&nbsp;') : \SKien\Formgenerat
 
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### addStyle
@@ -513,7 +513,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### setClass
@@ -531,7 +531,7 @@ Any previously setting will be overwritten.
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### setColWidth
@@ -550,7 +550,7 @@ public FormCollection::setColWidth(array $aColWidth, string $strDim = '%') : voi
 | `strDim` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### setID
@@ -568,7 +568,7 @@ public FormElement::setID(string $strID) : void
 | `strID` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 ### setTitle
@@ -586,7 +586,7 @@ public FormElement::setTitle(string $strTitle) : void
 | `strTitle` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formgenerator">[go to top]</a></div>
+[[go to top]](#formgenerator)
 
 ---
 

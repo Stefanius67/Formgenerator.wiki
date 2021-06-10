@@ -45,7 +45,7 @@ public FormElement::__construct(int $wFlags)
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formelement">[go to top]</a></div>
+[[go to top]](#formelement)
 
 ---
 ### addAttribute
@@ -64,7 +64,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formelement">[go to top]</a></div>
+[[go to top]](#formelement)
 
 ---
 ### addClass
@@ -82,7 +82,7 @@ Class is added to the existing classname separated with a blank
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formelement">[go to top]</a></div>
+[[go to top]](#formelement)
 
 ---
 ### addFlags
@@ -100,7 +100,7 @@ public FormElement::addFlags(int $wFlags) : void
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formelement">[go to top]</a></div>
+[[go to top]](#formelement)
 
 ---
 ### addStyle
@@ -119,7 +119,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formelement">[go to top]</a></div>
+[[go to top]](#formelement)
 
 ---
 ### setClass
@@ -137,7 +137,7 @@ Any previously setting will be overwritten.
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formelement">[go to top]</a></div>
+[[go to top]](#formelement)
 
 ---
 ### setID
@@ -155,7 +155,7 @@ public FormElement::setID(string $strID) : void
 | `strID` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formelement">[go to top]</a></div>
+[[go to top]](#formelement)
 
 ---
 ### setTitle
@@ -173,7 +173,7 @@ public FormElement::setTitle(string $strTitle) : void
 | `strTitle` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formelement">[go to top]</a></div>
+[[go to top]](#formelement)
 
 ---
 

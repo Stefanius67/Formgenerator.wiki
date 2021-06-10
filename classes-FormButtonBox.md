@@ -70,7 +70,7 @@ public FormButtonBox::__construct(int $iBtns, int $wFlags)
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formbuttonbox">[go to top]</a></div>
+[[go to top]](#formbuttonbox)
 
 ---
 ### addButton
@@ -94,7 +94,7 @@ Position of the button inside the box can be specified with the param $iAfterBtn
 | `bSubmit` | **bool** | if true, the button submits the form. |
 
 
-<div style="text-align: right"><a href="#formbuttonbox">[go to top]</a></div>
+[[go to top]](#formbuttonbox)
 
 ---
 
@@ -115,7 +115,7 @@ public FormElement::__construct(int $wFlags)
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formbuttonbox">[go to top]</a></div>
+[[go to top]](#formbuttonbox)
 
 ---
 ### addAttribute
@@ -134,7 +134,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formbuttonbox">[go to top]</a></div>
+[[go to top]](#formbuttonbox)
 
 ---
 ### addClass
@@ -152,7 +152,7 @@ Class is added to the existing classname separated with a blank
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formbuttonbox">[go to top]</a></div>
+[[go to top]](#formbuttonbox)
 
 ---
 ### addFlags
@@ -170,7 +170,7 @@ public FormElement::addFlags(int $wFlags) : void
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formbuttonbox">[go to top]</a></div>
+[[go to top]](#formbuttonbox)
 
 ---
 ### addStyle
@@ -189,7 +189,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formbuttonbox">[go to top]</a></div>
+[[go to top]](#formbuttonbox)
 
 ---
 ### setClass
@@ -207,7 +207,7 @@ Any previously setting will be overwritten.
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formbuttonbox">[go to top]</a></div>
+[[go to top]](#formbuttonbox)
 
 ---
 ### setID
@@ -225,7 +225,7 @@ public FormElement::setID(string $strID) : void
 | `strID` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formbuttonbox">[go to top]</a></div>
+[[go to top]](#formbuttonbox)
 
 ---
 ### setTitle
@@ -243,7 +243,7 @@ public FormElement::setTitle(string $strTitle) : void
 | `strTitle` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formbuttonbox">[go to top]</a></div>
+[[go to top]](#formbuttonbox)
 
 ---
 

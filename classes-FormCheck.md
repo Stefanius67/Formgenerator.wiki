@@ -55,7 +55,7 @@ changed with the setBtnValue() method.<br/>
 | `strSuffix` | **string** | Text after the checkbox (default: &#039;&#039;) |
 
 
-<div style="text-align: right"><a href="#formcheck">[go to top]</a></div>
+[[go to top]](#formcheck)
 
 ---
 ### fromXML
@@ -79,7 +79,7 @@ public static FormCheck::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::fromXML() -   
-<div style="text-align: right"><a href="#formcheck">[go to top]</a></div>
+[[go to top]](#formcheck)
 
 ---
 ### getHTML
@@ -98,7 +98,7 @@ respective code areas bolow.
 
 
 
-<div style="text-align: right"><a href="#formcheck">[go to top]</a></div>
+[[go to top]](#formcheck)
 
 ---
 ### readAdditionalXML
@@ -118,7 +118,7 @@ public FormCheck::readAdditionalXML(\DOMElement $oXMLElement) : void
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::readAdditionalXML() -   
-<div style="text-align: right"><a href="#formcheck">[go to top]</a></div>
+[[go to top]](#formcheck)
 
 ---
 ### setBtnValue
@@ -136,7 +136,7 @@ public FormCheck::setBtnValue(string $strBtnValue) : void
 | `strBtnValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formcheck">[go to top]</a></div>
+[[go to top]](#formcheck)
 
 ---
 
@@ -157,7 +157,7 @@ public FormElement::__construct(int $wFlags)
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formcheck">[go to top]</a></div>
+[[go to top]](#formcheck)
 
 ---
 ### addAttribute
@@ -176,7 +176,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formcheck">[go to top]</a></div>
+[[go to top]](#formcheck)
 
 ---
 ### addClass
@@ -194,7 +194,7 @@ Class is added to the existing classname separated with a blank
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formcheck">[go to top]</a></div>
+[[go to top]](#formcheck)
 
 ---
 ### addFlags
@@ -212,7 +212,7 @@ public FormElement::addFlags(int $wFlags) : void
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formcheck">[go to top]</a></div>
+[[go to top]](#formcheck)
 
 ---
 ### addStyle
@@ -231,7 +231,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formcheck">[go to top]</a></div>
+[[go to top]](#formcheck)
 
 ---
 ### fromXML
@@ -255,7 +255,7 @@ public static FormInput::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::fromXML() -   
-<div style="text-align: right"><a href="#formcheck">[go to top]</a></div>
+[[go to top]](#formcheck)
 
 ---
 ### getHTML
@@ -273,7 +273,7 @@ public FormInput::getHTML() : string
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::getHTML() -   
-<div style="text-align: right"><a href="#formcheck">[go to top]</a></div>
+[[go to top]](#formcheck)
 
 ---
 ### readAdditionalXML
@@ -293,7 +293,7 @@ public FormInput::readAdditionalXML(\DOMElement $oXMLElement) : void
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::readAdditionalXML() -   
-<div style="text-align: right"><a href="#formcheck">[go to top]</a></div>
+[[go to top]](#formcheck)
 
 ---
 ### setClass
@@ -311,7 +311,7 @@ Any previously setting will be overwritten.
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formcheck">[go to top]</a></div>
+[[go to top]](#formcheck)
 
 ---
 ### setExpandFolder
@@ -329,7 +329,7 @@ public FormInput::setExpandFolder(string $strExpandFolder) : void
 | `strExpandFolder` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formcheck">[go to top]</a></div>
+[[go to top]](#formcheck)
 
 ---
 ### setID
@@ -347,7 +347,7 @@ public FormElement::setID(string $strID) : void
 | `strID` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formcheck">[go to top]</a></div>
+[[go to top]](#formcheck)
 
 ---
 ### setMaxLength
@@ -365,7 +365,7 @@ public FormInput::setMaxLength(int $iMaxLength) : void
 | `iMaxLength` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formcheck">[go to top]</a></div>
+[[go to top]](#formcheck)
 
 ---
 ### setPlaceholder
@@ -383,7 +383,7 @@ public FormInput::setPlaceholder(string $strPlaceholder) : void
 | `strPlaceholder` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formcheck">[go to top]</a></div>
+[[go to top]](#formcheck)
 
 ---
 ### setSelectImg
@@ -402,7 +402,7 @@ public FormInput::setSelectImg(string $strImg, string $strTitle = '') : void
 | `strTitle` | **string** | (default = &#039;&#039;) |
 
 
-<div style="text-align: right"><a href="#formcheck">[go to top]</a></div>
+[[go to top]](#formcheck)
 
 ---
 ### setSuffix
@@ -420,7 +420,7 @@ public FormInput::setSuffix(string $strSuffix) : void
 | `strSuffix` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formcheck">[go to top]</a></div>
+[[go to top]](#formcheck)
 
 ---
 ### setTabindex
@@ -441,7 +441,7 @@ Method is called from the PageGenerator after an element is added to the form.
 
 the number of indexes, the element needs
 
-<div style="text-align: right"><a href="#formcheck">[go to top]</a></div>
+[[go to top]](#formcheck)
 
 ---
 ### setTitle
@@ -459,7 +459,7 @@ public FormElement::setTitle(string $strTitle) : void
 | `strTitle` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formcheck">[go to top]</a></div>
+[[go to top]](#formcheck)
 
 ---
 

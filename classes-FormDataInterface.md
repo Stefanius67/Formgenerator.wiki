@@ -42,7 +42,7 @@ option names and the value the associated value.
 
 
 
-<div style="text-align: right"><a href="#formdatainterface">[go to top]</a></div>
+[[go to top]](#formdatainterface)
 
 ---
 ### getValue
@@ -64,7 +64,7 @@ The return type depends on the type of input element, the data is fetched for.
 
 
 
-<div style="text-align: right"><a href="#formdatainterface">[go to top]</a></div>
+[[go to top]](#formdatainterface)
 
 ---
 

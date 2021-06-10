@@ -78,7 +78,7 @@ May contain multiple lines in case of any XML formating errors.
 
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### loadXML
@@ -99,7 +99,7 @@ public XMLForm::loadXML(string $strXMLFile) : int
 
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### setPlainError
@@ -117,7 +117,7 @@ public XMLForm::setPlainError(bool $bPlainError) : void
 | `bPlainError` | **bool** |  |
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### setSchemaValidation
@@ -135,7 +135,7 @@ public XMLForm::setSchemaValidation(bool $bSchemaValidate) : void
 | `bSchemaValidate` | **bool** |  |
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 
@@ -156,7 +156,7 @@ public FormElement::__construct(int $wFlags)
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### add
@@ -177,7 +177,7 @@ public FormCollection::add(\SKien\Formgenerator\FormElementInterface $oElement) 
 
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### addAttribute
@@ -196,7 +196,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### addClass
@@ -214,7 +214,7 @@ Class is added to the existing classname separated with a blank
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### addDiv
@@ -237,7 +237,7 @@ public FormCollection::addDiv(int $iWidth, int $iAlign = FormDiv::CLEAR, string 
 
 created div element
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### addFieldSet
@@ -260,7 +260,7 @@ public FormCollection::addFieldSet(string $strLegend, string $strID = '', int $i
 
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### addFlags
@@ -278,7 +278,7 @@ public FormElement::addFlags(int $wFlags) : void
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### addLine
@@ -299,7 +299,7 @@ public FormCollection::addLine(string $strLabel = '&nbsp;') : \SKien\Formgenerat
 
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### addStyle
@@ -318,7 +318,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### adjustColHeight
@@ -339,7 +339,7 @@ smaller columns is set to the height of the bigger one.
 | `strCol2` | **string** |  |
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### getConfig
@@ -355,7 +355,7 @@ public FormGenerator::getConfig() : \SKien\Config\ConfigInterface
 
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### getData
@@ -371,7 +371,7 @@ public FormGenerator::getData() : \SKien\Formgenerator\FormDataInterface
 
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### getDebugMode
@@ -387,7 +387,7 @@ public FormGenerator::getDebugMode() : bool
 
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### getForm
@@ -403,7 +403,7 @@ public FormGenerator::getForm() : string
 
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### getScript
@@ -420,7 +420,7 @@ public FormGenerator::getScript() : string
 
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### getStyle
@@ -437,7 +437,7 @@ public FormGenerator::getStyle() : string
 
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### setAction
@@ -455,7 +455,7 @@ If not changed here, <i><b>$_SERVER['QUERY_STRING']</b></i> is used.
 | `strAction` | **string** | (default = &#039;&#039;) |
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### setClass
@@ -473,7 +473,7 @@ Any previously setting will be overwritten.
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### setColWidth
@@ -492,7 +492,7 @@ public FormCollection::setColWidth(array $aColWidth, string $strDim = '%') : voi
 | `strDim` | **string** |  |
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### setConfig
@@ -510,7 +510,7 @@ public FormGenerator::setConfig(\SKien\Config\ConfigInterface $oConfig) : void
 | `oConfig` | **\SKien\Config\ConfigInterface** |  |
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### setData
@@ -528,7 +528,7 @@ public FormGenerator::setData(\SKien\Formgenerator\FormDataInterface $oData) : v
 | `oData` | **\SKien\Formgenerator\FormDataInterface** |  |
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### setDebugMode
@@ -547,7 +547,7 @@ turn on the debug mode.
 | `bDebugMode` | **bool** |  |
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### setFormWidth
@@ -565,7 +565,7 @@ public FormGenerator::setFormWidth(int $iWidth) : void
 | `iWidth` | **int** | width (-1 for default) |
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### setID
@@ -583,7 +583,7 @@ public FormElement::setID(string $strID) : void
 | `strID` | **string** |  |
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### setImagePath
@@ -601,7 +601,7 @@ public FormGenerator::setImagePath(string $strPath) : void
 | `strPath` | **string** |  |
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### setReadOnly
@@ -620,7 +620,7 @@ with Close-Button
 | `bReadOnly` | **bool** |  |
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### setTarget
@@ -638,7 +638,7 @@ public FormGenerator::setTarget(string $strFormTarget) : void
 | `strFormTarget` | **string** |  |
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 ### setTitle
@@ -656,7 +656,7 @@ public FormElement::setTitle(string $strTitle) : void
 | `strTitle` | **string** |  |
 
 
-<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
+[[go to top]](#xmlform)
 
 ---
 

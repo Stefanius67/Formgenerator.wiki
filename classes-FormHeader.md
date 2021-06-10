@@ -45,7 +45,7 @@ public FormHeader::__construct(string $strText, \SKien\Formgenerator\number $iLe
 | `iLevel` | **\SKien\Formgenerator\number** |  |
 
 
-<div style="text-align: right"><a href="#formheader">[go to top]</a></div>
+[[go to top]](#formheader)
 
 ---
 ### fromXML
@@ -69,7 +69,7 @@ public static FormHeader::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::fromXML() -   
-<div style="text-align: right"><a href="#formheader">[go to top]</a></div>
+[[go to top]](#formheader)
 
 ---
 ### getHTML
@@ -85,7 +85,7 @@ public FormHeader::getHTML() : string
 
 
 
-<div style="text-align: right"><a href="#formheader">[go to top]</a></div>
+[[go to top]](#formheader)
 
 ---
 
@@ -106,7 +106,7 @@ public FormElement::__construct(int $wFlags)
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formheader">[go to top]</a></div>
+[[go to top]](#formheader)
 
 ---
 ### addAttribute
@@ -125,7 +125,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formheader">[go to top]</a></div>
+[[go to top]](#formheader)
 
 ---
 ### addClass
@@ -143,7 +143,7 @@ Class is added to the existing classname separated with a blank
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formheader">[go to top]</a></div>
+[[go to top]](#formheader)
 
 ---
 ### addFlags
@@ -161,7 +161,7 @@ public FormElement::addFlags(int $wFlags) : void
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formheader">[go to top]</a></div>
+[[go to top]](#formheader)
 
 ---
 ### addStyle
@@ -180,7 +180,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formheader">[go to top]</a></div>
+[[go to top]](#formheader)
 
 ---
 ### setClass
@@ -198,7 +198,7 @@ Any previously setting will be overwritten.
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formheader">[go to top]</a></div>
+[[go to top]](#formheader)
 
 ---
 ### setID
@@ -216,7 +216,7 @@ public FormElement::setID(string $strID) : void
 | `strID` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formheader">[go to top]</a></div>
+[[go to top]](#formheader)
 
 ---
 ### setTitle
@@ -234,7 +234,7 @@ public FormElement::setTitle(string $strTitle) : void
 | `strTitle` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formheader">[go to top]</a></div>
+[[go to top]](#formheader)
 
 ---
 

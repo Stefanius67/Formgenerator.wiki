@@ -57,7 +57,7 @@ public FormRange::__construct(string $strName, string $strWidth, int $iMin, int 
 | `wFlags` | **int** | flags (default = 0) |
 
 
-<div style="text-align: right"><a href="#formrange">[go to top]</a></div>
+[[go to top]](#formrange)
 
 ---
 ### fromXML
@@ -81,7 +81,7 @@ public static FormRange::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::fromXML() -   
-<div style="text-align: right"><a href="#formrange">[go to top]</a></div>
+[[go to top]](#formrange)
 
 ---
 ### getHTML
@@ -99,7 +99,7 @@ public FormRange::getHTML() : string
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::getHTML() -   
-<div style="text-align: right"><a href="#formrange">[go to top]</a></div>
+[[go to top]](#formrange)
 
 ---
 ### readAdditionalXML
@@ -119,7 +119,7 @@ public FormRange::readAdditionalXML(\DOMElement $oXMLElement) : void
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::readAdditionalXML() -   
-<div style="text-align: right"><a href="#formrange">[go to top]</a></div>
+[[go to top]](#formrange)
 
 ---
 ### setMinMax
@@ -138,7 +138,7 @@ public FormRange::setMinMax(int $iMin, int $iMax) : void
 | `iMax` | **int** | - set to null, if no limitation wanted |
 
 
-<div style="text-align: right"><a href="#formrange">[go to top]</a></div>
+[[go to top]](#formrange)
 
 ---
 ### setStep
@@ -156,7 +156,7 @@ public FormRange::setStep(int $iStep) : void
 | `iStep` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formrange">[go to top]</a></div>
+[[go to top]](#formrange)
 
 ---
 
@@ -177,7 +177,7 @@ public FormElement::__construct(int $wFlags)
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formrange">[go to top]</a></div>
+[[go to top]](#formrange)
 
 ---
 ### addAttribute
@@ -196,7 +196,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formrange">[go to top]</a></div>
+[[go to top]](#formrange)
 
 ---
 ### addClass
@@ -214,7 +214,7 @@ Class is added to the existing classname separated with a blank
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formrange">[go to top]</a></div>
+[[go to top]](#formrange)
 
 ---
 ### addFlags
@@ -232,7 +232,7 @@ public FormElement::addFlags(int $wFlags) : void
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formrange">[go to top]</a></div>
+[[go to top]](#formrange)
 
 ---
 ### addStyle
@@ -251,7 +251,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formrange">[go to top]</a></div>
+[[go to top]](#formrange)
 
 ---
 ### fromXML
@@ -275,7 +275,7 @@ public static FormInput::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::fromXML() -   
-<div style="text-align: right"><a href="#formrange">[go to top]</a></div>
+[[go to top]](#formrange)
 
 ---
 ### getHTML
@@ -293,7 +293,7 @@ public FormInput::getHTML() : string
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::getHTML() -   
-<div style="text-align: right"><a href="#formrange">[go to top]</a></div>
+[[go to top]](#formrange)
 
 ---
 ### readAdditionalXML
@@ -313,7 +313,7 @@ public FormInput::readAdditionalXML(\DOMElement $oXMLElement) : void
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::readAdditionalXML() -   
-<div style="text-align: right"><a href="#formrange">[go to top]</a></div>
+[[go to top]](#formrange)
 
 ---
 ### setClass
@@ -331,7 +331,7 @@ Any previously setting will be overwritten.
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formrange">[go to top]</a></div>
+[[go to top]](#formrange)
 
 ---
 ### setExpandFolder
@@ -349,7 +349,7 @@ public FormInput::setExpandFolder(string $strExpandFolder) : void
 | `strExpandFolder` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formrange">[go to top]</a></div>
+[[go to top]](#formrange)
 
 ---
 ### setID
@@ -367,7 +367,7 @@ public FormElement::setID(string $strID) : void
 | `strID` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formrange">[go to top]</a></div>
+[[go to top]](#formrange)
 
 ---
 ### setMaxLength
@@ -385,7 +385,7 @@ public FormInput::setMaxLength(int $iMaxLength) : void
 | `iMaxLength` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formrange">[go to top]</a></div>
+[[go to top]](#formrange)
 
 ---
 ### setPlaceholder
@@ -403,7 +403,7 @@ public FormInput::setPlaceholder(string $strPlaceholder) : void
 | `strPlaceholder` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formrange">[go to top]</a></div>
+[[go to top]](#formrange)
 
 ---
 ### setSelectImg
@@ -422,7 +422,7 @@ public FormInput::setSelectImg(string $strImg, string $strTitle = '') : void
 | `strTitle` | **string** | (default = &#039;&#039;) |
 
 
-<div style="text-align: right"><a href="#formrange">[go to top]</a></div>
+[[go to top]](#formrange)
 
 ---
 ### setSuffix
@@ -440,7 +440,7 @@ public FormInput::setSuffix(string $strSuffix) : void
 | `strSuffix` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formrange">[go to top]</a></div>
+[[go to top]](#formrange)
 
 ---
 ### setTabindex
@@ -461,7 +461,7 @@ Method is called from the PageGenerator after an element is added to the form.
 
 the number of indexes, the element needs
 
-<div style="text-align: right"><a href="#formrange">[go to top]</a></div>
+[[go to top]](#formrange)
 
 ---
 ### setTitle
@@ -479,7 +479,7 @@ public FormElement::setTitle(string $strTitle) : void
 | `strTitle` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formrange">[go to top]</a></div>
+[[go to top]](#formrange)
 
 ---
 

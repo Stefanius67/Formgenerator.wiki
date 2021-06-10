@@ -62,7 +62,7 @@ public FormImage::__construct(string $strName, string|int $img, string $strOnCli
 | `strStyle` | **string** | CSS style (default &#039;&#039;) |
 
 
-<div style="text-align: right"><a href="#formimage">[go to top]</a></div>
+[[go to top]](#formimage)
 
 ---
 ### bindTo
@@ -80,7 +80,7 @@ public FormImage::bindTo(string $strBoundTo) : void
 | `strBoundTo` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formimage">[go to top]</a></div>
+[[go to top]](#formimage)
 
 ---
 ### fromXML
@@ -104,7 +104,7 @@ public static FormImage::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::fromXML() -   
-<div style="text-align: right"><a href="#formimage">[go to top]</a></div>
+[[go to top]](#formimage)
 
 ---
 ### getHTML
@@ -120,7 +120,7 @@ public FormImage::getHTML() : string
 
 
 
-<div style="text-align: right"><a href="#formimage">[go to top]</a></div>
+[[go to top]](#formimage)
 
 ---
 ### readAdditionalXML
@@ -140,7 +140,7 @@ public FormImage::readAdditionalXML(\DOMElement $oXMLElement) : void
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::readAdditionalXML() -   
-<div style="text-align: right"><a href="#formimage">[go to top]</a></div>
+[[go to top]](#formimage)
 
 ---
 ### setDefault
@@ -158,7 +158,7 @@ public FormImage::setDefault(string $strDefault) : void
 | `strDefault` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formimage">[go to top]</a></div>
+[[go to top]](#formimage)
 
 ---
 
@@ -179,7 +179,7 @@ public FormElement::__construct(int $wFlags)
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formimage">[go to top]</a></div>
+[[go to top]](#formimage)
 
 ---
 ### addAttribute
@@ -198,7 +198,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formimage">[go to top]</a></div>
+[[go to top]](#formimage)
 
 ---
 ### addClass
@@ -216,7 +216,7 @@ Class is added to the existing classname separated with a blank
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formimage">[go to top]</a></div>
+[[go to top]](#formimage)
 
 ---
 ### addFlags
@@ -234,7 +234,7 @@ public FormElement::addFlags(int $wFlags) : void
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formimage">[go to top]</a></div>
+[[go to top]](#formimage)
 
 ---
 ### addStyle
@@ -253,7 +253,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formimage">[go to top]</a></div>
+[[go to top]](#formimage)
 
 ---
 ### setClass
@@ -271,7 +271,7 @@ Any previously setting will be overwritten.
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formimage">[go to top]</a></div>
+[[go to top]](#formimage)
 
 ---
 ### setID
@@ -289,7 +289,7 @@ public FormElement::setID(string $strID) : void
 | `strID` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formimage">[go to top]</a></div>
+[[go to top]](#formimage)
 
 ---
 ### setTitle
@@ -307,7 +307,7 @@ public FormElement::setTitle(string $strTitle) : void
 | `strTitle` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formimage">[go to top]</a></div>
+[[go to top]](#formimage)
 
 ---
 

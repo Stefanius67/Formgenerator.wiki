@@ -53,7 +53,7 @@ public FormRadioGroup::__construct(string $strName, int $wFlags)
 | `wFlags` | **int** | (default: 0) |
 
 
-<div style="text-align: right"><a href="#formradiogroup">[go to top]</a></div>
+[[go to top]](#formradiogroup)
 
 ---
 ### fromXML
@@ -77,7 +77,7 @@ public static FormRadioGroup::fromXML(\DOMElement $oXMLElement, \SKien\Formgener
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::fromXML() -   
-<div style="text-align: right"><a href="#formradiogroup">[go to top]</a></div>
+[[go to top]](#formradiogroup)
 
 ---
 ### getHTML
@@ -93,7 +93,7 @@ public FormRadioGroup::getHTML() : string
 
 
 
-<div style="text-align: right"><a href="#formradiogroup">[go to top]</a></div>
+[[go to top]](#formradiogroup)
 
 ---
 ### readAdditionalXML
@@ -113,7 +113,7 @@ public FormRadioGroup::readAdditionalXML(\DOMElement $oXMLElement) : void
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::readAdditionalXML() -   
-<div style="text-align: right"><a href="#formradiogroup">[go to top]</a></div>
+[[go to top]](#formradiogroup)
 
 ---
 ### setSelectOptions
@@ -133,7 +133,7 @@ via the data provider.
 | `aOptions` | **array** |  |
 
 
-<div style="text-align: right"><a href="#formradiogroup">[go to top]</a></div>
+[[go to top]](#formradiogroup)
 
 ---
 
@@ -154,7 +154,7 @@ public FormElement::__construct(int $wFlags)
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formradiogroup">[go to top]</a></div>
+[[go to top]](#formradiogroup)
 
 ---
 ### addAttribute
@@ -173,7 +173,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formradiogroup">[go to top]</a></div>
+[[go to top]](#formradiogroup)
 
 ---
 ### addClass
@@ -191,7 +191,7 @@ Class is added to the existing classname separated with a blank
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formradiogroup">[go to top]</a></div>
+[[go to top]](#formradiogroup)
 
 ---
 ### addFlags
@@ -209,7 +209,7 @@ public FormElement::addFlags(int $wFlags) : void
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formradiogroup">[go to top]</a></div>
+[[go to top]](#formradiogroup)
 
 ---
 ### addStyle
@@ -228,7 +228,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formradiogroup">[go to top]</a></div>
+[[go to top]](#formradiogroup)
 
 ---
 ### fromXML
@@ -252,7 +252,7 @@ public static FormInput::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::fromXML() -   
-<div style="text-align: right"><a href="#formradiogroup">[go to top]</a></div>
+[[go to top]](#formradiogroup)
 
 ---
 ### getHTML
@@ -270,7 +270,7 @@ public FormInput::getHTML() : string
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::getHTML() -   
-<div style="text-align: right"><a href="#formradiogroup">[go to top]</a></div>
+[[go to top]](#formradiogroup)
 
 ---
 ### readAdditionalXML
@@ -290,7 +290,7 @@ public FormInput::readAdditionalXML(\DOMElement $oXMLElement) : void
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::readAdditionalXML() -   
-<div style="text-align: right"><a href="#formradiogroup">[go to top]</a></div>
+[[go to top]](#formradiogroup)
 
 ---
 ### setClass
@@ -308,7 +308,7 @@ Any previously setting will be overwritten.
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formradiogroup">[go to top]</a></div>
+[[go to top]](#formradiogroup)
 
 ---
 ### setExpandFolder
@@ -326,7 +326,7 @@ public FormInput::setExpandFolder(string $strExpandFolder) : void
 | `strExpandFolder` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formradiogroup">[go to top]</a></div>
+[[go to top]](#formradiogroup)
 
 ---
 ### setID
@@ -344,7 +344,7 @@ public FormElement::setID(string $strID) : void
 | `strID` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formradiogroup">[go to top]</a></div>
+[[go to top]](#formradiogroup)
 
 ---
 ### setMaxLength
@@ -362,7 +362,7 @@ public FormInput::setMaxLength(int $iMaxLength) : void
 | `iMaxLength` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formradiogroup">[go to top]</a></div>
+[[go to top]](#formradiogroup)
 
 ---
 ### setPlaceholder
@@ -380,7 +380,7 @@ public FormInput::setPlaceholder(string $strPlaceholder) : void
 | `strPlaceholder` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formradiogroup">[go to top]</a></div>
+[[go to top]](#formradiogroup)
 
 ---
 ### setSelectImg
@@ -399,7 +399,7 @@ public FormInput::setSelectImg(string $strImg, string $strTitle = '') : void
 | `strTitle` | **string** | (default = &#039;&#039;) |
 
 
-<div style="text-align: right"><a href="#formradiogroup">[go to top]</a></div>
+[[go to top]](#formradiogroup)
 
 ---
 ### setSuffix
@@ -417,7 +417,7 @@ public FormInput::setSuffix(string $strSuffix) : void
 | `strSuffix` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formradiogroup">[go to top]</a></div>
+[[go to top]](#formradiogroup)
 
 ---
 ### setTabindex
@@ -438,7 +438,7 @@ Method is called from the PageGenerator after an element is added to the form.
 
 the number of indexes, the element needs
 
-<div style="text-align: right"><a href="#formradiogroup">[go to top]</a></div>
+[[go to top]](#formradiogroup)
 
 ---
 ### setTitle
@@ -456,7 +456,7 @@ public FormElement::setTitle(string $strTitle) : void
 | `strTitle` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formradiogroup">[go to top]</a></div>
+[[go to top]](#formradiogroup)
 
 ---
 

@@ -43,7 +43,7 @@ public AbstractFormData::getSelectOptions(string $strName) : array
 
 empty array, if no options for requested element available
 
-<div style="text-align: right"><a href="#abstractformdata">[go to top]</a></div>
+[[go to top]](#abstractformdata)
 
 ---
 ### getValue
@@ -64,7 +64,7 @@ public AbstractFormData::getValue(string $strName) : mixed
 
 empty string, if no value for requested element available
 
-<div style="text-align: right"><a href="#abstractformdata">[go to top]</a></div>
+[[go to top]](#abstractformdata)
 
 ---
 ### setSelectOptions
@@ -83,7 +83,7 @@ public AbstractFormData::setSelectOptions(string $strName, array $aOptions) : vo
 | `aOptions` | **array** | associative array of &#039;option&#039; =&gt; value |
 
 
-<div style="text-align: right"><a href="#abstractformdata">[go to top]</a></div>
+[[go to top]](#abstractformdata)
 
 ---
 ### setValue
@@ -102,7 +102,7 @@ public AbstractFormData::setValue(string $strName, mixed $value) : void
 | `value` | **mixed** | value to set |
 
 
-<div style="text-align: right"><a href="#abstractformdata">[go to top]</a></div>
+[[go to top]](#abstractformdata)
 
 ---
 

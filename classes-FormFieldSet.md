@@ -61,7 +61,7 @@ must be set with setImageHeight().
 | `iType` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formfieldset">[go to top]</a></div>
+[[go to top]](#formfieldset)
 
 ---
 ### fromXML
@@ -85,7 +85,7 @@ public static FormFieldSet::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerat
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::fromXML() -   
-<div style="text-align: right"><a href="#formfieldset">[go to top]</a></div>
+[[go to top]](#formfieldset)
 
 ---
 ### getHTML
@@ -101,7 +101,7 @@ public FormFieldSet::getHTML() : string
 
 
 
-<div style="text-align: right"><a href="#formfieldset">[go to top]</a></div>
+[[go to top]](#formfieldset)
 
 ---
 ### readAdditionalXML
@@ -121,7 +121,7 @@ public FormFieldSet::readAdditionalXML(\DOMElement $oXMLElement) : void
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::readAdditionalXML() -   
-<div style="text-align: right"><a href="#formfieldset">[go to top]</a></div>
+[[go to top]](#formfieldset)
 
 ---
 ### setImageHeight
@@ -139,7 +139,7 @@ The default-height is 12px.
 | `iHeight` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formfieldset">[go to top]</a></div>
+[[go to top]](#formfieldset)
 
 ---
 
@@ -160,7 +160,7 @@ public FormElement::__construct(int $wFlags)
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formfieldset">[go to top]</a></div>
+[[go to top]](#formfieldset)
 
 ---
 ### add
@@ -181,7 +181,7 @@ public FormCollection::add(\SKien\Formgenerator\FormElementInterface $oElement) 
 
 
 
-<div style="text-align: right"><a href="#formfieldset">[go to top]</a></div>
+[[go to top]](#formfieldset)
 
 ---
 ### addAttribute
@@ -200,7 +200,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formfieldset">[go to top]</a></div>
+[[go to top]](#formfieldset)
 
 ---
 ### addClass
@@ -218,7 +218,7 @@ Class is added to the existing classname separated with a blank
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formfieldset">[go to top]</a></div>
+[[go to top]](#formfieldset)
 
 ---
 ### addDiv
@@ -241,7 +241,7 @@ public FormCollection::addDiv(int $iWidth, int $iAlign = FormDiv::CLEAR, string 
 
 created div element
 
-<div style="text-align: right"><a href="#formfieldset">[go to top]</a></div>
+[[go to top]](#formfieldset)
 
 ---
 ### addFieldSet
@@ -264,7 +264,7 @@ public FormCollection::addFieldSet(string $strLegend, string $strID = '', int $i
 
 
 
-<div style="text-align: right"><a href="#formfieldset">[go to top]</a></div>
+[[go to top]](#formfieldset)
 
 ---
 ### addFlags
@@ -282,7 +282,7 @@ public FormElement::addFlags(int $wFlags) : void
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formfieldset">[go to top]</a></div>
+[[go to top]](#formfieldset)
 
 ---
 ### addLine
@@ -303,7 +303,7 @@ public FormCollection::addLine(string $strLabel = '&nbsp;') : \SKien\Formgenerat
 
 
 
-<div style="text-align: right"><a href="#formfieldset">[go to top]</a></div>
+[[go to top]](#formfieldset)
 
 ---
 ### addStyle
@@ -322,7 +322,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formfieldset">[go to top]</a></div>
+[[go to top]](#formfieldset)
 
 ---
 ### setClass
@@ -340,7 +340,7 @@ Any previously setting will be overwritten.
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formfieldset">[go to top]</a></div>
+[[go to top]](#formfieldset)
 
 ---
 ### setColWidth
@@ -359,7 +359,7 @@ public FormCollection::setColWidth(array $aColWidth, string $strDim = '%') : voi
 | `strDim` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formfieldset">[go to top]</a></div>
+[[go to top]](#formfieldset)
 
 ---
 ### setID
@@ -377,7 +377,7 @@ public FormElement::setID(string $strID) : void
 | `strID` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formfieldset">[go to top]</a></div>
+[[go to top]](#formfieldset)
 
 ---
 ### setTitle
@@ -395,7 +395,7 @@ public FormElement::setTitle(string $strTitle) : void
 | `strTitle` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formfieldset">[go to top]</a></div>
+[[go to top]](#formfieldset)
 
 ---
 

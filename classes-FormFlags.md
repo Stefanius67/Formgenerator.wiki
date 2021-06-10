@@ -71,7 +71,7 @@ public FormFlags::__construct(int $wFlags)
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formflags">[go to top]</a></div>
+[[go to top]](#formflags)
 
 ---
 ### add
@@ -89,7 +89,7 @@ public FormFlags::add(int $wFlags) : void
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formflags">[go to top]</a></div>
+[[go to top]](#formflags)
 
 ---
 ### getButtonFlags
@@ -105,7 +105,7 @@ public FormFlags::getButtonFlags() : int
 
 
 
-<div style="text-align: right"><a href="#formflags">[go to top]</a></div>
+[[go to top]](#formflags)
 
 ---
 ### getFlags
@@ -121,7 +121,7 @@ public FormFlags::getFlags() : int
 
 
 
-<div style="text-align: right"><a href="#formflags">[go to top]</a></div>
+[[go to top]](#formflags)
 
 ---
 ### isSet
@@ -142,7 +142,7 @@ public FormFlags::isSet(int $wFlags) : bool
 
 
 
-<div style="text-align: right"><a href="#formflags">[go to top]</a></div>
+[[go to top]](#formflags)
 
 ---
 ### remove
@@ -160,7 +160,7 @@ public FormFlags::remove(int $wFlags) : void
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formflags">[go to top]</a></div>
+[[go to top]](#formflags)
 
 ---
 

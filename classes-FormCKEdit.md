@@ -96,7 +96,7 @@ public FormCKEdit::__construct(string $strName, int $iRows, string $strWidth = '
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### addCustomButton
@@ -118,7 +118,7 @@ containing this CKEditor.
 | `iType` | **int** | Type of the button (FormCKEdit::BTN_TEXT, FormCKEdit::BTN_ICON or FormCKEdit::BTN_TXET_ICON) |
 
 
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### fromXML
@@ -142,7 +142,7 @@ public static FormCKEdit::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::fromXML() -   
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### getStyle
@@ -158,7 +158,7 @@ public FormCKEdit::getStyle() : string
 
 
 
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### getToolbar
@@ -174,7 +174,7 @@ public FormCKEdit::getToolbar() : int
 
 
 
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### readAdditionalXML
@@ -194,7 +194,7 @@ public FormCKEdit::readAdditionalXML(\DOMElement $oXMLElement) : void
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::readAdditionalXML() -   
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### setAllowedContent
@@ -212,7 +212,7 @@ public FormCKEdit::setAllowedContent(string $strAllowedContent = '') : void
 | `strAllowedContent` | **string** | leave empty to allow everything (default) |
 
 
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### setBodyID
@@ -232,7 +232,7 @@ used for the display here in the editor.
 | `strBodyID` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### setBrowseFolderImageLinkURL
@@ -250,7 +250,7 @@ public FormCKEdit::setBrowseFolderImageLinkURL(string $strBrowseFolderImageLinkU
 | `strBrowseFolderImageLinkURL` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### setBrowseFolderImageURL
@@ -268,7 +268,7 @@ public FormCKEdit::setBrowseFolderImageURL(string $strBrowseFolderImageURL) : vo
 | `strBrowseFolderImageURL` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### setBrowseFolderLinkURL
@@ -286,7 +286,7 @@ public FormCKEdit::setBrowseFolderLinkURL(string $strBrowseFolderLinkURL) : void
 | `strBrowseFolderLinkURL` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### setContentsCss
@@ -304,7 +304,7 @@ public FormCKEdit::setContentsCss(string $strContentsCss) : void
 | `strContentsCss` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### setToolbar
@@ -322,7 +322,7 @@ public FormCKEdit::setToolbar(int $lToolbar) : void
 | `lToolbar` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 
@@ -343,7 +343,7 @@ public FormElement::__construct(int $wFlags)
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### addAttribute
@@ -362,7 +362,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### addClass
@@ -380,7 +380,7 @@ Class is added to the existing classname separated with a blank
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### addFlags
@@ -398,7 +398,7 @@ public FormElement::addFlags(int $wFlags) : void
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### addStyle
@@ -417,7 +417,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### fromXML
@@ -441,7 +441,7 @@ public static FormInput::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::fromXML() -   
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### getHTML
@@ -459,7 +459,7 @@ public FormInput::getHTML() : string
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::getHTML() -   
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### readAdditionalXML
@@ -479,7 +479,7 @@ public FormInput::readAdditionalXML(\DOMElement $oXMLElement) : void
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::readAdditionalXML() -   
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### setClass
@@ -497,7 +497,7 @@ Any previously setting will be overwritten.
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### setExpandFolder
@@ -515,7 +515,7 @@ public FormInput::setExpandFolder(string $strExpandFolder) : void
 | `strExpandFolder` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### setID
@@ -533,7 +533,7 @@ public FormElement::setID(string $strID) : void
 | `strID` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### setMaxLength
@@ -551,7 +551,7 @@ public FormInput::setMaxLength(int $iMaxLength) : void
 | `iMaxLength` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### setPlaceholder
@@ -569,7 +569,7 @@ public FormInput::setPlaceholder(string $strPlaceholder) : void
 | `strPlaceholder` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### setSelectImg
@@ -588,7 +588,7 @@ public FormInput::setSelectImg(string $strImg, string $strTitle = '') : void
 | `strTitle` | **string** | (default = &#039;&#039;) |
 
 
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### setSuffix
@@ -606,7 +606,7 @@ public FormInput::setSuffix(string $strSuffix) : void
 | `strSuffix` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### setTabindex
@@ -627,7 +627,7 @@ Method is called from the PageGenerator after an element is added to the form.
 
 the number of indexes, the element needs
 
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 ### setTitle
@@ -645,7 +645,7 @@ public FormElement::setTitle(string $strTitle) : void
 | `strTitle` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
+[[go to top]](#formckedit)
 
 ---
 

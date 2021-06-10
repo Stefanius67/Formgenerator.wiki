@@ -59,7 +59,7 @@ value is replaced by a button with text specified with setSelectBtnText.
 
 **See Also:**
 * \SKien\Formgenerator\FormSelect::setSelectBtnText() -   
-<div style="text-align: right"><a href="#formselect">[go to top]</a></div>
+[[go to top]](#formselect)
 
 ---
 ### fromXML
@@ -83,7 +83,7 @@ public static FormSelect::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::fromXML() -   
-<div style="text-align: right"><a href="#formselect">[go to top]</a></div>
+[[go to top]](#formselect)
 
 ---
 ### getHTML
@@ -99,7 +99,7 @@ public FormSelect::getHTML() : string
 
 
 
-<div style="text-align: right"><a href="#formselect">[go to top]</a></div>
+[[go to top]](#formselect)
 
 ---
 ### readAdditionalXML
@@ -119,7 +119,7 @@ public FormSelect::readAdditionalXML(\DOMElement $oXMLElement) : void
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::readAdditionalXML() -   
-<div style="text-align: right"><a href="#formselect">[go to top]</a></div>
+[[go to top]](#formselect)
 
 ---
 ### setSelectBtnText
@@ -137,7 +137,7 @@ public FormSelect::setSelectBtnText(string $strSelectBtnText) : void
 | `strSelectBtnText` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formselect">[go to top]</a></div>
+[[go to top]](#formselect)
 
 ---
 ### setSelectOptions
@@ -157,7 +157,7 @@ via the data provider.
 | `aOptions` | **array** |  |
 
 
-<div style="text-align: right"><a href="#formselect">[go to top]</a></div>
+[[go to top]](#formselect)
 
 ---
 
@@ -178,7 +178,7 @@ public FormElement::__construct(int $wFlags)
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formselect">[go to top]</a></div>
+[[go to top]](#formselect)
 
 ---
 ### addAttribute
@@ -197,7 +197,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formselect">[go to top]</a></div>
+[[go to top]](#formselect)
 
 ---
 ### addClass
@@ -215,7 +215,7 @@ Class is added to the existing classname separated with a blank
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formselect">[go to top]</a></div>
+[[go to top]](#formselect)
 
 ---
 ### addFlags
@@ -233,7 +233,7 @@ public FormElement::addFlags(int $wFlags) : void
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formselect">[go to top]</a></div>
+[[go to top]](#formselect)
 
 ---
 ### addStyle
@@ -252,7 +252,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formselect">[go to top]</a></div>
+[[go to top]](#formselect)
 
 ---
 ### fromXML
@@ -276,7 +276,7 @@ public static FormInput::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::fromXML() -   
-<div style="text-align: right"><a href="#formselect">[go to top]</a></div>
+[[go to top]](#formselect)
 
 ---
 ### getHTML
@@ -294,7 +294,7 @@ public FormInput::getHTML() : string
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::getHTML() -   
-<div style="text-align: right"><a href="#formselect">[go to top]</a></div>
+[[go to top]](#formselect)
 
 ---
 ### readAdditionalXML
@@ -314,7 +314,7 @@ public FormInput::readAdditionalXML(\DOMElement $oXMLElement) : void
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::readAdditionalXML() -   
-<div style="text-align: right"><a href="#formselect">[go to top]</a></div>
+[[go to top]](#formselect)
 
 ---
 ### setClass
@@ -332,7 +332,7 @@ Any previously setting will be overwritten.
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formselect">[go to top]</a></div>
+[[go to top]](#formselect)
 
 ---
 ### setExpandFolder
@@ -350,7 +350,7 @@ public FormInput::setExpandFolder(string $strExpandFolder) : void
 | `strExpandFolder` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formselect">[go to top]</a></div>
+[[go to top]](#formselect)
 
 ---
 ### setID
@@ -368,7 +368,7 @@ public FormElement::setID(string $strID) : void
 | `strID` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formselect">[go to top]</a></div>
+[[go to top]](#formselect)
 
 ---
 ### setMaxLength
@@ -386,7 +386,7 @@ public FormInput::setMaxLength(int $iMaxLength) : void
 | `iMaxLength` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formselect">[go to top]</a></div>
+[[go to top]](#formselect)
 
 ---
 ### setPlaceholder
@@ -404,7 +404,7 @@ public FormInput::setPlaceholder(string $strPlaceholder) : void
 | `strPlaceholder` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formselect">[go to top]</a></div>
+[[go to top]](#formselect)
 
 ---
 ### setSelectImg
@@ -423,7 +423,7 @@ public FormInput::setSelectImg(string $strImg, string $strTitle = '') : void
 | `strTitle` | **string** | (default = &#039;&#039;) |
 
 
-<div style="text-align: right"><a href="#formselect">[go to top]</a></div>
+[[go to top]](#formselect)
 
 ---
 ### setSuffix
@@ -441,7 +441,7 @@ public FormInput::setSuffix(string $strSuffix) : void
 | `strSuffix` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formselect">[go to top]</a></div>
+[[go to top]](#formselect)
 
 ---
 ### setTabindex
@@ -462,7 +462,7 @@ Method is called from the PageGenerator after an element is added to the form.
 
 the number of indexes, the element needs
 
-<div style="text-align: right"><a href="#formselect">[go to top]</a></div>
+[[go to top]](#formselect)
 
 ---
 ### setTitle
@@ -480,7 +480,7 @@ public FormElement::setTitle(string $strTitle) : void
 | `strTitle` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formselect">[go to top]</a></div>
+[[go to top]](#formselect)
 
 ---
 

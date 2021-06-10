@@ -59,7 +59,7 @@ public FormFloat::__construct(string $strName, int|string $iSize, int $iDecimalP
 | `wFlags` | **int** | default value = 0 |
 
 
-<div style="text-align: right"><a href="#formfloat">[go to top]</a></div>
+[[go to top]](#formfloat)
 
 ---
 ### fromXML
@@ -83,7 +83,7 @@ public static FormFloat::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::fromXML() -   
-<div style="text-align: right"><a href="#formfloat">[go to top]</a></div>
+[[go to top]](#formfloat)
 
 ---
 
@@ -104,7 +104,7 @@ public FormElement::__construct(int $wFlags)
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formfloat">[go to top]</a></div>
+[[go to top]](#formfloat)
 
 ---
 ### addAttribute
@@ -123,7 +123,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formfloat">[go to top]</a></div>
+[[go to top]](#formfloat)
 
 ---
 ### addClass
@@ -141,7 +141,7 @@ Class is added to the existing classname separated with a blank
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formfloat">[go to top]</a></div>
+[[go to top]](#formfloat)
 
 ---
 ### addFlags
@@ -159,7 +159,7 @@ public FormElement::addFlags(int $wFlags) : void
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formfloat">[go to top]</a></div>
+[[go to top]](#formfloat)
 
 ---
 ### addStyle
@@ -178,7 +178,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formfloat">[go to top]</a></div>
+[[go to top]](#formfloat)
 
 ---
 ### fromXML
@@ -202,7 +202,7 @@ public static FormInput::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::fromXML() -   
-<div style="text-align: right"><a href="#formfloat">[go to top]</a></div>
+[[go to top]](#formfloat)
 
 ---
 ### getHTML
@@ -220,7 +220,7 @@ public FormInput::getHTML() : string
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::getHTML() -   
-<div style="text-align: right"><a href="#formfloat">[go to top]</a></div>
+[[go to top]](#formfloat)
 
 ---
 ### readAdditionalXML
@@ -240,7 +240,7 @@ public FormInput::readAdditionalXML(\DOMElement $oXMLElement) : void
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::readAdditionalXML() -   
-<div style="text-align: right"><a href="#formfloat">[go to top]</a></div>
+[[go to top]](#formfloat)
 
 ---
 ### setClass
@@ -258,7 +258,7 @@ Any previously setting will be overwritten.
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formfloat">[go to top]</a></div>
+[[go to top]](#formfloat)
 
 ---
 ### setExpandFolder
@@ -276,7 +276,7 @@ public FormInput::setExpandFolder(string $strExpandFolder) : void
 | `strExpandFolder` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formfloat">[go to top]</a></div>
+[[go to top]](#formfloat)
 
 ---
 ### setID
@@ -294,7 +294,7 @@ public FormElement::setID(string $strID) : void
 | `strID` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formfloat">[go to top]</a></div>
+[[go to top]](#formfloat)
 
 ---
 ### setMaxLength
@@ -312,7 +312,7 @@ public FormInput::setMaxLength(int $iMaxLength) : void
 | `iMaxLength` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formfloat">[go to top]</a></div>
+[[go to top]](#formfloat)
 
 ---
 ### setPlaceholder
@@ -330,7 +330,7 @@ public FormInput::setPlaceholder(string $strPlaceholder) : void
 | `strPlaceholder` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formfloat">[go to top]</a></div>
+[[go to top]](#formfloat)
 
 ---
 ### setSelectImg
@@ -349,7 +349,7 @@ public FormInput::setSelectImg(string $strImg, string $strTitle = '') : void
 | `strTitle` | **string** | (default = &#039;&#039;) |
 
 
-<div style="text-align: right"><a href="#formfloat">[go to top]</a></div>
+[[go to top]](#formfloat)
 
 ---
 ### setSuffix
@@ -367,7 +367,7 @@ public FormInput::setSuffix(string $strSuffix) : void
 | `strSuffix` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formfloat">[go to top]</a></div>
+[[go to top]](#formfloat)
 
 ---
 ### setTabindex
@@ -388,7 +388,7 @@ Method is called from the PageGenerator after an element is added to the form.
 
 the number of indexes, the element needs
 
-<div style="text-align: right"><a href="#formfloat">[go to top]</a></div>
+[[go to top]](#formfloat)
 
 ---
 ### setTitle
@@ -406,7 +406,7 @@ public FormElement::setTitle(string $strTitle) : void
 | `strTitle` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formfloat">[go to top]</a></div>
+[[go to top]](#formfloat)
 
 ---
 

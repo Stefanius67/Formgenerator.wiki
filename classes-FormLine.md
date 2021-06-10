@@ -57,7 +57,7 @@ With $strLabel = self::HR a horizontal line is created.
 | `strLabel` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formline">[go to top]</a></div>
+[[go to top]](#formline)
 
 ---
 ### add
@@ -79,7 +79,7 @@ each element added to this line.
 
 
 
-<div style="text-align: right"><a href="#formline">[go to top]</a></div>
+[[go to top]](#formline)
 
 ---
 ### fromXML
@@ -103,7 +103,7 @@ public static FormLine::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\F
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::fromXML() -   
-<div style="text-align: right"><a href="#formline">[go to top]</a></div>
+[[go to top]](#formline)
 
 ---
 ### getHTML
@@ -120,7 +120,7 @@ All direct child elements are generated inside this div.
 
 
 
-<div style="text-align: right"><a href="#formline">[go to top]</a></div>
+[[go to top]](#formline)
 
 ---
 
@@ -141,7 +141,7 @@ public FormElement::__construct(int $wFlags)
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formline">[go to top]</a></div>
+[[go to top]](#formline)
 
 ---
 ### add
@@ -162,7 +162,7 @@ public FormCollection::add(\SKien\Formgenerator\FormElementInterface $oElement) 
 
 
 
-<div style="text-align: right"><a href="#formline">[go to top]</a></div>
+[[go to top]](#formline)
 
 ---
 ### addAttribute
@@ -181,7 +181,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formline">[go to top]</a></div>
+[[go to top]](#formline)
 
 ---
 ### addClass
@@ -199,7 +199,7 @@ Class is added to the existing classname separated with a blank
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formline">[go to top]</a></div>
+[[go to top]](#formline)
 
 ---
 ### addDiv
@@ -222,7 +222,7 @@ public FormCollection::addDiv(int $iWidth, int $iAlign = FormDiv::CLEAR, string 
 
 created div element
 
-<div style="text-align: right"><a href="#formline">[go to top]</a></div>
+[[go to top]](#formline)
 
 ---
 ### addFieldSet
@@ -245,7 +245,7 @@ public FormCollection::addFieldSet(string $strLegend, string $strID = '', int $i
 
 
 
-<div style="text-align: right"><a href="#formline">[go to top]</a></div>
+[[go to top]](#formline)
 
 ---
 ### addFlags
@@ -263,7 +263,7 @@ public FormElement::addFlags(int $wFlags) : void
 | `wFlags` | **int** |  |
 
 
-<div style="text-align: right"><a href="#formline">[go to top]</a></div>
+[[go to top]](#formline)
 
 ---
 ### addLine
@@ -284,7 +284,7 @@ public FormCollection::addLine(string $strLabel = '&nbsp;') : \SKien\Formgenerat
 
 
 
-<div style="text-align: right"><a href="#formline">[go to top]</a></div>
+[[go to top]](#formline)
 
 ---
 ### addStyle
@@ -303,7 +303,7 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formline">[go to top]</a></div>
+[[go to top]](#formline)
 
 ---
 ### setClass
@@ -321,7 +321,7 @@ Any previously setting will be overwritten.
 | `strClass` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formline">[go to top]</a></div>
+[[go to top]](#formline)
 
 ---
 ### setColWidth
@@ -340,7 +340,7 @@ public FormCollection::setColWidth(array $aColWidth, string $strDim = '%') : voi
 | `strDim` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formline">[go to top]</a></div>
+[[go to top]](#formline)
 
 ---
 ### setID
@@ -358,7 +358,7 @@ public FormElement::setID(string $strID) : void
 | `strID` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formline">[go to top]</a></div>
+[[go to top]](#formline)
 
 ---
 ### setTitle
@@ -376,7 +376,7 @@ public FormElement::setTitle(string $strTitle) : void
 | `strTitle` | **string** |  |
 
 
-<div style="text-align: right"><a href="#formline">[go to top]</a></div>
+[[go to top]](#formline)
 
 ---
 
