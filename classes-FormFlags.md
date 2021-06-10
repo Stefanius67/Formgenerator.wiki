@@ -3,7 +3,7 @@ Full name:     **\SKien\Formgenerator\FormFlags**
 
 ---
 
-Class to handle all the different flags to control the form elements.
+**Class to handle all the different flags to control the form elements.**
 
 #### History
 - *2021-01-18*   initial version
@@ -58,18 +58,10 @@ Class to handle all the different flags to control the form elements.
 ## Methods
 
 ### __construct
-
 create a flag object
-
 ```php
 public FormFlags::__construct(int $wFlags)
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -80,24 +72,15 @@ public FormFlags::__construct(int $wFlags)
 
 
 
-
 ---
 ### add
-
 Add specified flags.
-
 ```php
 public FormFlags::add(int $wFlags)
 : void
 ```
 
 
-
-
-
-
-
-
 **Parameters:**
 
 | Parameter | Type | Description |
@@ -106,12 +89,9 @@ public FormFlags::add(int $wFlags)
 
 
 
-
 ---
 ### getButtonFlags
-
 Check if one of the selectbutton - flags is specified.
-
 ```php
 public FormFlags::getButtonFlags()
 : int
@@ -119,23 +99,14 @@ public FormFlags::getButtonFlags()
 
 
 
-
-
-
-
-
-
 **Return Type:** *int*
-
 
 
 
 
 ---
 ### getFlags
-
 Get current flags.
-
 ```php
 public FormFlags::getFlags()
 : int
@@ -143,63 +114,38 @@ public FormFlags::getFlags()
 
 
 
-
-
-
-
-
-
 **Return Type:** *int*
-
 
 
 
 
 ---
 ### isSet
-
 Check if one of the requested flags is set.
-
 ```php
 public FormFlags::isSet(int $wFlags)
 : bool
 ```
 
 
-
-
-
-
-
-
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `wFlags` | **int** |  |
-
 
 **Return Type:** *bool*
 
 
 
 
-
 ---
 ### remove
-
 Remove specified flag(s).
-
 ```php
 public FormFlags::remove(int $wFlags)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -207,7 +153,6 @@ public FormFlags::remove(int $wFlags)
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `wFlags` | **int** |  |
-
 
 
 

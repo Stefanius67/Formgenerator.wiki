@@ -4,7 +4,7 @@ Parent class:    **[\SKien\Formgenerator\FormElement](./classes-FormElemen
 
 ---
 
-Element to display image inside of a form.
+**Element to display image inside of a form.**
 
 
 
@@ -45,18 +45,10 @@ Element to display image inside of a form.
 ## Methods
 
 ### __construct
-
 Create image element.
-
 ```php
-public FormImage::__construct(string $strName, string|int $img, string $strOnClick, int $wFlags, string $strStyle = &#039;&#039;)
+public FormImage::__construct(string $strName, string|int $img, string $strOnClick, int $wFlags, string $strStyle = '')
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -71,22 +63,13 @@ public FormImage::__construct(string $strName, string|int $img, string $strOnCli
 
 
 
-
 ---
 ### bindTo
-
 Bind the image to an input field that contains the imagepath.
-
 ```php
 public FormImage::bindTo(string $strBoundTo)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -97,22 +80,13 @@ public FormImage::bindTo(string $strBoundTo)
 
 
 
-
 ---
 ### fromXML
-
 {@inheritDoc}
-
 ```php
 public static FormImage::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent)
 : ?\SKien\Formgenerator\FormElement
 ```
-
-
-
-* This method is **static**.
-
-
 
 
 **Parameters:**
@@ -122,32 +96,20 @@ public static FormImage::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\
 | `oXMLElement` | **\DOMElement** |  |
 | `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
 
-
 **Return Type:** *?\SKien\Formgenerator\FormElement*
 
 
 
-
 **See Also:**
-
 * \SKien\Formgenerator\FormElement::fromXML() -   
-
 
 ---
 ### getHTML
-
 Build the HTML-notation for the image.
-
 ```php
 public FormImage::getHTML()
 : string
 ```
-
-
-
-
-
-
 
 
 
@@ -156,22 +118,13 @@ public FormImage::getHTML()
 
 
 
-
 ---
 ### readAdditionalXML
-
 {@inheritDoc}
-
 ```php
 public FormImage::readAdditionalXML(\DOMElement $oXMLElement)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -181,27 +134,16 @@ public FormImage::readAdditionalXML(\DOMElement $oXMLElement)
 | `oXMLElement` | **\DOMElement** |  |
 
 
-
 **See Also:**
-
 * \SKien\Formgenerator\FormElement::readAdditionalXML() -   
-
 
 ---
 ### setDefault
-
 Set a default image, if no image set or the bounded input contains no data.
-
 ```php
 public FormImage::setDefault(string $strDefault)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -212,25 +154,16 @@ public FormImage::setDefault(string $strDefault)
 
 
 
-
 ---
 
 
 ## Inherited methods
 
 ### __construct
-
 Create any kind of form element.
-
 ```php
 public FormElement::__construct(int $wFlags)
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -241,23 +174,14 @@ public FormElement::__construct(int $wFlags)
 
 
 
-
 ---
 ### addAttribute
-
 Add any attribute.
-
 ```php
-public FormElement::addAttribute(string $strName, string $strValue = &#039;&#039;)
+public FormElement::addAttribute(string $strName, string $strValue = '')
 : void
 ```
-
 If the attribute allready exist, the value will be overwritten.
-
-
-
-
-
 
 **Parameters:**
 
@@ -268,23 +192,14 @@ If the attribute allready exist, the value will be overwritten.
 
 
 
-
 ---
 ### addClass
-
 Add additional class to element.
-
 ```php
 public FormElement::addClass(string $strClass)
 : void
 ```
-
 Class is added to the existing classname separated with a blank
-
-
-
-
-
 
 **Parameters:**
 
@@ -294,24 +209,15 @@ Class is added to the existing classname separated with a blank
 
 
 
-
 ---
 ### addFlags
-
 Add flags to element.
-
 ```php
 public FormElement::addFlags(int $wFlags)
 : void
 ```
 
 
-
-
-
-
-
-
 **Parameters:**
 
 | Parameter | Type | Description |
@@ -320,23 +226,14 @@ public FormElement::addFlags(int $wFlags)
 
 
 
-
 ---
 ### addStyle
-
 Add any style.
-
 ```php
 public FormElement::addStyle(string $strName, string $strValue)
 : void
 ```
-
 If the attribute allready exist, the value will be overwritten.
-
-
-
-
-
 
 **Parameters:**
 
@@ -347,23 +244,14 @@ If the attribute allready exist, the value will be overwritten.
 
 
 
-
 ---
 ### setClass
-
 Set the CSS class of the element.
-
 ```php
 public FormElement::setClass(string $strClass)
 : void
 ```
-
 Any previously setting will be overwritten.
-
-
-
-
-
 
 **Parameters:**
 
@@ -373,22 +261,13 @@ Any previously setting will be overwritten.
 
 
 
-
 ---
 ### setID
-
 Set ID for the element.
-
 ```php
 public FormElement::setID(string $strID)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -399,22 +278,13 @@ public FormElement::setID(string $strID)
 
 
 
-
 ---
 ### setTitle
-
 Set text for the elements title attribute.
-
 ```php
 public FormElement::setTitle(string $strTitle)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -422,7 +292,6 @@ public FormElement::setTitle(string $strTitle)
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `strTitle` | **string** |  |
-
 
 
 

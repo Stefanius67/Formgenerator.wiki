@@ -4,7 +4,7 @@ Parent class:    **[\SKien\Formgenerator\FormElement](./classes-FormElemen
 
 ---
 
-Base-class for all elements intended to get user input.
+**Base-class for all elements intended to get user input.**
 
 
 
@@ -38,18 +38,10 @@ Base-class for all elements intended to get user input.
 ## Methods
 
 ### __construct
-
 Create any kind of form element.
-
 ```php
 public FormInput::__construct(string $strName, int|string $size, int $wFlags, int $iMaxLength)
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -63,22 +55,13 @@ public FormInput::__construct(string $strName, int|string $size, int $wFlags, in
 
 
 
-
 ---
 ### fromXML
-
 {@inheritDoc}
-
 ```php
 public static FormInput::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent)
 : ?\SKien\Formgenerator\FormElement
 ```
-
-
-
-* This method is **static**.
-
-
 
 
 **Parameters:**
@@ -88,60 +71,37 @@ public static FormInput::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\
 | `oXMLElement` | **\DOMElement** |  |
 | `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
 
-
 **Return Type:** *?\SKien\Formgenerator\FormElement*
 
 
 
-
 **See Also:**
-
 * \SKien\Formgenerator\FormElement::fromXML() -   
-
 
 ---
 ### getHTML
-
 Build the HTML-notation for the input element.
-
 ```php
 public FormInput::getHTML()
 : string
 ```
-
 {@inheritDoc}
-
-
-
-
-
 
 
 **Return Type:** *string*
 
 
 
-
 **See Also:**
-
 * \SKien\Formgenerator\FormElement::getHTML() -   
-
 
 ---
 ### readAdditionalXML
-
 {@inheritDoc}
-
 ```php
 public FormInput::readAdditionalXML(\DOMElement $oXMLElement)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -151,27 +111,16 @@ public FormInput::readAdditionalXML(\DOMElement $oXMLElement)
 | `oXMLElement` | **\DOMElement** |  |
 
 
-
 **See Also:**
-
 * \SKien\Formgenerator\FormElement::readAdditionalXML() -   
-
 
 ---
 ### setExpandFolder
-
 Set the folder to expand when call the filemanager.
-
 ```php
 public FormInput::setExpandFolder(string $strExpandFolder)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -182,22 +131,13 @@ public FormInput::setExpandFolder(string $strExpandFolder)
 
 
 
-
 ---
 ### setMaxLength
-
 Set the maxlength attribute of the element.
-
 ```php
 public FormInput::setMaxLength(int $iMaxLength)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -208,22 +148,13 @@ public FormInput::setMaxLength(int $iMaxLength)
 
 
 
-
 ---
 ### setPlaceholder
-
 Set placeholder to display on empty input element.
-
 ```php
 public FormInput::setPlaceholder(string $strPlaceholder)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -234,22 +165,13 @@ public FormInput::setPlaceholder(string $strPlaceholder)
 
 
 
-
 ---
 ### setSelectImg
-
 set image and title for select-button (leave strImg blank for default 'search')
-
 ```php
-public FormInput::setSelectImg(string $strImg, string $strTitle = &#039;&#039;)
+public FormInput::setSelectImg(string $strImg, string $strTitle = '')
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -261,22 +183,13 @@ public FormInput::setSelectImg(string $strImg, string $strTitle = &#039;&#039;)
 
 
 
-
 ---
 ### setSuffix
-
-
 
 ```php
 public FormInput::setSuffix(string $strSuffix)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -287,23 +200,14 @@ public FormInput::setSuffix(string $strSuffix)
 
 
 
-
 ---
 ### setTabindex
-
 Set the tab index of the element.
-
 ```php
 public FormInput::setTabindex(int $iTabindex)
 : int
 ```
-
 Method is called from the PageGenerator after an element is added to the form.
-
-
-
-
-
 
 **Parameters:**
 
@@ -311,11 +215,9 @@ Method is called from the PageGenerator after an element is added to the form.
 |-----------|------|-------------|
 | `iTabindex` | **int** |  |
 
-
 **Return Type:** *int*
 
 the number of indexes, the element needs
-
 
 
 ---
@@ -324,18 +226,10 @@ the number of indexes, the element needs
 ## Inherited methods
 
 ### __construct
-
 Create any kind of form element.
-
 ```php
 public FormElement::__construct(int $wFlags)
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -346,23 +240,14 @@ public FormElement::__construct(int $wFlags)
 
 
 
-
 ---
 ### addAttribute
-
 Add any attribute.
-
 ```php
-public FormElement::addAttribute(string $strName, string $strValue = &#039;&#039;)
+public FormElement::addAttribute(string $strName, string $strValue = '')
 : void
 ```
-
 If the attribute allready exist, the value will be overwritten.
-
-
-
-
-
 
 **Parameters:**
 
@@ -373,23 +258,14 @@ If the attribute allready exist, the value will be overwritten.
 
 
 
-
 ---
 ### addClass
-
 Add additional class to element.
-
 ```php
 public FormElement::addClass(string $strClass)
 : void
 ```
-
 Class is added to the existing classname separated with a blank
-
-
-
-
-
 
 **Parameters:**
 
@@ -399,24 +275,15 @@ Class is added to the existing classname separated with a blank
 
 
 
-
 ---
 ### addFlags
-
 Add flags to element.
-
 ```php
 public FormElement::addFlags(int $wFlags)
 : void
 ```
 
 
-
-
-
-
-
-
 **Parameters:**
 
 | Parameter | Type | Description |
@@ -425,23 +292,14 @@ public FormElement::addFlags(int $wFlags)
 
 
 
-
 ---
 ### addStyle
-
 Add any style.
-
 ```php
 public FormElement::addStyle(string $strName, string $strValue)
 : void
 ```
-
 If the attribute allready exist, the value will be overwritten.
-
-
-
-
-
 
 **Parameters:**
 
@@ -452,23 +310,14 @@ If the attribute allready exist, the value will be overwritten.
 
 
 
-
 ---
 ### setClass
-
 Set the CSS class of the element.
-
 ```php
 public FormElement::setClass(string $strClass)
 : void
 ```
-
 Any previously setting will be overwritten.
-
-
-
-
-
 
 **Parameters:**
 
@@ -478,22 +327,13 @@ Any previously setting will be overwritten.
 
 
 
-
 ---
 ### setID
-
 Set ID for the element.
-
 ```php
 public FormElement::setID(string $strID)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -504,22 +344,13 @@ public FormElement::setID(string $strID)
 
 
 
-
 ---
 ### setTitle
-
 Set text for the elements title attribute.
-
 ```php
 public FormElement::setTitle(string $strTitle)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -527,7 +358,6 @@ public FormElement::setTitle(string $strTitle)
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `strTitle` | **string** |  |
-
 
 
 

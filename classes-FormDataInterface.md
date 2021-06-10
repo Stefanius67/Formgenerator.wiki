@@ -1,37 +1,36 @@
+## FormDataInterface
+Full name:     **\SKien\Formgenerator\FormDataInterface**    
+
 ---
-title: \SKien\Formgenerator\FormDataInterface
----
 
-# FormDataInterface
-
-Interface that must be implementet by the Data object that is passed
-as form data to the formgenerator
+**Interface that must be implementet by the Data object that is passed
+as form data to the formgenerator**
 
 
 
-* Full name: `\SKien\Formgenerator\FormDataInterface`
-* Parent interface: [](../../../classes.md)
 
+
+
+
+
+## Overview
+| Method | Description |
+|:---  |:---         |
+| [getSelectOptions](#getselectoptions) |The FormGenerator tries to get the select options for select fields through this method by the name of the input element.|
+| [getValue](#getvalue) |The FormGenerator tries to get the value for each input element through this method by the name of the input element.|
 
 
 ## Methods
 
-### getValue
-
-The FormGenerator tries to get the value for each input element through this
+### getSelectOptions
+The FormGenerator tries to get the select options for select fields through this
 method by the name of the input element.
-
 ```php
-public FormDataInterface::getValue(string $strName)
-: mixed
+public FormDataInterface::getSelectOptions(string $strName)
+: array
 ```
-
-The return type depends on the type of input element, the data is fetched for.
-
-
-
-
-
+The FormGenerator expects an associative array, where the key must contain the available
+option names and the value the associated value.
 
 **Parameters:**
 
@@ -39,31 +38,20 @@ The return type depends on the type of input element, the data is fetched for.
 |-----------|------|-------------|
 | `strName` | **string** |  |
 
-
-**Return Type:** *mixed*
-
+**Return Type:** *array*
 
 
 
 
 ---
-### getSelectOptions
-
-The FormGenerator tries to get the select options for select fields through this
+### getValue
+The FormGenerator tries to get the value for each input element through this
 method by the name of the input element.
-
 ```php
-public FormDataInterface::getSelectOptions(string $strName)
-: array
+public FormDataInterface::getValue(string $strName)
+: mixed
 ```
-
-The FormGenerator expects an associative array, where the key must contain the available
-option names and the value the associated value.
-
-
-
-
-
+The return type depends on the type of input element, the data is fetched for.
 
 **Parameters:**
 
@@ -71,9 +59,7 @@ option names and the value the associated value.
 |-----------|------|-------------|
 | `strName` | **string** |  |
 
-
-**Return Type:** *array*
-
+**Return Type:** *mixed*
 
 
 

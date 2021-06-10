@@ -1,15 +1,16 @@
+## FormElementInterface
+Full name:     **\SKien\Formgenerator\FormElementInterface**    
+
 ---
-title: \SKien\Formgenerator\FormElementInterface
----
 
-# FormElementInterface
-
-Interface all elements of a form have to implement.
+**Interface all elements of a form have to implement.**
 
 
 
-* Full name: `\SKien\Formgenerator\FormElementInterface`
-* Parent interface: [](../../../classes.md)
+
+
+
+
 
 
 

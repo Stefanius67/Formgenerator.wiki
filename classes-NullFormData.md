@@ -4,7 +4,7 @@ Parent class:    **[\SKien\Formgenerator\AbstractFormData](./classes-Abstr
 
 ---
 
-Empty FormData used to initialize FormGenerator Data member.
+**Empty FormData used to initialize FormGenerator Data member.**
 
 
 
@@ -26,18 +26,10 @@ Empty FormData used to initialize FormGenerator Data member.
 ## Methods
 
 ### __construct
-
 create empty array for both iterators.
-
 ```php
 public NullFormData::__construct()
 ```
-
-
-
-
-
-
 
 
 
@@ -49,49 +41,31 @@ public NullFormData::__construct()
 ## Inherited methods
 
 ### getSelectOptions
-
 Get the select options for specified element.
-
 ```php
 public AbstractFormData::getSelectOptions(string $strName)
 : array
 ```
 
 
-
-
-
-
-
-
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `strName` | **string** | name of the element |
-
 
 **Return Type:** *array*
 
 empty array, if no options for requested element available
 
 
-
 ---
 ### getValue
-
 Get the value for the specified element.
-
 ```php
 public AbstractFormData::getValue(string $strName)
 : mixed
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -100,28 +74,18 @@ public AbstractFormData::getValue(string $strName)
 |-----------|------|-------------|
 | `strName` | **string** | name of the element |
 
-
 **Return Type:** *mixed*
 
 empty string, if no value for requested element available
 
 
-
 ---
 ### setSelectOptions
-
 Set select options for specified element.
-
 ```php
 public AbstractFormData::setSelectOptions(string $strName, array $aOptions)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -133,22 +97,13 @@ public AbstractFormData::setSelectOptions(string $strName, array $aOptions)
 
 
 
-
 ---
 ### setValue
-
 Set value for specified element.
-
 ```php
 public AbstractFormData::setValue(string $strName, mixed $value)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -157,7 +112,6 @@ public AbstractFormData::setValue(string $strName, mixed $value)
 |-----------|------|-------------|
 | `strName` | **string** | name of the element |
 | `value` | **mixed** | value to set |
-
 
 
 

@@ -4,7 +4,7 @@ Parent class:    **[\SKien\Formgenerator\FormElement](./classes-FormElemen
 
 ---
 
-Static Text element.
+**Static Text element.**
 
 
 
@@ -31,18 +31,10 @@ Static Text element.
 ## Methods
 
 ### __construct
-
 Create a static text element.
-
 ```php
 public FormStatic::__construct(string $strText, int $wFlags)
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -54,22 +46,13 @@ public FormStatic::__construct(string $strText, int $wFlags)
 
 
 
-
 ---
 ### fromXML
-
 {@inheritDoc}
-
 ```php
 public static FormStatic::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent)
 : ?\SKien\Formgenerator\FormElement
 ```
-
-
-
-* This method is **static**.
-
-
 
 
 **Parameters:**
@@ -79,22 +62,16 @@ public static FormStatic::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator
 | `oXMLElement` | **\DOMElement** |  |
 | `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
 
-
 **Return Type:** *?\SKien\Formgenerator\FormElement*
 
 
 
-
 **See Also:**
-
 * \SKien\Formgenerator\FormElement::fromXML() -   
-
 
 ---
 ### getHTML
-
 Build the HTML-notation for the static text
-
 ```php
 public FormStatic::getHTML()
 : string
@@ -102,14 +79,7 @@ public FormStatic::getHTML()
 
 
 
-
-
-
-
-
-
 **Return Type:** *string*
-
 
 
 
@@ -120,18 +90,10 @@ public FormStatic::getHTML()
 ## Inherited methods
 
 ### __construct
-
 Create any kind of form element.
-
 ```php
 public FormElement::__construct(int $wFlags)
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -142,23 +104,14 @@ public FormElement::__construct(int $wFlags)
 
 
 
-
 ---
 ### addAttribute
-
 Add any attribute.
-
 ```php
-public FormElement::addAttribute(string $strName, string $strValue = &#039;&#039;)
+public FormElement::addAttribute(string $strName, string $strValue = '')
 : void
 ```
-
 If the attribute allready exist, the value will be overwritten.
-
-
-
-
-
 
 **Parameters:**
 
@@ -169,23 +122,14 @@ If the attribute allready exist, the value will be overwritten.
 
 
 
-
 ---
 ### addClass
-
 Add additional class to element.
-
 ```php
 public FormElement::addClass(string $strClass)
 : void
 ```
-
 Class is added to the existing classname separated with a blank
-
-
-
-
-
 
 **Parameters:**
 
@@ -195,24 +139,15 @@ Class is added to the existing classname separated with a blank
 
 
 
-
 ---
 ### addFlags
-
 Add flags to element.
-
 ```php
 public FormElement::addFlags(int $wFlags)
 : void
 ```
 
 
-
-
-
-
-
-
 **Parameters:**
 
 | Parameter | Type | Description |
@@ -221,23 +156,14 @@ public FormElement::addFlags(int $wFlags)
 
 
 
-
 ---
 ### addStyle
-
 Add any style.
-
 ```php
 public FormElement::addStyle(string $strName, string $strValue)
 : void
 ```
-
 If the attribute allready exist, the value will be overwritten.
-
-
-
-
-
 
 **Parameters:**
 
@@ -248,23 +174,14 @@ If the attribute allready exist, the value will be overwritten.
 
 
 
-
 ---
 ### setClass
-
 Set the CSS class of the element.
-
 ```php
 public FormElement::setClass(string $strClass)
 : void
 ```
-
 Any previously setting will be overwritten.
-
-
-
-
-
 
 **Parameters:**
 
@@ -274,22 +191,13 @@ Any previously setting will be overwritten.
 
 
 
-
 ---
 ### setID
-
 Set ID for the element.
-
 ```php
 public FormElement::setID(string $strID)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -300,22 +208,13 @@ public FormElement::setID(string $strID)
 
 
 
-
 ---
 ### setTitle
-
 Set text for the elements title attribute.
-
 ```php
 public FormElement::setTitle(string $strTitle)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -323,7 +222,6 @@ public FormElement::setTitle(string $strTitle)
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `strTitle` | **string** |  |
-
 
 
 

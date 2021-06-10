@@ -4,7 +4,7 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./classes-FormInput)**
 
 ---
 
-Checkbox input field.
+**Checkbox input field.**
 
 
 
@@ -39,20 +39,12 @@ Checkbox input field.
 ## Methods
 
 ### __construct
-
 Create a checkbox.
-
 ```php
-public FormCheck::__construct(string $strName, int $wFlags, string $strSuffix = &#039;&#039;)
+public FormCheck::__construct(string $strName, int $wFlags, string $strSuffix = '')
 ```
-
 As default, the value 'on' is submitted for a checked element. This value can be
 changed with the setBtnValue() method.<br/>
-
-
-
-
-
 
 **Parameters:**
 
@@ -64,22 +56,13 @@ changed with the setBtnValue() method.<br/>
 
 
 
-
 ---
 ### fromXML
-
 {@inheritDoc}
-
 ```php
 public static FormCheck::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent)
 : ?\SKien\Formgenerator\FormElement
 ```
-
-
-
-* This method is **static**.
-
-
 
 
 **Parameters:**
@@ -89,36 +72,24 @@ public static FormCheck::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\
 | `oXMLElement` | **\DOMElement** |  |
 | `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
 
-
 **Return Type:** *?\SKien\Formgenerator\FormElement*
 
 
 
-
 **See Also:**
-
 * \SKien\Formgenerator\FormElement::fromXML() -   
-
 
 ---
 ### getHTML
-
 Build the HTML-markup for the checkbox.
-
 ```php
 public FormCheck::getHTML()
 : string
 ```
-
 Checkbox is a special case, as it behaves particularly with regard to the transferred
 value and does not support read-only mode.
 There is special treatment for both cases, which is explained in more detail in the
 respective code areas bolow.
-
-
-
-
-
 
 
 **Return Type:** *string*
@@ -126,22 +97,13 @@ respective code areas bolow.
 
 
 
-
 ---
 ### readAdditionalXML
-
 {@inheritDoc}
-
 ```php
 public FormCheck::readAdditionalXML(\DOMElement $oXMLElement)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -151,27 +113,16 @@ public FormCheck::readAdditionalXML(\DOMElement $oXMLElement)
 | `oXMLElement` | **\DOMElement** |  |
 
 
-
 **See Also:**
-
 * \SKien\Formgenerator\FormElement::readAdditionalXML() -   
-
 
 ---
 ### setBtnValue
-
 Set the value that is posted, when the element is checked.
-
 ```php
 public FormCheck::setBtnValue(string $strBtnValue)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -182,25 +133,16 @@ public FormCheck::setBtnValue(string $strBtnValue)
 
 
 
-
 ---
 
 
 ## Inherited methods
 
 ### __construct
-
 Create any kind of form element.
-
 ```php
 public FormElement::__construct(int $wFlags)
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -211,23 +153,14 @@ public FormElement::__construct(int $wFlags)
 
 
 
-
 ---
 ### addAttribute
-
 Add any attribute.
-
 ```php
-public FormElement::addAttribute(string $strName, string $strValue = &#039;&#039;)
+public FormElement::addAttribute(string $strName, string $strValue = '')
 : void
 ```
-
 If the attribute allready exist, the value will be overwritten.
-
-
-
-
-
 
 **Parameters:**
 
@@ -238,23 +171,14 @@ If the attribute allready exist, the value will be overwritten.
 
 
 
-
 ---
 ### addClass
-
 Add additional class to element.
-
 ```php
 public FormElement::addClass(string $strClass)
 : void
 ```
-
 Class is added to the existing classname separated with a blank
-
-
-
-
-
 
 **Parameters:**
 
@@ -264,22 +188,13 @@ Class is added to the existing classname separated with a blank
 
 
 
-
 ---
 ### addFlags
-
 Add flags to element.
-
 ```php
 public FormElement::addFlags(int $wFlags)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -290,23 +205,14 @@ public FormElement::addFlags(int $wFlags)
 
 
 
-
 ---
 ### addStyle
-
 Add any style.
-
 ```php
 public FormElement::addStyle(string $strName, string $strValue)
 : void
 ```
-
 If the attribute allready exist, the value will be overwritten.
-
-
-
-
-
 
 **Parameters:**
 
@@ -317,22 +223,13 @@ If the attribute allready exist, the value will be overwritten.
 
 
 
-
 ---
 ### fromXML
-
 {@inheritDoc}
-
 ```php
 public static FormInput::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent)
 : ?\SKien\Formgenerator\FormElement
 ```
-
-
-
-* This method is **static**.
-
-
 
 
 **Parameters:**
@@ -342,60 +239,37 @@ public static FormInput::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\
 | `oXMLElement` | **\DOMElement** |  |
 | `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
 
-
 **Return Type:** *?\SKien\Formgenerator\FormElement*
 
 
 
-
 **See Also:**
-
 * \SKien\Formgenerator\FormElement::fromXML() -   
-
 
 ---
 ### getHTML
-
 Build the HTML-notation for the input element.
-
 ```php
 public FormInput::getHTML()
 : string
 ```
-
 {@inheritDoc}
-
-
-
-
-
 
 
 **Return Type:** *string*
 
 
 
-
 **See Also:**
-
 * \SKien\Formgenerator\FormElement::getHTML() -   
-
 
 ---
 ### readAdditionalXML
-
 {@inheritDoc}
-
 ```php
 public FormInput::readAdditionalXML(\DOMElement $oXMLElement)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -405,28 +279,17 @@ public FormInput::readAdditionalXML(\DOMElement $oXMLElement)
 | `oXMLElement` | **\DOMElement** |  |
 
 
-
 **See Also:**
-
 * \SKien\Formgenerator\FormElement::readAdditionalXML() -   
-
 
 ---
 ### setClass
-
 Set the CSS class of the element.
-
 ```php
 public FormElement::setClass(string $strClass)
 : void
 ```
-
 Any previously setting will be overwritten.
-
-
-
-
-
 
 **Parameters:**
 
@@ -436,22 +299,13 @@ Any previously setting will be overwritten.
 
 
 
-
 ---
 ### setExpandFolder
-
 Set the folder to expand when call the filemanager.
-
 ```php
 public FormInput::setExpandFolder(string $strExpandFolder)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -462,22 +316,13 @@ public FormInput::setExpandFolder(string $strExpandFolder)
 
 
 
-
 ---
 ### setID
-
 Set ID for the element.
-
 ```php
 public FormElement::setID(string $strID)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -488,22 +333,13 @@ public FormElement::setID(string $strID)
 
 
 
-
 ---
 ### setMaxLength
-
 Set the maxlength attribute of the element.
-
 ```php
 public FormInput::setMaxLength(int $iMaxLength)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -514,22 +350,13 @@ public FormInput::setMaxLength(int $iMaxLength)
 
 
 
-
 ---
 ### setPlaceholder
-
 Set placeholder to display on empty input element.
-
 ```php
 public FormInput::setPlaceholder(string $strPlaceholder)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -540,22 +367,13 @@ public FormInput::setPlaceholder(string $strPlaceholder)
 
 
 
-
 ---
 ### setSelectImg
-
 set image and title for select-button (leave strImg blank for default 'search')
-
 ```php
-public FormInput::setSelectImg(string $strImg, string $strTitle = &#039;&#039;)
+public FormInput::setSelectImg(string $strImg, string $strTitle = '')
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -567,22 +385,13 @@ public FormInput::setSelectImg(string $strImg, string $strTitle = &#039;&#039;)
 
 
 
-
 ---
 ### setSuffix
-
-
 
 ```php
 public FormInput::setSuffix(string $strSuffix)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -593,23 +402,14 @@ public FormInput::setSuffix(string $strSuffix)
 
 
 
-
 ---
 ### setTabindex
-
 Set the tab index of the element.
-
 ```php
 public FormInput::setTabindex(int $iTabindex)
 : int
 ```
-
 Method is called from the PageGenerator after an element is added to the form.
-
-
-
-
-
 
 **Parameters:**
 
@@ -617,28 +417,18 @@ Method is called from the PageGenerator after an element is added to the form.
 |-----------|------|-------------|
 | `iTabindex` | **int** |  |
 
-
 **Return Type:** *int*
 
 the number of indexes, the element needs
 
 
-
 ---
 ### setTitle
-
 Set text for the elements title attribute.
-
 ```php
 public FormElement::setTitle(string $strTitle)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -646,7 +436,6 @@ public FormElement::setTitle(string $strTitle)
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `strTitle` | **string** |  |
-
 
 
 

@@ -4,7 +4,7 @@ Parent class:    **[\SKien\Formgenerator\FormCollection](./classes-FormCol
 
 ---
 
-Represents a <div> inside of the form.
+**Represents a <div> inside of the form.**
 
 It can be used to arrange some fieldset horizontally or to group some
 elements for JS hide/show operations
@@ -46,18 +46,10 @@ elements for JS hide/show operations
 ## Methods
 
 ### __construct
-
 Create a Div element
-
 ```php
 public FormDiv::__construct(int $iWidth, int $iAlign = self::CLEAR)
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -69,22 +61,13 @@ public FormDiv::__construct(int $iWidth, int $iAlign = self::CLEAR)
 
 
 
-
 ---
 ### fromXML
-
 {@inheritDoc}
-
 ```php
 public static FormDiv::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent)
 : ?\SKien\Formgenerator\FormElement
 ```
-
-
-
-* This method is **static**.
-
-
 
 
 **Parameters:**
@@ -94,22 +77,16 @@ public static FormDiv::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\Fo
 | `oXMLElement` | **\DOMElement** |  |
 | `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
 
-
 **Return Type:** *?\SKien\Formgenerator\FormElement*
 
 
 
-
 **See Also:**
-
 * \SKien\Formgenerator\FormElement::fromXML() -   
-
 
 ---
 ### getHTML
-
 Build the HTML-notation for the div element.
-
 ```php
 public FormDiv::getHTML()
 : string
@@ -117,14 +94,7 @@ public FormDiv::getHTML()
 
 
 
-
-
-
-
-
-
 **Return Type:** *string*
-
 
 
 
@@ -135,18 +105,10 @@ public FormDiv::getHTML()
 ## Inherited methods
 
 ### __construct
-
 Create any kind of form element.
-
 ```php
 public FormElement::__construct(int $wFlags)
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -157,22 +119,13 @@ public FormElement::__construct(int $wFlags)
 
 
 
-
 ---
 ### add
-
 Add a child to this element.
-
 ```php
 public FormCollection::add(\SKien\Formgenerator\FormElementInterface $oElement)
 : \SKien\Formgenerator\FormElementInterface
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -181,29 +134,19 @@ public FormCollection::add(\SKien\Formgenerator\FormElementInterface $oElement)
 |-----------|------|-------------|
 | `oElement` | **\SKien\Formgenerator\FormElementInterface** |  |
 
-
 **Return Type:** *\SKien\Formgenerator\FormElementInterface*
-
 
 
 
 
 ---
 ### addAttribute
-
 Add any attribute.
-
 ```php
-public FormElement::addAttribute(string $strName, string $strValue = &#039;&#039;)
+public FormElement::addAttribute(string $strName, string $strValue = '')
 : void
 ```
-
 If the attribute allready exist, the value will be overwritten.
-
-
-
-
-
 
 **Parameters:**
 
@@ -214,23 +157,14 @@ If the attribute allready exist, the value will be overwritten.
 
 
 
-
 ---
 ### addClass
-
 Add additional class to element.
-
 ```php
 public FormElement::addClass(string $strClass)
 : void
 ```
-
 Class is added to the existing classname separated with a blank
-
-
-
-
-
 
 **Parameters:**
 
@@ -240,22 +174,13 @@ Class is added to the existing classname separated with a blank
 
 
 
-
 ---
 ### addDiv
-
 Add a new div as child.
-
 ```php
-public FormCollection::addDiv(int $iWidth, int $iAlign = FormDiv::CLEAR, string $strID = &#039;&#039;)
+public FormCollection::addDiv(int $iWidth, int $iAlign = FormDiv::CLEAR, string $strID = '')
 : \SKien\Formgenerator\FormDiv
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -266,28 +191,18 @@ public FormCollection::addDiv(int $iWidth, int $iAlign = FormDiv::CLEAR, string 
 | `iAlign` | **int** | align (FormDiv::NONE, FormDiv::LEFT, FormDiv::RIGHT, FormDiv::CLEAR) |
 | `strID` | **string** | ID of the div |
 
-
 **Return Type:** *\SKien\Formgenerator\FormDiv*
 
 created div element
 
 
-
 ---
 ### addFieldSet
-
 Add a new fieldset to the element.
-
 ```php
-public FormCollection::addFieldSet(string $strLegend, string $strID = &#039;&#039;, int $iType = FormFieldSet::TEXT)
+public FormCollection::addFieldSet(string $strLegend, string $strID = '', int $iType = FormFieldSet::TEXT)
 : \SKien\Formgenerator\FormFieldSet
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -298,28 +213,18 @@ public FormCollection::addFieldSet(string $strLegend, string $strID = &#039;&#03
 | `strID` | **string** |  |
 | `iType` | **int** | type of the legend (FormFieldSet::TEXT or FormFieldSet::IMAGE) |
 
-
 **Return Type:** *\SKien\Formgenerator\FormFieldSet*
-
 
 
 
 
 ---
 ### addFlags
-
 Add flags to element.
-
 ```php
 public FormElement::addFlags(int $wFlags)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -330,22 +235,13 @@ public FormElement::addFlags(int $wFlags)
 
 
 
-
 ---
 ### addLine
-
 Add new line to this fieldset
-
 ```php
-public FormCollection::addLine(string $strLabel = &#039;&amp;nbsp;&#039;)
+public FormCollection::addLine(string $strLabel = '&nbsp;')
 : \SKien\Formgenerator\FormLine
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -354,29 +250,19 @@ public FormCollection::addLine(string $strLabel = &#039;&amp;nbsp;&#039;)
 |-----------|------|-------------|
 | `strLabel` | **string** | (default: &#039;&amp;nbsp;&#039;) |
 
-
 **Return Type:** *\SKien\Formgenerator\FormLine*
-
 
 
 
 
 ---
 ### addStyle
-
 Add any style.
-
 ```php
 public FormElement::addStyle(string $strName, string $strValue)
 : void
 ```
-
 If the attribute allready exist, the value will be overwritten.
-
-
-
-
-
 
 **Parameters:**
 
@@ -387,23 +273,14 @@ If the attribute allready exist, the value will be overwritten.
 
 
 
-
 ---
 ### setClass
-
 Set the CSS class of the element.
-
 ```php
 public FormElement::setClass(string $strClass)
 : void
 ```
-
 Any previously setting will be overwritten.
-
-
-
-
-
 
 **Parameters:**
 
@@ -413,22 +290,13 @@ Any previously setting will be overwritten.
 
 
 
-
 ---
 ### setColWidth
-
 Set width for the cols included in this element.
-
 ```php
-public FormCollection::setColWidth(array $aColWidth, string $strDim = &#039;%&#039;)
+public FormCollection::setColWidth(array $aColWidth, string $strDim = '%')
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -440,22 +308,13 @@ public FormCollection::setColWidth(array $aColWidth, string $strDim = &#039;%&#0
 
 
 
-
 ---
 ### setID
-
 Set ID for the element.
-
 ```php
 public FormElement::setID(string $strID)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -466,22 +325,13 @@ public FormElement::setID(string $strID)
 
 
 
-
 ---
 ### setTitle
-
 Set text for the elements title attribute.
-
 ```php
 public FormElement::setTitle(string $strTitle)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -489,7 +339,6 @@ public FormElement::setTitle(string $strTitle)
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `strTitle` | **string** |  |
-
 
 
 

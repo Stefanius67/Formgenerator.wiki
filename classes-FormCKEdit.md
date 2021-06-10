@@ -4,7 +4,7 @@ Parent class:    **[\SKien\Formgenerator\FormTextArea](./classes-FormTextA
 
 ---
 
-WYSIWYG - HTML input using CKEditor.
+**WYSIWYG - HTML input using CKEditor.**
 
 uses CKEditor Version 4.15
 
@@ -80,18 +80,10 @@ RichFilemanager.md
 ## Methods
 
 ### __construct
-
 Creates a WYSIWYG editor.
-
 ```php
-public FormCKEdit::__construct(string $strName, int $iRows, string $strWidth = &#039;100%&#039;, int $wFlags)
+public FormCKEdit::__construct(string $strName, int $iRows, string $strWidth = '100%', int $wFlags)
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -105,24 +97,15 @@ public FormCKEdit::__construct(string $strName, int $iRows, string $strWidth = &
 
 
 
-
 ---
 ### addCustomButton
-
 Add custom button to the beginning of the toolbar.
-
 ```php
-public FormCKEdit::addCustomButton(string $strName, string $strFunction, string $strIcon = &#039;&#039;, int $iType = self::BTN_TEXT)
+public FormCKEdit::addCustomButton(string $strName, string $strFunction, string $strIcon = '', int $iType = self::BTN_TEXT)
 : void
 ```
-
 If icon specified take care it the path is absolute or relative to the script that
 containing this CKEditor.
-
-
-
-
-
 
 **Parameters:**
 
@@ -135,22 +118,13 @@ containing this CKEditor.
 
 
 
-
 ---
 ### fromXML
-
 {@inheritDoc}
-
 ```php
 public static FormCKEdit::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent)
 : ?\SKien\Formgenerator\FormElement
 ```
-
-
-
-* This method is **static**.
-
-
 
 
 **Parameters:**
@@ -160,32 +134,20 @@ public static FormCKEdit::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator
 | `oXMLElement` | **\DOMElement** |  |
 | `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
 
-
 **Return Type:** *?\SKien\Formgenerator\FormElement*
 
 
 
-
 **See Also:**
-
 * \SKien\Formgenerator\FormElement::fromXML() -   
-
 
 ---
 ### getStyle
-
 Build CKEditor specific styles.
-
 ```php
 public FormCKEdit::getStyle()
 : string
 ```
-
-
-
-
-
-
 
 
 
@@ -194,22 +156,13 @@ public FormCKEdit::getStyle()
 
 
 
-
 ---
 ### getToolbar
-
 Returns currently defined toolbar.
-
 ```php
 public FormCKEdit::getToolbar()
 : int
 ```
-
-
-
-
-
-
 
 
 
@@ -218,22 +171,13 @@ public FormCKEdit::getToolbar()
 
 
 
-
 ---
 ### readAdditionalXML
-
 {@inheritDoc}
-
 ```php
 public FormCKEdit::readAdditionalXML(\DOMElement $oXMLElement)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -243,27 +187,16 @@ public FormCKEdit::readAdditionalXML(\DOMElement $oXMLElement)
 | `oXMLElement` | **\DOMElement** |  |
 
 
-
 **See Also:**
-
 * \SKien\Formgenerator\FormElement::readAdditionalXML() -   
-
 
 ---
 ### setAllowedContent
-
 Specify allowed content (see documentation of CKEdit for details)
-
 ```php
-public FormCKEdit::setAllowedContent(string $strAllowedContent = &#039;&#039;)
+public FormCKEdit::setAllowedContent(string $strAllowedContent = '')
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -274,25 +207,16 @@ public FormCKEdit::setAllowedContent(string $strAllowedContent = &#039;&#039;)
 
 
 
-
 ---
 ### setBodyID
-
 Set the ID of the body.
-
 ```php
 public FormCKEdit::setBodyID(string $strBodyID)
 : void
 ```
-
 This is the ID of the 'Container' element in which the text to be edited here
 should be displayed. This ID is required so that the correct CSS selectors are
 used for the display here in the editor.
-
-
-
-
-
 
 **Parameters:**
 
@@ -302,22 +226,13 @@ used for the display here in the editor.
 
 
 
-
 ---
 ### setBrowseFolderImageLinkURL
-
-
 
 ```php
 public FormCKEdit::setBrowseFolderImageLinkURL(string $strBrowseFolderImageLinkURL)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -328,22 +243,13 @@ public FormCKEdit::setBrowseFolderImageLinkURL(string $strBrowseFolderImageLinkU
 
 
 
-
 ---
 ### setBrowseFolderImageURL
-
-
 
 ```php
 public FormCKEdit::setBrowseFolderImageURL(string $strBrowseFolderImageURL)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -354,22 +260,13 @@ public FormCKEdit::setBrowseFolderImageURL(string $strBrowseFolderImageURL)
 
 
 
-
 ---
 ### setBrowseFolderLinkURL
-
-
 
 ```php
 public FormCKEdit::setBrowseFolderLinkURL(string $strBrowseFolderLinkURL)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -380,22 +277,13 @@ public FormCKEdit::setBrowseFolderLinkURL(string $strBrowseFolderLinkURL)
 
 
 
-
 ---
 ### setContentsCss
-
 Set the CSS file to use in the edit area.
-
 ```php
 public FormCKEdit::setContentsCss(string $strContentsCss)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -406,22 +294,13 @@ public FormCKEdit::setContentsCss(string $strContentsCss)
 
 
 
-
 ---
 ### setToolbar
-
 Define toolbar to display.
-
 ```php
 public FormCKEdit::setToolbar(int $lToolbar)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -432,25 +311,16 @@ public FormCKEdit::setToolbar(int $lToolbar)
 
 
 
-
 ---
 
 
 ## Inherited methods
 
 ### __construct
-
 Create any kind of form element.
-
 ```php
 public FormElement::__construct(int $wFlags)
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -461,23 +331,14 @@ public FormElement::__construct(int $wFlags)
 
 
 
-
 ---
 ### addAttribute
-
 Add any attribute.
-
 ```php
-public FormElement::addAttribute(string $strName, string $strValue = &#039;&#039;)
+public FormElement::addAttribute(string $strName, string $strValue = '')
 : void
 ```
-
 If the attribute allready exist, the value will be overwritten.
-
-
-
-
-
 
 **Parameters:**
 
@@ -488,23 +349,14 @@ If the attribute allready exist, the value will be overwritten.
 
 
 
-
 ---
 ### addClass
-
 Add additional class to element.
-
 ```php
 public FormElement::addClass(string $strClass)
 : void
 ```
-
 Class is added to the existing classname separated with a blank
-
-
-
-
-
 
 **Parameters:**
 
@@ -514,22 +366,13 @@ Class is added to the existing classname separated with a blank
 
 
 
-
 ---
 ### addFlags
-
 Add flags to element.
-
 ```php
 public FormElement::addFlags(int $wFlags)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -540,23 +383,14 @@ public FormElement::addFlags(int $wFlags)
 
 
 
-
 ---
 ### addStyle
-
 Add any style.
-
 ```php
 public FormElement::addStyle(string $strName, string $strValue)
 : void
 ```
-
 If the attribute allready exist, the value will be overwritten.
-
-
-
-
-
 
 **Parameters:**
 
@@ -567,22 +401,13 @@ If the attribute allready exist, the value will be overwritten.
 
 
 
-
 ---
 ### fromXML
-
 {@inheritDoc}
-
 ```php
 public static FormInput::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent)
 : ?\SKien\Formgenerator\FormElement
 ```
-
-
-
-* This method is **static**.
-
-
 
 
 **Parameters:**
@@ -592,60 +417,37 @@ public static FormInput::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\
 | `oXMLElement` | **\DOMElement** |  |
 | `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
 
-
 **Return Type:** *?\SKien\Formgenerator\FormElement*
 
 
 
-
 **See Also:**
-
 * \SKien\Formgenerator\FormElement::fromXML() -   
-
 
 ---
 ### getHTML
-
 Build the HTML-notation for the input element.
-
 ```php
 public FormInput::getHTML()
 : string
 ```
-
 {@inheritDoc}
-
-
-
-
-
 
 
 **Return Type:** *string*
 
 
 
-
 **See Also:**
-
 * \SKien\Formgenerator\FormElement::getHTML() -   
-
 
 ---
 ### readAdditionalXML
-
 {@inheritDoc}
-
 ```php
 public FormInput::readAdditionalXML(\DOMElement $oXMLElement)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -655,28 +457,17 @@ public FormInput::readAdditionalXML(\DOMElement $oXMLElement)
 | `oXMLElement` | **\DOMElement** |  |
 
 
-
 **See Also:**
-
 * \SKien\Formgenerator\FormElement::readAdditionalXML() -   
-
 
 ---
 ### setClass
-
 Set the CSS class of the element.
-
 ```php
 public FormElement::setClass(string $strClass)
 : void
 ```
-
 Any previously setting will be overwritten.
-
-
-
-
-
 
 **Parameters:**
 
@@ -686,22 +477,13 @@ Any previously setting will be overwritten.
 
 
 
-
 ---
 ### setExpandFolder
-
 Set the folder to expand when call the filemanager.
-
 ```php
 public FormInput::setExpandFolder(string $strExpandFolder)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -712,22 +494,13 @@ public FormInput::setExpandFolder(string $strExpandFolder)
 
 
 
-
 ---
 ### setID
-
 Set ID for the element.
-
 ```php
 public FormElement::setID(string $strID)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -738,22 +511,13 @@ public FormElement::setID(string $strID)
 
 
 
-
 ---
 ### setMaxLength
-
 Set the maxlength attribute of the element.
-
 ```php
 public FormInput::setMaxLength(int $iMaxLength)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -764,22 +528,13 @@ public FormInput::setMaxLength(int $iMaxLength)
 
 
 
-
 ---
 ### setPlaceholder
-
 Set placeholder to display on empty input element.
-
 ```php
 public FormInput::setPlaceholder(string $strPlaceholder)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -790,22 +545,13 @@ public FormInput::setPlaceholder(string $strPlaceholder)
 
 
 
-
 ---
 ### setSelectImg
-
 set image and title for select-button (leave strImg blank for default 'search')
-
 ```php
-public FormInput::setSelectImg(string $strImg, string $strTitle = &#039;&#039;)
+public FormInput::setSelectImg(string $strImg, string $strTitle = '')
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -817,22 +563,13 @@ public FormInput::setSelectImg(string $strImg, string $strTitle = &#039;&#039;)
 
 
 
-
 ---
 ### setSuffix
-
-
 
 ```php
 public FormInput::setSuffix(string $strSuffix)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -843,23 +580,14 @@ public FormInput::setSuffix(string $strSuffix)
 
 
 
-
 ---
 ### setTabindex
-
 Set the tab index of the element.
-
 ```php
 public FormInput::setTabindex(int $iTabindex)
 : int
 ```
-
 Method is called from the PageGenerator after an element is added to the form.
-
-
-
-
-
 
 **Parameters:**
 
@@ -867,28 +595,18 @@ Method is called from the PageGenerator after an element is added to the form.
 |-----------|------|-------------|
 | `iTabindex` | **int** |  |
 
-
 **Return Type:** *int*
 
 the number of indexes, the element needs
 
 
-
 ---
 ### setTitle
-
 Set text for the elements title attribute.
-
 ```php
 public FormElement::setTitle(string $strTitle)
 : void
 ```
-
-
-
-
-
-
 
 
 **Parameters:**
@@ -896,7 +614,6 @@ public FormElement::setTitle(string $strTitle)
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `strTitle` | **string** |  |
-
 
 
 
