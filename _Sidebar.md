@@ -5,4 +5,4 @@
     * [Connecting the form with Data](./Quickstart#chapter-2)
   * [The Formelements](./The-Formelements)
     * [Class Hierarchy](./Class-Hierarchy)
-    * [Class Reference](./classes--index)
+    * [Class Reference](./class--Reference)
