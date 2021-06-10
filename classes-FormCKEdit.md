@@ -96,13 +96,14 @@ public FormCKEdit::__construct(string $strName, int $iRows, string $strWidth = '
 | `wFlags` | **int** |  |
 
 
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### addCustomButton
 Add custom button to the beginning of the toolbar.
 ```php
-public FormCKEdit::addCustomButton(string $strName, string $strFunction, string $strIcon = '', int $iType = self::BTN_TEXT)
-: void
+public FormCKEdit::addCustomButton(string $strName, string $strFunction, string $strIcon = '', int $iType = self::BTN_TEXT) : void
+
 ```
 If icon specified take care it the path is absolute or relative to the script that
 containing this CKEditor.
@@ -117,13 +118,14 @@ containing this CKEditor.
 | `iType` | **int** | Type of the button (FormCKEdit::BTN_TEXT, FormCKEdit::BTN_ICON or FormCKEdit::BTN_TXET_ICON) |
 
 
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### fromXML
 {@inheritDoc}
 ```php
-public static FormCKEdit::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent)
-: ?\SKien\Formgenerator\FormElement
+public static FormCKEdit::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
+
 ```
 
 
@@ -140,13 +142,14 @@ public static FormCKEdit::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::fromXML() -   
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### getStyle
 Build CKEditor specific styles.
 ```php
-public FormCKEdit::getStyle()
-: string
+public FormCKEdit::getStyle() : string
+
 ```
 
 
@@ -155,13 +158,14 @@ public FormCKEdit::getStyle()
 
 
 
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### getToolbar
 Returns currently defined toolbar.
 ```php
-public FormCKEdit::getToolbar()
-: int
+public FormCKEdit::getToolbar() : int
+
 ```
 
 
@@ -170,13 +174,14 @@ public FormCKEdit::getToolbar()
 
 
 
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### readAdditionalXML
 {@inheritDoc}
 ```php
-public FormCKEdit::readAdditionalXML(\DOMElement $oXMLElement)
-: void
+public FormCKEdit::readAdditionalXML(\DOMElement $oXMLElement) : void
+
 ```
 
 
@@ -189,13 +194,14 @@ public FormCKEdit::readAdditionalXML(\DOMElement $oXMLElement)
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::readAdditionalXML() -   
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### setAllowedContent
 Specify allowed content (see documentation of CKEdit for details)
 ```php
-public FormCKEdit::setAllowedContent(string $strAllowedContent = '')
-: void
+public FormCKEdit::setAllowedContent(string $strAllowedContent = '') : void
+
 ```
 
 
@@ -206,13 +212,14 @@ public FormCKEdit::setAllowedContent(string $strAllowedContent = '')
 | `strAllowedContent` | **string** | leave empty to allow everything (default) |
 
 
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### setBodyID
 Set the ID of the body.
 ```php
-public FormCKEdit::setBodyID(string $strBodyID)
-: void
+public FormCKEdit::setBodyID(string $strBodyID) : void
+
 ```
 This is the ID of the 'Container' element in which the text to be edited here
 should be displayed. This ID is required so that the correct CSS selectors are
@@ -225,13 +232,14 @@ used for the display here in the editor.
 | `strBodyID` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### setBrowseFolderImageLinkURL
 
 ```php
-public FormCKEdit::setBrowseFolderImageLinkURL(string $strBrowseFolderImageLinkURL)
-: void
+public FormCKEdit::setBrowseFolderImageLinkURL(string $strBrowseFolderImageLinkURL) : void
+
 ```
 
 
@@ -242,13 +250,14 @@ public FormCKEdit::setBrowseFolderImageLinkURL(string $strBrowseFolderImageLinkU
 | `strBrowseFolderImageLinkURL` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### setBrowseFolderImageURL
 
 ```php
-public FormCKEdit::setBrowseFolderImageURL(string $strBrowseFolderImageURL)
-: void
+public FormCKEdit::setBrowseFolderImageURL(string $strBrowseFolderImageURL) : void
+
 ```
 
 
@@ -259,13 +268,14 @@ public FormCKEdit::setBrowseFolderImageURL(string $strBrowseFolderImageURL)
 | `strBrowseFolderImageURL` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### setBrowseFolderLinkURL
 
 ```php
-public FormCKEdit::setBrowseFolderLinkURL(string $strBrowseFolderLinkURL)
-: void
+public FormCKEdit::setBrowseFolderLinkURL(string $strBrowseFolderLinkURL) : void
+
 ```
 
 
@@ -276,13 +286,14 @@ public FormCKEdit::setBrowseFolderLinkURL(string $strBrowseFolderLinkURL)
 | `strBrowseFolderLinkURL` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### setContentsCss
 Set the CSS file to use in the edit area.
 ```php
-public FormCKEdit::setContentsCss(string $strContentsCss)
-: void
+public FormCKEdit::setContentsCss(string $strContentsCss) : void
+
 ```
 
 
@@ -293,13 +304,14 @@ public FormCKEdit::setContentsCss(string $strContentsCss)
 | `strContentsCss` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### setToolbar
 Define toolbar to display.
 ```php
-public FormCKEdit::setToolbar(int $lToolbar)
-: void
+public FormCKEdit::setToolbar(int $lToolbar) : void
+
 ```
 
 
@@ -310,6 +322,7 @@ public FormCKEdit::setToolbar(int $lToolbar)
 | `lToolbar` | **int** |  |
 
 
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 
@@ -330,13 +343,14 @@ public FormElement::__construct(int $wFlags)
 | `wFlags` | **int** |  |
 
 
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### addAttribute
 Add any attribute.
 ```php
-public FormElement::addAttribute(string $strName, string $strValue = '')
-: void
+public FormElement::addAttribute(string $strName, string $strValue = '') : void
+
 ```
 If the attribute allready exist, the value will be overwritten.
 
@@ -348,13 +362,14 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### addClass
 Add additional class to element.
 ```php
-public FormElement::addClass(string $strClass)
-: void
+public FormElement::addClass(string $strClass) : void
+
 ```
 Class is added to the existing classname separated with a blank
 
@@ -365,13 +380,14 @@ Class is added to the existing classname separated with a blank
 | `strClass` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### addFlags
 Add flags to element.
 ```php
-public FormElement::addFlags(int $wFlags)
-: void
+public FormElement::addFlags(int $wFlags) : void
+
 ```
 
 
@@ -382,13 +398,14 @@ public FormElement::addFlags(int $wFlags)
 | `wFlags` | **int** |  |
 
 
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### addStyle
 Add any style.
 ```php
-public FormElement::addStyle(string $strName, string $strValue)
-: void
+public FormElement::addStyle(string $strName, string $strValue) : void
+
 ```
 If the attribute allready exist, the value will be overwritten.
 
@@ -400,13 +417,14 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### fromXML
 {@inheritDoc}
 ```php
-public static FormInput::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent)
-: ?\SKien\Formgenerator\FormElement
+public static FormInput::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
+
 ```
 
 
@@ -423,13 +441,14 @@ public static FormInput::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::fromXML() -   
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### getHTML
 Build the HTML-notation for the input element.
 ```php
-public FormInput::getHTML()
-: string
+public FormInput::getHTML() : string
+
 ```
 {@inheritDoc}
 
@@ -440,13 +459,14 @@ public FormInput::getHTML()
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::getHTML() -   
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### readAdditionalXML
 {@inheritDoc}
 ```php
-public FormInput::readAdditionalXML(\DOMElement $oXMLElement)
-: void
+public FormInput::readAdditionalXML(\DOMElement $oXMLElement) : void
+
 ```
 
 
@@ -459,13 +479,14 @@ public FormInput::readAdditionalXML(\DOMElement $oXMLElement)
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::readAdditionalXML() -   
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### setClass
 Set the CSS class of the element.
 ```php
-public FormElement::setClass(string $strClass)
-: void
+public FormElement::setClass(string $strClass) : void
+
 ```
 Any previously setting will be overwritten.
 
@@ -476,13 +497,14 @@ Any previously setting will be overwritten.
 | `strClass` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### setExpandFolder
 Set the folder to expand when call the filemanager.
 ```php
-public FormInput::setExpandFolder(string $strExpandFolder)
-: void
+public FormInput::setExpandFolder(string $strExpandFolder) : void
+
 ```
 
 
@@ -493,13 +515,14 @@ public FormInput::setExpandFolder(string $strExpandFolder)
 | `strExpandFolder` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### setID
 Set ID for the element.
 ```php
-public FormElement::setID(string $strID)
-: void
+public FormElement::setID(string $strID) : void
+
 ```
 
 
@@ -510,13 +533,14 @@ public FormElement::setID(string $strID)
 | `strID` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### setMaxLength
 Set the maxlength attribute of the element.
 ```php
-public FormInput::setMaxLength(int $iMaxLength)
-: void
+public FormInput::setMaxLength(int $iMaxLength) : void
+
 ```
 
 
@@ -527,13 +551,14 @@ public FormInput::setMaxLength(int $iMaxLength)
 | `iMaxLength` | **int** |  |
 
 
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### setPlaceholder
 Set placeholder to display on empty input element.
 ```php
-public FormInput::setPlaceholder(string $strPlaceholder)
-: void
+public FormInput::setPlaceholder(string $strPlaceholder) : void
+
 ```
 
 
@@ -544,13 +569,14 @@ public FormInput::setPlaceholder(string $strPlaceholder)
 | `strPlaceholder` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### setSelectImg
 set image and title for select-button (leave strImg blank for default 'search')
 ```php
-public FormInput::setSelectImg(string $strImg, string $strTitle = '')
-: void
+public FormInput::setSelectImg(string $strImg, string $strTitle = '') : void
+
 ```
 
 
@@ -562,13 +588,14 @@ public FormInput::setSelectImg(string $strImg, string $strTitle = '')
 | `strTitle` | **string** | (default = &#039;&#039;) |
 
 
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### setSuffix
 
 ```php
-public FormInput::setSuffix(string $strSuffix)
-: void
+public FormInput::setSuffix(string $strSuffix) : void
+
 ```
 
 
@@ -579,13 +606,14 @@ public FormInput::setSuffix(string $strSuffix)
 | `strSuffix` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### setTabindex
 Set the tab index of the element.
 ```php
-public FormInput::setTabindex(int $iTabindex)
-: int
+public FormInput::setTabindex(int $iTabindex) : int
+
 ```
 Method is called from the PageGenerator after an element is added to the form.
 
@@ -599,13 +627,14 @@ Method is called from the PageGenerator after an element is added to the form.
 
 the number of indexes, the element needs
 
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 ### setTitle
 Set text for the elements title attribute.
 ```php
-public FormElement::setTitle(string $strTitle)
-: void
+public FormElement::setTitle(string $strTitle) : void
+
 ```
 
 
@@ -616,6 +645,7 @@ public FormElement::setTitle(string $strTitle)
 | `strTitle` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formckedit">[go to top]</a></div>
 
 ---
 

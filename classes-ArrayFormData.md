@@ -40,6 +40,7 @@ public ArrayFormData::__construct(array $aData, array $aSelectOptions = [])
 | `aSelectOptions` | **array** | associative array &#039;name&#039; =&gt; selectoptions-array |
 
 
+<div style="text-align: right"><a href="#arrayformdata">[go to top]</a></div>
 
 ---
 
@@ -49,8 +50,8 @@ public ArrayFormData::__construct(array $aData, array $aSelectOptions = [])
 ### getSelectOptions
 Get the select options for specified element.
 ```php
-public AbstractFormData::getSelectOptions(string $strName)
-: array
+public AbstractFormData::getSelectOptions(string $strName) : array
+
 ```
 
 
@@ -64,13 +65,14 @@ public AbstractFormData::getSelectOptions(string $strName)
 
 empty array, if no options for requested element available
 
+<div style="text-align: right"><a href="#arrayformdata">[go to top]</a></div>
 
 ---
 ### getValue
 Get the value for the specified element.
 ```php
-public AbstractFormData::getValue(string $strName)
-: mixed
+public AbstractFormData::getValue(string $strName) : mixed
+
 ```
 
 
@@ -84,13 +86,14 @@ public AbstractFormData::getValue(string $strName)
 
 empty string, if no value for requested element available
 
+<div style="text-align: right"><a href="#arrayformdata">[go to top]</a></div>
 
 ---
 ### setSelectOptions
 Set select options for specified element.
 ```php
-public AbstractFormData::setSelectOptions(string $strName, array $aOptions)
-: void
+public AbstractFormData::setSelectOptions(string $strName, array $aOptions) : void
+
 ```
 
 
@@ -102,13 +105,14 @@ public AbstractFormData::setSelectOptions(string $strName, array $aOptions)
 | `aOptions` | **array** | associative array of &#039;option&#039; =&gt; value |
 
 
+<div style="text-align: right"><a href="#arrayformdata">[go to top]</a></div>
 
 ---
 ### setValue
 Set value for specified element.
 ```php
-public AbstractFormData::setValue(string $strName, mixed $value)
-: void
+public AbstractFormData::setValue(string $strName, mixed $value) : void
+
 ```
 
 
@@ -120,6 +124,7 @@ public AbstractFormData::setValue(string $strName, mixed $value)
 | `value` | **mixed** | value to set |
 
 
+<div style="text-align: right"><a href="#arrayformdata">[go to top]</a></div>
 
 ---
 

@@ -68,8 +68,8 @@ Parent class:    **[\SKien\Formgenerator\FormGenerator](./classes-FormGene
 ### getErrorMsg
 Get message to error occured.
 ```php
-public XMLForm::getErrorMsg()
-: string
+public XMLForm::getErrorMsg() : string
+
 ```
 May contain multiple lines in case of any XML formating errors.
 
@@ -78,13 +78,14 @@ May contain multiple lines in case of any XML formating errors.
 
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### loadXML
 Load form from the given XML file.
 ```php
-public XMLForm::loadXML(string $strXMLFile)
-: int
+public XMLForm::loadXML(string $strXMLFile) : int
+
 ```
 
 
@@ -98,13 +99,14 @@ public XMLForm::loadXML(string $strXMLFile)
 
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### setPlainError
 Format error message as plain text (\n instead of <br/> for multiline errors)
 ```php
-public XMLForm::setPlainError(bool $bPlainError)
-: void
+public XMLForm::setPlainError(bool $bPlainError) : void
+
 ```
 
 
@@ -115,13 +117,14 @@ public XMLForm::setPlainError(bool $bPlainError)
 | `bPlainError` | **bool** |  |
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### setSchemaValidation
 enable/disable the schema validation (default set to true)
 ```php
-public XMLForm::setSchemaValidation(bool $bSchemaValidate)
-: void
+public XMLForm::setSchemaValidation(bool $bSchemaValidate) : void
+
 ```
 
 
@@ -132,6 +135,7 @@ public XMLForm::setSchemaValidation(bool $bSchemaValidate)
 | `bSchemaValidate` | **bool** |  |
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 
@@ -152,13 +156,14 @@ public FormElement::__construct(int $wFlags)
 | `wFlags` | **int** |  |
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### add
 Add a child to this element.
 ```php
-public FormCollection::add(\SKien\Formgenerator\FormElementInterface $oElement)
-: \SKien\Formgenerator\FormElementInterface
+public FormCollection::add(\SKien\Formgenerator\FormElementInterface $oElement) : \SKien\Formgenerator\FormElementInterface
+
 ```
 
 
@@ -172,13 +177,14 @@ public FormCollection::add(\SKien\Formgenerator\FormElementInterface $oElement)
 
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### addAttribute
 Add any attribute.
 ```php
-public FormElement::addAttribute(string $strName, string $strValue = '')
-: void
+public FormElement::addAttribute(string $strName, string $strValue = '') : void
+
 ```
 If the attribute allready exist, the value will be overwritten.
 
@@ -190,13 +196,14 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### addClass
 Add additional class to element.
 ```php
-public FormElement::addClass(string $strClass)
-: void
+public FormElement::addClass(string $strClass) : void
+
 ```
 Class is added to the existing classname separated with a blank
 
@@ -207,13 +214,14 @@ Class is added to the existing classname separated with a blank
 | `strClass` | **string** |  |
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### addDiv
 Add a new div as child.
 ```php
-public FormCollection::addDiv(int $iWidth, int $iAlign = FormDiv::CLEAR, string $strID = '')
-: \SKien\Formgenerator\FormDiv
+public FormCollection::addDiv(int $iWidth, int $iAlign = FormDiv::CLEAR, string $strID = '') : \SKien\Formgenerator\FormDiv
+
 ```
 
 
@@ -229,13 +237,14 @@ public FormCollection::addDiv(int $iWidth, int $iAlign = FormDiv::CLEAR, string 
 
 created div element
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### addFieldSet
 Add a new fieldset to the element.
 ```php
-public FormCollection::addFieldSet(string $strLegend, string $strID = '', int $iType = FormFieldSet::TEXT)
-: \SKien\Formgenerator\FormFieldSet
+public FormCollection::addFieldSet(string $strLegend, string $strID = '', int $iType = FormFieldSet::TEXT) : \SKien\Formgenerator\FormFieldSet
+
 ```
 
 
@@ -251,13 +260,14 @@ public FormCollection::addFieldSet(string $strLegend, string $strID = '', int $i
 
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### addFlags
 Add flags to element.
 ```php
-public FormElement::addFlags(int $wFlags)
-: void
+public FormElement::addFlags(int $wFlags) : void
+
 ```
 
 
@@ -268,13 +278,14 @@ public FormElement::addFlags(int $wFlags)
 | `wFlags` | **int** |  |
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### addLine
 Add new line to this fieldset
 ```php
-public FormCollection::addLine(string $strLabel = '&nbsp;')
-: \SKien\Formgenerator\FormLine
+public FormCollection::addLine(string $strLabel = '&nbsp;') : \SKien\Formgenerator\FormLine
+
 ```
 
 
@@ -288,13 +299,14 @@ public FormCollection::addLine(string $strLabel = '&nbsp;')
 
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### addStyle
 Add any style.
 ```php
-public FormElement::addStyle(string $strName, string $strValue)
-: void
+public FormElement::addStyle(string $strName, string $strValue) : void
+
 ```
 If the attribute allready exist, the value will be overwritten.
 
@@ -306,13 +318,14 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### adjustColHeight
 Adjust the height of the two specified columns.
 ```php
-public FormGenerator::adjustColHeight(string $strCol1, string $strCol2)
-: void
+public FormGenerator::adjustColHeight(string $strCol1, string $strCol2) : void
+
 ```
 If we have two columns containing fieldset, the height pf both (... and the border)
 usually differs dependent on the contents. To prettify the output, the height of the
@@ -326,13 +339,14 @@ smaller columns is set to the height of the bigger one.
 | `strCol2` | **string** |  |
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### getConfig
 Get the configuration.
 ```php
-public FormGenerator::getConfig()
-: \SKien\Config\ConfigInterface
+public FormGenerator::getConfig() : \SKien\Config\ConfigInterface
+
 ```
 
 
@@ -341,13 +355,14 @@ public FormGenerator::getConfig()
 
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### getData
 Get the form data.
 ```php
-public FormGenerator::getData()
-: \SKien\Formgenerator\FormDataInterface
+public FormGenerator::getData() : \SKien\Formgenerator\FormDataInterface
+
 ```
 
 
@@ -356,13 +371,14 @@ public FormGenerator::getData()
 
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### getDebugMode
 Get state of the debug mode.
 ```php
-public FormGenerator::getDebugMode()
-: bool
+public FormGenerator::getDebugMode() : bool
+
 ```
 
 
@@ -371,13 +387,14 @@ public FormGenerator::getDebugMode()
 
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### getForm
 Create HTML for defined form.
 ```php
-public FormGenerator::getForm()
-: string
+public FormGenerator::getForm() : string
+
 ```
 
 
@@ -386,13 +403,14 @@ public FormGenerator::getForm()
 
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### getScript
 Build needed configuration for JS scripts.
 ```php
-public FormGenerator::getScript()
-: string
+public FormGenerator::getScript() : string
+
 ```
 - for validation
 - scripts of all childs that have own script
@@ -402,13 +420,14 @@ public FormGenerator::getScript()
 
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### getStyle
 Build needed CSS styles.
 ```php
-public FormGenerator::getStyle()
-: string
+public FormGenerator::getStyle() : string
+
 ```
 - body, if form width defined
 - styles of all childs that have own styles
@@ -418,13 +437,14 @@ public FormGenerator::getStyle()
 
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### setAction
 Set the action executed when submit the form.
 ```php
-public FormGenerator::setAction(string $strAction)
-: void
+public FormGenerator::setAction(string $strAction) : void
+
 ```
 If not changed here, <i><b>$_SERVER['QUERY_STRING']</b></i> is used.
 
@@ -435,13 +455,14 @@ If not changed here, <i><b>$_SERVER['QUERY_STRING']</b></i> is used.
 | `strAction` | **string** | (default = &#039;&#039;) |
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### setClass
 Set the CSS class of the element.
 ```php
-public FormElement::setClass(string $strClass)
-: void
+public FormElement::setClass(string $strClass) : void
+
 ```
 Any previously setting will be overwritten.
 
@@ -452,13 +473,14 @@ Any previously setting will be overwritten.
 | `strClass` | **string** |  |
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### setColWidth
 Set width for the cols included in this element.
 ```php
-public FormCollection::setColWidth(array $aColWidth, string $strDim = '%')
-: void
+public FormCollection::setColWidth(array $aColWidth, string $strDim = '%') : void
+
 ```
 
 
@@ -470,13 +492,14 @@ public FormCollection::setColWidth(array $aColWidth, string $strDim = '%')
 | `strDim` | **string** |  |
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### setConfig
 Set the configuration.
 ```php
-public FormGenerator::setConfig(\SKien\Config\ConfigInterface $oConfig)
-: void
+public FormGenerator::setConfig(\SKien\Config\ConfigInterface $oConfig) : void
+
 ```
 
 
@@ -487,13 +510,14 @@ public FormGenerator::setConfig(\SKien\Config\ConfigInterface $oConfig)
 | `oConfig` | **\SKien\Config\ConfigInterface** |  |
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### setData
 Set the form data.
 ```php
-public FormGenerator::setData(\SKien\Formgenerator\FormDataInterface $oData)
-: void
+public FormGenerator::setData(\SKien\Formgenerator\FormDataInterface $oData) : void
+
 ```
 
 
@@ -504,13 +528,14 @@ public FormGenerator::setData(\SKien\Formgenerator\FormDataInterface $oData)
 | `oData` | **\SKien\Formgenerator\FormDataInterface** |  |
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### setDebugMode
 Sets the debug mode to output more information.
 ```php
-public FormGenerator::setDebugMode(bool $bDebugMode)
-: void
+public FormGenerator::setDebugMode(bool $bDebugMode) : void
+
 ```
 Especialy for some elements, that need additional JS it can be helpfull to
 turn on the debug mode.
@@ -522,13 +547,14 @@ turn on the debug mode.
 | `bDebugMode` | **bool** |  |
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### setFormWidth
 Set explicit width of the form.
 ```php
-public FormGenerator::setFormWidth(int $iWidth)
-: void
+public FormGenerator::setFormWidth(int $iWidth) : void
+
 ```
 
 
@@ -539,13 +565,14 @@ public FormGenerator::setFormWidth(int $iWidth)
 | `iWidth` | **int** | width (-1 for default) |
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### setID
 Set ID for the element.
 ```php
-public FormElement::setID(string $strID)
-: void
+public FormElement::setID(string $strID) : void
+
 ```
 
 
@@ -556,13 +583,14 @@ public FormElement::setID(string $strID)
 | `strID` | **string** |  |
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### setImagePath
 Set the path to images.
 ```php
-public FormGenerator::setImagePath(string $strPath)
-: void
+public FormGenerator::setImagePath(string $strPath) : void
+
 ```
 
 
@@ -573,13 +601,14 @@ public FormGenerator::setImagePath(string $strPath)
 | `strPath` | **string** |  |
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### setReadOnly
 Sets the whole form to readonly.
 ```php
-public FormGenerator::setReadOnly(bool $bReadOnly)
-: void
+public FormGenerator::setReadOnly(bool $bReadOnly) : void
+
 ```
 All elements of the form set to disabled, Save/Cancel-Buttons are replaced
 with Close-Button
@@ -591,13 +620,14 @@ with Close-Button
 | `bReadOnly` | **bool** |  |
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### setTarget
 Set the target
 ```php
-public FormGenerator::setTarget(string $strFormTarget)
-: void
+public FormGenerator::setTarget(string $strFormTarget) : void
+
 ```
 
 
@@ -608,13 +638,14 @@ public FormGenerator::setTarget(string $strFormTarget)
 | `strFormTarget` | **string** |  |
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 ### setTitle
 Set text for the elements title attribute.
 ```php
-public FormElement::setTitle(string $strTitle)
-: void
+public FormElement::setTitle(string $strTitle) : void
+
 ```
 
 
@@ -625,6 +656,7 @@ public FormElement::setTitle(string $strTitle)
 | `strTitle` | **string** |  |
 
 
+<div style="text-align: right"><a href="#xmlform">[go to top]</a></div>
 
 ---
 

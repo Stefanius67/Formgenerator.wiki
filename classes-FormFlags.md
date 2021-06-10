@@ -71,13 +71,14 @@ public FormFlags::__construct(int $wFlags)
 | `wFlags` | **int** |  |
 
 
+<div style="text-align: right"><a href="#formflags">[go to top]</a></div>
 
 ---
 ### add
 Add specified flags.
 ```php
-public FormFlags::add(int $wFlags)
-: void
+public FormFlags::add(int $wFlags) : void
+
 ```
 
 
@@ -88,13 +89,14 @@ public FormFlags::add(int $wFlags)
 | `wFlags` | **int** |  |
 
 
+<div style="text-align: right"><a href="#formflags">[go to top]</a></div>
 
 ---
 ### getButtonFlags
 Check if one of the selectbutton - flags is specified.
 ```php
-public FormFlags::getButtonFlags()
-: int
+public FormFlags::getButtonFlags() : int
+
 ```
 
 
@@ -103,13 +105,14 @@ public FormFlags::getButtonFlags()
 
 
 
+<div style="text-align: right"><a href="#formflags">[go to top]</a></div>
 
 ---
 ### getFlags
 Get current flags.
 ```php
-public FormFlags::getFlags()
-: int
+public FormFlags::getFlags() : int
+
 ```
 
 
@@ -118,13 +121,14 @@ public FormFlags::getFlags()
 
 
 
+<div style="text-align: right"><a href="#formflags">[go to top]</a></div>
 
 ---
 ### isSet
 Check if one of the requested flags is set.
 ```php
-public FormFlags::isSet(int $wFlags)
-: bool
+public FormFlags::isSet(int $wFlags) : bool
+
 ```
 
 
@@ -138,13 +142,14 @@ public FormFlags::isSet(int $wFlags)
 
 
 
+<div style="text-align: right"><a href="#formflags">[go to top]</a></div>
 
 ---
 ### remove
 Remove specified flag(s).
 ```php
-public FormFlags::remove(int $wFlags)
-: void
+public FormFlags::remove(int $wFlags) : void
+
 ```
 
 
@@ -155,6 +160,7 @@ public FormFlags::remove(int $wFlags)
 | `wFlags` | **int** |  |
 
 
+<div style="text-align: right"><a href="#formflags">[go to top]</a></div>
 
 ---
 

@@ -57,13 +57,14 @@ With $strLabel = self::HR a horizontal line is created.
 | `strLabel` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formline">[go to top]</a></div>
 
 ---
 ### add
 Add a child to the line.
 ```php
-public FormLine::add(\SKien\Formgenerator\FormElementInterface $oElement)
-: \SKien\Formgenerator\FormElementInterface
+public FormLine::add(\SKien\Formgenerator\FormElementInterface $oElement) : \SKien\Formgenerator\FormElementInterface
+
 ```
 next col index is passed to the element and the col count is inkremented with
 each element added to this line.
@@ -78,13 +79,14 @@ each element added to this line.
 
 
 
+<div style="text-align: right"><a href="#formline">[go to top]</a></div>
 
 ---
 ### fromXML
 {@inheritDoc}
 ```php
-public static FormLine::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent)
-: ?\SKien\Formgenerator\FormElement
+public static FormLine::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
+
 ```
 
 
@@ -101,13 +103,14 @@ public static FormLine::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\F
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::fromXML() -   
+<div style="text-align: right"><a href="#formline">[go to top]</a></div>
 
 ---
 ### getHTML
 Build the HTML code for the element.
 ```php
-public FormLine::getHTML()
-: string
+public FormLine::getHTML() : string
+
 ```
 The line is 'abstract' and representet by a div. <br/>
 All direct child elements are generated inside this div.
@@ -117,6 +120,7 @@ All direct child elements are generated inside this div.
 
 
 
+<div style="text-align: right"><a href="#formline">[go to top]</a></div>
 
 ---
 
@@ -137,13 +141,14 @@ public FormElement::__construct(int $wFlags)
 | `wFlags` | **int** |  |
 
 
+<div style="text-align: right"><a href="#formline">[go to top]</a></div>
 
 ---
 ### add
 Add a child to this element.
 ```php
-public FormCollection::add(\SKien\Formgenerator\FormElementInterface $oElement)
-: \SKien\Formgenerator\FormElementInterface
+public FormCollection::add(\SKien\Formgenerator\FormElementInterface $oElement) : \SKien\Formgenerator\FormElementInterface
+
 ```
 
 
@@ -157,13 +162,14 @@ public FormCollection::add(\SKien\Formgenerator\FormElementInterface $oElement)
 
 
 
+<div style="text-align: right"><a href="#formline">[go to top]</a></div>
 
 ---
 ### addAttribute
 Add any attribute.
 ```php
-public FormElement::addAttribute(string $strName, string $strValue = '')
-: void
+public FormElement::addAttribute(string $strName, string $strValue = '') : void
+
 ```
 If the attribute allready exist, the value will be overwritten.
 
@@ -175,13 +181,14 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formline">[go to top]</a></div>
 
 ---
 ### addClass
 Add additional class to element.
 ```php
-public FormElement::addClass(string $strClass)
-: void
+public FormElement::addClass(string $strClass) : void
+
 ```
 Class is added to the existing classname separated with a blank
 
@@ -192,13 +199,14 @@ Class is added to the existing classname separated with a blank
 | `strClass` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formline">[go to top]</a></div>
 
 ---
 ### addDiv
 Add a new div as child.
 ```php
-public FormCollection::addDiv(int $iWidth, int $iAlign = FormDiv::CLEAR, string $strID = '')
-: \SKien\Formgenerator\FormDiv
+public FormCollection::addDiv(int $iWidth, int $iAlign = FormDiv::CLEAR, string $strID = '') : \SKien\Formgenerator\FormDiv
+
 ```
 
 
@@ -214,13 +222,14 @@ public FormCollection::addDiv(int $iWidth, int $iAlign = FormDiv::CLEAR, string 
 
 created div element
 
+<div style="text-align: right"><a href="#formline">[go to top]</a></div>
 
 ---
 ### addFieldSet
 Add a new fieldset to the element.
 ```php
-public FormCollection::addFieldSet(string $strLegend, string $strID = '', int $iType = FormFieldSet::TEXT)
-: \SKien\Formgenerator\FormFieldSet
+public FormCollection::addFieldSet(string $strLegend, string $strID = '', int $iType = FormFieldSet::TEXT) : \SKien\Formgenerator\FormFieldSet
+
 ```
 
 
@@ -236,13 +245,14 @@ public FormCollection::addFieldSet(string $strLegend, string $strID = '', int $i
 
 
 
+<div style="text-align: right"><a href="#formline">[go to top]</a></div>
 
 ---
 ### addFlags
 Add flags to element.
 ```php
-public FormElement::addFlags(int $wFlags)
-: void
+public FormElement::addFlags(int $wFlags) : void
+
 ```
 
 
@@ -253,13 +263,14 @@ public FormElement::addFlags(int $wFlags)
 | `wFlags` | **int** |  |
 
 
+<div style="text-align: right"><a href="#formline">[go to top]</a></div>
 
 ---
 ### addLine
 Add new line to this fieldset
 ```php
-public FormCollection::addLine(string $strLabel = '&nbsp;')
-: \SKien\Formgenerator\FormLine
+public FormCollection::addLine(string $strLabel = '&nbsp;') : \SKien\Formgenerator\FormLine
+
 ```
 
 
@@ -273,13 +284,14 @@ public FormCollection::addLine(string $strLabel = '&nbsp;')
 
 
 
+<div style="text-align: right"><a href="#formline">[go to top]</a></div>
 
 ---
 ### addStyle
 Add any style.
 ```php
-public FormElement::addStyle(string $strName, string $strValue)
-: void
+public FormElement::addStyle(string $strName, string $strValue) : void
+
 ```
 If the attribute allready exist, the value will be overwritten.
 
@@ -291,13 +303,14 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formline">[go to top]</a></div>
 
 ---
 ### setClass
 Set the CSS class of the element.
 ```php
-public FormElement::setClass(string $strClass)
-: void
+public FormElement::setClass(string $strClass) : void
+
 ```
 Any previously setting will be overwritten.
 
@@ -308,13 +321,14 @@ Any previously setting will be overwritten.
 | `strClass` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formline">[go to top]</a></div>
 
 ---
 ### setColWidth
 Set width for the cols included in this element.
 ```php
-public FormCollection::setColWidth(array $aColWidth, string $strDim = '%')
-: void
+public FormCollection::setColWidth(array $aColWidth, string $strDim = '%') : void
+
 ```
 
 
@@ -326,13 +340,14 @@ public FormCollection::setColWidth(array $aColWidth, string $strDim = '%')
 | `strDim` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formline">[go to top]</a></div>
 
 ---
 ### setID
 Set ID for the element.
 ```php
-public FormElement::setID(string $strID)
-: void
+public FormElement::setID(string $strID) : void
+
 ```
 
 
@@ -343,13 +358,14 @@ public FormElement::setID(string $strID)
 | `strID` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formline">[go to top]</a></div>
 
 ---
 ### setTitle
 Set text for the elements title attribute.
 ```php
-public FormElement::setTitle(string $strTitle)
-: void
+public FormElement::setTitle(string $strTitle) : void
+
 ```
 
 
@@ -360,6 +376,7 @@ public FormElement::setTitle(string $strTitle)
 | `strTitle` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formline">[go to top]</a></div>
 
 ---
 

@@ -26,8 +26,8 @@ as form data to the formgenerator**
 The FormGenerator tries to get the select options for select fields through this
 method by the name of the input element.
 ```php
-public FormDataInterface::getSelectOptions(string $strName)
-: array
+public FormDataInterface::getSelectOptions(string $strName) : array
+
 ```
 The FormGenerator expects an associative array, where the key must contain the available
 option names and the value the associated value.
@@ -42,14 +42,15 @@ option names and the value the associated value.
 
 
 
+<div style="text-align: right"><a href="#formdatainterface">[go to top]</a></div>
 
 ---
 ### getValue
 The FormGenerator tries to get the value for each input element through this
 method by the name of the input element.
 ```php
-public FormDataInterface::getValue(string $strName)
-: mixed
+public FormDataInterface::getValue(string $strName) : mixed
+
 ```
 The return type depends on the type of input element, the data is fetched for.
 
@@ -63,6 +64,7 @@ The return type depends on the type of input element, the data is fetched for.
 
 
 
+<div style="text-align: right"><a href="#formdatainterface">[go to top]</a></div>
 
 ---
 

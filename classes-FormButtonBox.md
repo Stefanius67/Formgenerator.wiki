@@ -70,13 +70,14 @@ public FormButtonBox::__construct(int $iBtns, int $wFlags)
 | `wFlags` | **int** |  |
 
 
+<div style="text-align: right"><a href="#formbuttonbox">[go to top]</a></div>
 
 ---
 ### addButton
 Add custom button to the buttonbox.
 ```php
-public FormButtonBox::addButton(string $strText, string $strID, int $iAfterBtn = self::LAST, bool $bSubmit = false)
-: void
+public FormButtonBox::addButton(string $strText, string $strID, int $iAfterBtn = self::LAST, bool $bSubmit = false) : void
+
 ```
 Position of the button inside the box can be specified with the param $iAfterBtn: <ul>
 <li> self::FIRST </li>
@@ -93,6 +94,7 @@ Position of the button inside the box can be specified with the param $iAfterBtn
 | `bSubmit` | **bool** | if true, the button submits the form. |
 
 
+<div style="text-align: right"><a href="#formbuttonbox">[go to top]</a></div>
 
 ---
 
@@ -113,13 +115,14 @@ public FormElement::__construct(int $wFlags)
 | `wFlags` | **int** |  |
 
 
+<div style="text-align: right"><a href="#formbuttonbox">[go to top]</a></div>
 
 ---
 ### addAttribute
 Add any attribute.
 ```php
-public FormElement::addAttribute(string $strName, string $strValue = '')
-: void
+public FormElement::addAttribute(string $strName, string $strValue = '') : void
+
 ```
 If the attribute allready exist, the value will be overwritten.
 
@@ -131,13 +134,14 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formbuttonbox">[go to top]</a></div>
 
 ---
 ### addClass
 Add additional class to element.
 ```php
-public FormElement::addClass(string $strClass)
-: void
+public FormElement::addClass(string $strClass) : void
+
 ```
 Class is added to the existing classname separated with a blank
 
@@ -148,13 +152,14 @@ Class is added to the existing classname separated with a blank
 | `strClass` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formbuttonbox">[go to top]</a></div>
 
 ---
 ### addFlags
 Add flags to element.
 ```php
-public FormElement::addFlags(int $wFlags)
-: void
+public FormElement::addFlags(int $wFlags) : void
+
 ```
 
 
@@ -165,13 +170,14 @@ public FormElement::addFlags(int $wFlags)
 | `wFlags` | **int** |  |
 
 
+<div style="text-align: right"><a href="#formbuttonbox">[go to top]</a></div>
 
 ---
 ### addStyle
 Add any style.
 ```php
-public FormElement::addStyle(string $strName, string $strValue)
-: void
+public FormElement::addStyle(string $strName, string $strValue) : void
+
 ```
 If the attribute allready exist, the value will be overwritten.
 
@@ -183,13 +189,14 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formbuttonbox">[go to top]</a></div>
 
 ---
 ### setClass
 Set the CSS class of the element.
 ```php
-public FormElement::setClass(string $strClass)
-: void
+public FormElement::setClass(string $strClass) : void
+
 ```
 Any previously setting will be overwritten.
 
@@ -200,13 +207,14 @@ Any previously setting will be overwritten.
 | `strClass` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formbuttonbox">[go to top]</a></div>
 
 ---
 ### setID
 Set ID for the element.
 ```php
-public FormElement::setID(string $strID)
-: void
+public FormElement::setID(string $strID) : void
+
 ```
 
 
@@ -217,13 +225,14 @@ public FormElement::setID(string $strID)
 | `strID` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formbuttonbox">[go to top]</a></div>
 
 ---
 ### setTitle
 Set text for the elements title attribute.
 ```php
-public FormElement::setTitle(string $strTitle)
-: void
+public FormElement::setTitle(string $strTitle) : void
+
 ```
 
 
@@ -234,6 +243,7 @@ public FormElement::setTitle(string $strTitle)
 | `strTitle` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formbuttonbox">[go to top]</a></div>
 
 ---
 

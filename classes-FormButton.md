@@ -57,13 +57,14 @@ alignment of the text within the button but the alignment of the button within t
 | `strStyle` | **string** | CSS style(s) (default: &#039;&#039;) |
 
 
+<div style="text-align: right"><a href="#formbutton">[go to top]</a></div>
 
 ---
 ### fromXML
 {@inheritDoc}
 ```php
-public static FormButton::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent)
-: ?\SKien\Formgenerator\FormElement
+public static FormButton::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
+
 ```
 
 
@@ -80,13 +81,14 @@ public static FormButton::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::fromXML() -   
+<div style="text-align: right"><a href="#formbutton">[go to top]</a></div>
 
 ---
 ### getHTML
 Build the HTML-notation for the button.
 ```php
-public FormButton::getHTML()
-: string
+public FormButton::getHTML() : string
+
 ```
 
 
@@ -95,6 +97,7 @@ public FormButton::getHTML()
 
 
 
+<div style="text-align: right"><a href="#formbutton">[go to top]</a></div>
 
 ---
 
@@ -115,13 +118,14 @@ public FormElement::__construct(int $wFlags)
 | `wFlags` | **int** |  |
 
 
+<div style="text-align: right"><a href="#formbutton">[go to top]</a></div>
 
 ---
 ### addAttribute
 Add any attribute.
 ```php
-public FormElement::addAttribute(string $strName, string $strValue = '')
-: void
+public FormElement::addAttribute(string $strName, string $strValue = '') : void
+
 ```
 If the attribute allready exist, the value will be overwritten.
 
@@ -133,13 +137,14 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formbutton">[go to top]</a></div>
 
 ---
 ### addClass
 Add additional class to element.
 ```php
-public FormElement::addClass(string $strClass)
-: void
+public FormElement::addClass(string $strClass) : void
+
 ```
 Class is added to the existing classname separated with a blank
 
@@ -150,13 +155,14 @@ Class is added to the existing classname separated with a blank
 | `strClass` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formbutton">[go to top]</a></div>
 
 ---
 ### addFlags
 Add flags to element.
 ```php
-public FormElement::addFlags(int $wFlags)
-: void
+public FormElement::addFlags(int $wFlags) : void
+
 ```
 
 
@@ -167,13 +173,14 @@ public FormElement::addFlags(int $wFlags)
 | `wFlags` | **int** |  |
 
 
+<div style="text-align: right"><a href="#formbutton">[go to top]</a></div>
 
 ---
 ### addStyle
 Add any style.
 ```php
-public FormElement::addStyle(string $strName, string $strValue)
-: void
+public FormElement::addStyle(string $strName, string $strValue) : void
+
 ```
 If the attribute allready exist, the value will be overwritten.
 
@@ -185,13 +192,14 @@ If the attribute allready exist, the value will be overwritten.
 | `strValue` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formbutton">[go to top]</a></div>
 
 ---
 ### fromXML
 {@inheritDoc}
 ```php
-public static FormInput::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent)
-: ?\SKien\Formgenerator\FormElement
+public static FormInput::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
+
 ```
 
 
@@ -208,13 +216,14 @@ public static FormInput::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::fromXML() -   
+<div style="text-align: right"><a href="#formbutton">[go to top]</a></div>
 
 ---
 ### getHTML
 Build the HTML-notation for the input element.
 ```php
-public FormInput::getHTML()
-: string
+public FormInput::getHTML() : string
+
 ```
 {@inheritDoc}
 
@@ -225,13 +234,14 @@ public FormInput::getHTML()
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::getHTML() -   
+<div style="text-align: right"><a href="#formbutton">[go to top]</a></div>
 
 ---
 ### readAdditionalXML
 {@inheritDoc}
 ```php
-public FormInput::readAdditionalXML(\DOMElement $oXMLElement)
-: void
+public FormInput::readAdditionalXML(\DOMElement $oXMLElement) : void
+
 ```
 
 
@@ -244,13 +254,14 @@ public FormInput::readAdditionalXML(\DOMElement $oXMLElement)
 
 **See Also:**
 * \SKien\Formgenerator\FormElement::readAdditionalXML() -   
+<div style="text-align: right"><a href="#formbutton">[go to top]</a></div>
 
 ---
 ### setClass
 Set the CSS class of the element.
 ```php
-public FormElement::setClass(string $strClass)
-: void
+public FormElement::setClass(string $strClass) : void
+
 ```
 Any previously setting will be overwritten.
 
@@ -261,13 +272,14 @@ Any previously setting will be overwritten.
 | `strClass` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formbutton">[go to top]</a></div>
 
 ---
 ### setExpandFolder
 Set the folder to expand when call the filemanager.
 ```php
-public FormInput::setExpandFolder(string $strExpandFolder)
-: void
+public FormInput::setExpandFolder(string $strExpandFolder) : void
+
 ```
 
 
@@ -278,13 +290,14 @@ public FormInput::setExpandFolder(string $strExpandFolder)
 | `strExpandFolder` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formbutton">[go to top]</a></div>
 
 ---
 ### setID
 Set ID for the element.
 ```php
-public FormElement::setID(string $strID)
-: void
+public FormElement::setID(string $strID) : void
+
 ```
 
 
@@ -295,13 +308,14 @@ public FormElement::setID(string $strID)
 | `strID` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formbutton">[go to top]</a></div>
 
 ---
 ### setMaxLength
 Set the maxlength attribute of the element.
 ```php
-public FormInput::setMaxLength(int $iMaxLength)
-: void
+public FormInput::setMaxLength(int $iMaxLength) : void
+
 ```
 
 
@@ -312,13 +326,14 @@ public FormInput::setMaxLength(int $iMaxLength)
 | `iMaxLength` | **int** |  |
 
 
+<div style="text-align: right"><a href="#formbutton">[go to top]</a></div>
 
 ---
 ### setPlaceholder
 Set placeholder to display on empty input element.
 ```php
-public FormInput::setPlaceholder(string $strPlaceholder)
-: void
+public FormInput::setPlaceholder(string $strPlaceholder) : void
+
 ```
 
 
@@ -329,13 +344,14 @@ public FormInput::setPlaceholder(string $strPlaceholder)
 | `strPlaceholder` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formbutton">[go to top]</a></div>
 
 ---
 ### setSelectImg
 set image and title for select-button (leave strImg blank for default 'search')
 ```php
-public FormInput::setSelectImg(string $strImg, string $strTitle = '')
-: void
+public FormInput::setSelectImg(string $strImg, string $strTitle = '') : void
+
 ```
 
 
@@ -347,13 +363,14 @@ public FormInput::setSelectImg(string $strImg, string $strTitle = '')
 | `strTitle` | **string** | (default = &#039;&#039;) |
 
 
+<div style="text-align: right"><a href="#formbutton">[go to top]</a></div>
 
 ---
 ### setSuffix
 
 ```php
-public FormInput::setSuffix(string $strSuffix)
-: void
+public FormInput::setSuffix(string $strSuffix) : void
+
 ```
 
 
@@ -364,13 +381,14 @@ public FormInput::setSuffix(string $strSuffix)
 | `strSuffix` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formbutton">[go to top]</a></div>
 
 ---
 ### setTabindex
 Set the tab index of the element.
 ```php
-public FormInput::setTabindex(int $iTabindex)
-: int
+public FormInput::setTabindex(int $iTabindex) : int
+
 ```
 Method is called from the PageGenerator after an element is added to the form.
 
@@ -384,13 +402,14 @@ Method is called from the PageGenerator after an element is added to the form.
 
 the number of indexes, the element needs
 
+<div style="text-align: right"><a href="#formbutton">[go to top]</a></div>
 
 ---
 ### setTitle
 Set text for the elements title attribute.
 ```php
-public FormElement::setTitle(string $strTitle)
-: void
+public FormElement::setTitle(string $strTitle) : void
+
 ```
 
 
@@ -401,6 +420,7 @@ public FormElement::setTitle(string $strTitle)
 | `strTitle` | **string** |  |
 
 
+<div style="text-align: right"><a href="#formbutton">[go to top]</a></div>
 
 ---
 
