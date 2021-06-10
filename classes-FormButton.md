@@ -1,6 +1,6 @@
 ## FormButton
-> Full name: `\SKien\Formgenerator\FormButton`  
-> Parent class: [\SKien\Formgenerator\FormInput](./classes-FormInput)
+Full name:     **\SKien\Formgenerator\FormButton**    
+Parent class:    **[\SKien\Formgenerator\FormInput](./classes-FormInput)**  
 ---
 
 HTML form button element (inpt type="button")

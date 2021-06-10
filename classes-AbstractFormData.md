@@ -1,7 +1,7 @@
 ## AbstractFormData
-> Full name: `\SKien\Formgenerator\AbstractFormData`  
-> This is an abstract class that cannot be instantiated directly  
-> This class implements: \SKien\Formgenerator\FormDataInterface  
+Full name:     **\SKien\Formgenerator\AbstractFormData**    
+Implements:    **\SKien\Formgenerator\FormDataInterface**  
+*This is an **abstract** class that cannot be instantiated directly*   
 ---
 
 Abstract class representing data for the FormGenerator.

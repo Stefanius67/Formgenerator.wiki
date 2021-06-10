@@ -1,10 +1,9 @@
-## AbstractFormData
-> Full name: `\SKien\Formgenerator\AbstractFormData`  
-> This is an abstract class that cannot be instantiated directly  
-> This class implements: \SKien\Formgenerator\FormDataInterface  
+## ArrayFormData
+Full name:     **\SKien\Formgenerator\ArrayFormData**    
+Parent class:    **[\SKien\Formgenerator\AbstractFormData](./classes-AbstractFormData)**  
 ---
 
-Abstract class representing data for the FormGenerator.
+Data Class for the FormGenerator that can be initialized with arrays.
 
 
 
@@ -15,6 +14,7 @@ Abstract class representing data for the FormGenerator.
 
 | Method | Description |
 |:---  |:---         |
+| [__construct](#__construct) |Creating an ArrayFormData instance.|
 | [getSelectOptions](#getselectoptions) |Get the select options for specified element.|
 | [getValue](#getvalue) |Get the value for the specified element.|
 | [setSelectOptions](#setselectoptions) |Set select options for specified element.|
@@ -22,6 +22,36 @@ Abstract class representing data for the FormGenerator.
 
 
 ## Methods
+
+### __construct
+
+Creating an ArrayFormData instance.
+
+```php
+public ArrayFormData::__construct(array $aData, array $aSelectOptions = [])
+```
+
+
+
+
+
+
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `aData` | **array** | associative array &#039;name&#039; =&gt; value |
+| `aSelectOptions` | **array** | associative array &#039;name&#039; =&gt; selectoptions-array |
+
+
+
+
+---
+
+
+## Inherited methods
 
 ### getSelectOptions
 
