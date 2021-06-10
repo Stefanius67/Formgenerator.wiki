@@ -48,7 +48,7 @@
 
 | Trait | Description |
 |---    |---          |
-| [XMLHelper](./classes/SKien/Formgenerator/XMLHelper.md) | Trait containing some Helper to generate the Form from XML-File|
+| [XMLHelper](./classes-XMLHelper) | Trait containing some Helper to generate the Form from XML-File|
 
 
 
@@ -56,8 +56,8 @@
 
 | Interface | Description |
 |---    |---          |
-| [FormDataInterface](./classes/SKien/Formgenerator/FormDataInterface.md) | Interface that must be implementet by the Data object that is passed<br />as form data to the formgenerator|
-| [FormElementInterface](./classes/SKien/Formgenerator/FormElementInterface.md) | Interface all elements of a form have to implement.|
+| [FormDataInterface](./classes-FormDataInterface) | Interface that must be implementet by the Data object that is passed<br />as form data to the formgenerator|
+| [FormElementInterface](./classes-FormElementInterface) | Interface all elements of a form have to implement.|
 
 
 

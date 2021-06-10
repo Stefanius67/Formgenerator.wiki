@@ -3,6 +3,6 @@
   * [Quickstart](./Quickstart)
     * [Designing the form](./Quickstart#chapter-1)
     * [Connecting the form with Data](./Quickstart#chapter-2)
-  * [The Formelements](./The Formelements)
+  * [The Formelements](./The-Formelements)
     * [Class Hierarchy](./Class-Hierarchy)
     * [Class Reference](./classes--index)
