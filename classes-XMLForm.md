@@ -1,6 +1,7 @@
 ## XMLForm
 Full name:     **\SKien\Formgenerator\XMLForm**    
 Parent class:    **[\SKien\Formgenerator\FormGenerator](./classes-FormGenerator)**  
+
 ---
 
 An instance of this class is the starting point of each form.
@@ -25,6 +26,7 @@ An instance of this class is the starting point of each form.
 
 
 
+## Overview
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Create any kind of form element.|

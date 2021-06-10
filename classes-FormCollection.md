@@ -2,6 +2,7 @@
 Full name:     **\SKien\Formgenerator\FormCollection**    
 Parent class:    **[\SKien\Formgenerator\FormElement](./classes-FormElement)**  
 *This is an **abstract** class that cannot be instantiated directly*   
+
 ---
 
 Base-class for all elements that can have child elements.
@@ -13,6 +14,7 @@ Base-class for all elements that can have child elements.
 
 
 
+## Overview
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Create any kind of collection|

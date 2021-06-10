@@ -1,6 +1,7 @@
 ## FormRadioGroup
 Full name:     **\SKien\Formgenerator\FormRadioGroup**    
 Parent class:    **[\SKien\Formgenerator\FormInput](./classes-FormInput)**  
+
 ---
 
 Radiogroup input.
@@ -12,6 +13,7 @@ Radiogroup input.
 
 
 
+## Overview
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Create a radio group.|

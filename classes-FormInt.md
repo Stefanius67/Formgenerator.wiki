@@ -1,6 +1,7 @@
 ## FormInt
 Full name:     **\SKien\Formgenerator\FormInt**    
 Parent class:    **[\SKien\Formgenerator\FormInput](./classes-FormInput)**  
+
 ---
 
 Input element for integer value.
@@ -12,6 +13,7 @@ Input element for integer value.
 
 
 
+## Overview
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Create any kind of form element.|

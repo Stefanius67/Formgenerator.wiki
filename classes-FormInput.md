@@ -1,6 +1,7 @@
 ## FormInput
 Full name:     **\SKien\Formgenerator\FormInput**    
 Parent class:    **[\SKien\Formgenerator\FormElement](./classes-FormElement)**  
+
 ---
 
 Base-class for all elements intended to get user input.
@@ -12,6 +13,7 @@ Base-class for all elements intended to get user input.
 
 
 
+## Overview
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Create any kind of form element.|

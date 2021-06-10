@@ -1,6 +1,7 @@
 ## FormCKEdit
 Full name:     **\SKien\Formgenerator\FormCKEdit**    
 Parent class:    **[\SKien\Formgenerator\FormTextArea](./classes-FormTextArea)**  
+
 ---
 
 WYSIWYG - HTML input using CKEditor.
@@ -44,6 +45,7 @@ RichFilemanager.md
 
 
 
+## Overview
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Creates a WYSIWYG editor.|

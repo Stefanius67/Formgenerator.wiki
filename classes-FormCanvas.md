@@ -1,6 +1,7 @@
 ## FormCanvas
 Full name:     **\SKien\Formgenerator\FormCanvas**    
 Parent class:    **[\SKien\Formgenerator\FormInput](./classes-FormInput)**  
+
 ---
 
 Canvas element.
@@ -12,6 +13,7 @@ Canvas element.
 
 
 
+## Overview
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Create o canvas element.|

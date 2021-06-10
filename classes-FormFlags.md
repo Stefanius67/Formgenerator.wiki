@@ -1,5 +1,6 @@
 ## FormFlags
 Full name:     **\SKien\Formgenerator\FormFlags**    
+
 ---
 
 Class to handle all the different flags to control the form elements.
@@ -43,6 +44,7 @@ Class to handle all the different flags to control the form elements.
 
 
 
+## Overview
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |create a flag object|

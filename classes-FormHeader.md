@@ -1,6 +1,7 @@
 ## FormHeader
 Full name:     **\SKien\Formgenerator\FormHeader**    
 Parent class:    **[\SKien\Formgenerator\FormElement](./classes-FormElement)**  
+
 ---
 
 Class to display a header line inside of the form.
@@ -12,6 +13,7 @@ Class to display a header line inside of the form.
 
 
 
+## Overview
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Create header element (<h2> header)|

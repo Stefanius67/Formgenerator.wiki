@@ -1,6 +1,7 @@
 ## FormCur
 Full name:     **\SKien\Formgenerator\FormCur**    
 Parent class:    **[\SKien\Formgenerator\FormFloat](./classes-FormFloat)**  
+
 ---
 
 Input field for currency value.
@@ -14,6 +15,7 @@ Special variant FormFloat with fixed two decimalpoints.
 
 
 
+## Overview
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Creates input field for currency values.|

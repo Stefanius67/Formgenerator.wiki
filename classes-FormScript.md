@@ -1,6 +1,7 @@
 ## FormScript
 Full name:     **\SKien\Formgenerator\FormScript**    
 Parent class:    **[\SKien\Formgenerator\FormElement](./classes-FormElement)**  
+
 ---
 
 Class to insert a script tag inside of the form.
@@ -12,6 +13,7 @@ Class to insert a script tag inside of the form.
 
 
 
+## Overview
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Create any kind of form element.|

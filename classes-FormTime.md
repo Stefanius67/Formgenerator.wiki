@@ -1,6 +1,7 @@
 ## FormTime
 Full name:     **\SKien\Formgenerator\FormTime**    
 Parent class:    **[\SKien\Formgenerator\FormInput](./classes-FormInput)**  
+
 ---
 
 Input field for time value.
@@ -13,6 +14,7 @@ Input field for time value.
 
 
 
+## Overview
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Creates input field for time values.|

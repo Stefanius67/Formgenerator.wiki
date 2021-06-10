@@ -1,6 +1,7 @@
 ## FormFieldSet
 Full name:     **\SKien\Formgenerator\FormFieldSet**    
 Parent class:    **[\SKien\Formgenerator\FormCollection](./classes-FormCollection)**  
+
 ---
 
 Class to create fieldset as parent of lines.
@@ -19,6 +20,7 @@ Class to create fieldset as parent of lines.
 
 
 
+## Overview
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Creates a legend element.|

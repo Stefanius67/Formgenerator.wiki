@@ -1,6 +1,7 @@
 ## ArrayFormData
 Full name:     **\SKien\Formgenerator\ArrayFormData**    
 Parent class:    **[\SKien\Formgenerator\AbstractFormData](./classes-AbstractFormData)**  
+
 ---
 
 Data Class for the FormGenerator that can be initialized with arrays.
@@ -12,6 +13,7 @@ Data Class for the FormGenerator that can be initialized with arrays.
 
 
 
+## Overview
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Creating an ArrayFormData instance.|

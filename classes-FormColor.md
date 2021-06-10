@@ -1,6 +1,7 @@
 ## FormColor
 Full name:     **\SKien\Formgenerator\FormColor**    
 Parent class:    **[\SKien\Formgenerator\FormInput](./classes-FormInput)**  
+
 ---
 
 Element to select Color.
@@ -19,6 +20,7 @@ Uses the JSColor - picker version 2.4.5  (https://jscolor.com/)
 
 
 
+## Overview
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Creates input field for color values.|

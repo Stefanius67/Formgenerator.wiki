@@ -1,6 +1,7 @@
 ## FormFloat
 Full name:     **\SKien\Formgenerator\FormFloat**    
 Parent class:    **[\SKien\Formgenerator\FormInput](./classes-FormInput)**  
+
 ---
 
 Input field for float value.
@@ -17,6 +18,7 @@ Default align is right - this can be overwritten ion the configuration.
 
 
 
+## Overview
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Creates input field for float values.|

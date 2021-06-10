@@ -1,6 +1,7 @@
 ## FormGenerator
 Full name:     **\SKien\Formgenerator\FormGenerator**    
 Parent class:    **[\SKien\Formgenerator\FormCollection](./classes-FormCollection)**  
+
 ---
 
 An instance of this class is the starting point of each form.
@@ -14,6 +15,7 @@ Before doing the formdefinition, some minimum prerequisites have to be fulfilled
 
 
 
+## Overview
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Create a FormGenerator.|

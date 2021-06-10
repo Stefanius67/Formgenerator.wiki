@@ -1,6 +1,7 @@
 ## FormLine
 Full name:     **\SKien\Formgenerator\FormLine**    
 Parent class:    **[\SKien\Formgenerator\FormCollection](./classes-FormCollection)**  
+
 ---
 
 Class to create a line starting with label.
@@ -19,6 +20,7 @@ Class to create a line starting with label.
 
 
 
+## Overview
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Create new line.|

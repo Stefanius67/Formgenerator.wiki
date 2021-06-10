@@ -1,6 +1,7 @@
 ## FormCheck
 Full name:     **\SKien\Formgenerator\FormCheck**    
 Parent class:    **[\SKien\Formgenerator\FormInput](./classes-FormInput)**  
+
 ---
 
 Checkbox input field.
@@ -12,6 +13,7 @@ Checkbox input field.
 
 
 
+## Overview
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Create a checkbox.|

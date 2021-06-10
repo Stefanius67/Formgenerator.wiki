@@ -1,6 +1,7 @@
 ## FormRange
 Full name:     **\SKien\Formgenerator\FormRange**    
 Parent class:    **[\SKien\Formgenerator\FormInput](./classes-FormInput)**  
+
 ---
 
 Range slider element
@@ -12,6 +13,7 @@ Range slider element
 
 
 
+## Overview
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Create any kind of form element.|
