@@ -46,7 +46,6 @@
 | Interface | Description |
 |---    |---          |
 | [FormDataInterface](./interface-FormDataInterface) | Interface that must be implementet by the Data object that is passed<br />as form data to the formgenerator|
-| [FormElementInterface](./interface-FormElementInterface) | Interface all elements of a form have to implement.|
 
 
 
