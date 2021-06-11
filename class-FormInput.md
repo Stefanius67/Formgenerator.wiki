@@ -51,7 +51,7 @@ public FormInput::__construct(string $strName, int|string $size, int $wFlags, in
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFlags](FormFlags)  
+* [\SKien\Formgenerator\FormFlags](class-FormFlags)  
 
 [[go to top]](#forminput)
 
@@ -74,7 +74,7 @@ Only available, if the richfilemanager is configured.
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFlags::BROWSE_SERVER](FormFlags#BROWSE_SERVER)  
+* [\SKien\Formgenerator\FormFlags::BROWSE_SERVER](class-FormFlags#BROWSE_SERVER)  
 
 [[go to top]](#forminput)
 
@@ -135,7 +135,7 @@ handler is called with the name of the element the select-button belongs to.
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFlags::ADD_SELBTN](FormFlags#ADD_SELBTN)  
+* [\SKien\Formgenerator\FormFlags::ADD_SELBTN](class-FormFlags#ADD_SELBTN)  
 
 [[go to top]](#forminput)
 

@@ -68,7 +68,7 @@ public static FormHeader::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](FormElement#fromXML())  
+* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromXML())  
 
 [[go to top]](#formheader)
 

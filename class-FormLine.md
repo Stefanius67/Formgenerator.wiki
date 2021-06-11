@@ -102,7 +102,7 @@ public static FormLine::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\F
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](FormElement#fromXML())  
+* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromXML())  
 
 [[go to top]](#formline)
 

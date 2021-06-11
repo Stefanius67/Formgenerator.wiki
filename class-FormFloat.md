@@ -79,7 +79,7 @@ public static FormFloat::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](FormElement#fromXML())  
+* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromXML())  
 
 [[go to top]](#formfloat)
 
@@ -198,7 +198,7 @@ Only available, if the richfilemanager is configured.
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFlags::BROWSE_SERVER](FormFlags#BROWSE_SERVER)  
+* [\SKien\Formgenerator\FormFlags::BROWSE_SERVER](class-FormFlags#BROWSE_SERVER)  
 
 [[go to top]](#formfloat)
 
@@ -277,7 +277,7 @@ handler is called with the name of the element the select-button belongs to.
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFlags::ADD_SELBTN](FormFlags#ADD_SELBTN)  
+* [\SKien\Formgenerator\FormFlags::ADD_SELBTN](class-FormFlags#ADD_SELBTN)  
 
 [[go to top]](#formfloat)
 

@@ -84,7 +84,7 @@ public static FormFieldSet::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerat
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](FormElement#fromXML())  
+* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromXML())  
 
 [[go to top]](#formfieldset)
 
@@ -121,7 +121,7 @@ public FormFieldSet::readAdditionalXML(\DOMElement $oXMLElement) : void
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormElement::readAdditionalXML()](FormElement#readAdditionalXML())  
+* [\SKien\Formgenerator\FormElement::readAdditionalXML()](class-FormElement#readAdditionalXML())  
 
 [[go to top]](#formfieldset)
 

@@ -75,7 +75,7 @@ public static FormInt::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\Fo
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](FormElement#fromXML())  
+* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromXML())  
 
 [[go to top]](#formint)
 
@@ -96,7 +96,7 @@ public FormInt::readAdditionalXML(\DOMElement $oXMLElement) : void
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormElement::readAdditionalXML()](FormElement#readAdditionalXML())  
+* [\SKien\Formgenerator\FormElement::readAdditionalXML()](class-FormElement#readAdditionalXML())  
 
 [[go to top]](#formint)
 
@@ -234,7 +234,7 @@ Only available, if the richfilemanager is configured.
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFlags::BROWSE_SERVER](FormFlags#BROWSE_SERVER)  
+* [\SKien\Formgenerator\FormFlags::BROWSE_SERVER](class-FormFlags#BROWSE_SERVER)  
 
 [[go to top]](#formint)
 
@@ -313,7 +313,7 @@ handler is called with the name of the element the select-button belongs to.
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFlags::ADD_SELBTN](FormFlags#ADD_SELBTN)  
+* [\SKien\Formgenerator\FormFlags::ADD_SELBTN](class-FormFlags#ADD_SELBTN)  
 
 [[go to top]](#formint)
 

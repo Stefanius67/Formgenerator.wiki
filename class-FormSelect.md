@@ -57,7 +57,7 @@ value is replaced by a button with text specified with setSelectBtnText.
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormSelect::setSelectBtnText()](FormSelect#setSelectBtnText())  
+* [\SKien\Formgenerator\FormSelect::setSelectBtnText()](class-FormSelect#setSelectBtnText())  
 
 [[go to top]](#formselect)
 
@@ -82,7 +82,7 @@ public static FormSelect::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](FormElement#fromXML())  
+* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromXML())  
 
 [[go to top]](#formselect)
 
@@ -119,7 +119,7 @@ public FormSelect::readAdditionalXML(\DOMElement $oXMLElement) : void
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormElement::readAdditionalXML()](FormElement#readAdditionalXML())  
+* [\SKien\Formgenerator\FormElement::readAdditionalXML()](class-FormElement#readAdditionalXML())  
 
 [[go to top]](#formselect)
 
@@ -276,7 +276,7 @@ Only available, if the richfilemanager is configured.
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFlags::BROWSE_SERVER](FormFlags#BROWSE_SERVER)  
+* [\SKien\Formgenerator\FormFlags::BROWSE_SERVER](class-FormFlags#BROWSE_SERVER)  
 
 [[go to top]](#formselect)
 
@@ -355,7 +355,7 @@ handler is called with the name of the element the select-button belongs to.
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFlags::ADD_SELBTN](FormFlags#ADD_SELBTN)  
+* [\SKien\Formgenerator\FormFlags::ADD_SELBTN](class-FormFlags#ADD_SELBTN)  
 
 [[go to top]](#formselect)
 
