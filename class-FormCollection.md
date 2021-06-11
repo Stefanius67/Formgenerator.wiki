@@ -162,25 +162,6 @@ public FormCollection::setColWidth(array $aColWidth, string $strDim = '%') : voi
 
 ## Inherited methods
 
-### __construct
-Create any kind of form element.
-```php
-public FormElement::__construct(int $wFlags)
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `wFlags` | **int** | any combination of FormFlag constants |
-
-
-**See Also:**
-* \SKien\Formgenerator\FormFlags -   
-[[go to top]](#formcollection)
-
----
 ### addAttribute
 Add any attribute.
 ```php

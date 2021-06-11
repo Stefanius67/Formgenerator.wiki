@@ -68,7 +68,8 @@ public static FormStatic::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator
 
 
 **See Also:**
-* \SKien\Formgenerator\FormElement::fromXML() -   
+* [\SKien\Formgenerator\FormElement::fromXML()](FormElement#fromXML())  
+
 [[go to top]](#formstatic)
 
 ---
@@ -92,25 +93,6 @@ public FormStatic::getHTML() : string
 
 ## Inherited methods
 
-### __construct
-Create any kind of form element.
-```php
-public FormElement::__construct(int $wFlags)
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `wFlags` | **int** | any combination of FormFlag constants |
-
-
-**See Also:**
-* \SKien\Formgenerator\FormFlags -   
-[[go to top]](#formstatic)
-
----
 ### addAttribute
 Add any attribute.
 ```php

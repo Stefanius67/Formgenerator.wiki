@@ -84,7 +84,8 @@ public static FormFieldSet::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerat
 
 
 **See Also:**
-* \SKien\Formgenerator\FormElement::fromXML() -   
+* [\SKien\Formgenerator\FormElement::fromXML()](FormElement#fromXML())  
+
 [[go to top]](#formfieldset)
 
 ---
@@ -120,7 +121,8 @@ public FormFieldSet::readAdditionalXML(\DOMElement $oXMLElement) : void
 
 
 **See Also:**
-* \SKien\Formgenerator\FormElement::readAdditionalXML() -   
+* [\SKien\Formgenerator\FormElement::readAdditionalXML()](FormElement#readAdditionalXML())  
+
 [[go to top]](#formfieldset)
 
 ---
@@ -146,25 +148,6 @@ The default-height is 12px.
 
 ## Inherited methods
 
-### __construct
-Create any kind of form element.
-```php
-public FormElement::__construct(int $wFlags)
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `wFlags` | **int** | any combination of FormFlag constants |
-
-
-**See Also:**
-* \SKien\Formgenerator\FormFlags -   
-[[go to top]](#formfieldset)
-
----
 ### add
 Add a child to this element.
 ```php

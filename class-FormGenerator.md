@@ -337,25 +337,6 @@ public FormGenerator::setTarget(string $strFormTarget) : void
 
 ## Inherited methods
 
-### __construct
-Create any kind of form element.
-```php
-public FormElement::__construct(int $wFlags)
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `wFlags` | **int** | any combination of FormFlag constants |
-
-
-**See Also:**
-* \SKien\Formgenerator\FormFlags -   
-[[go to top]](#formgenerator)
-
----
 ### add
 Add a child to this element.
 ```php

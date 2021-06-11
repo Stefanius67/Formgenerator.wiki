@@ -142,25 +142,6 @@ public XMLForm::setSchemaValidation(bool $bSchemaValidate) : void
 
 ## Inherited methods
 
-### __construct
-Create any kind of form element.
-```php
-public FormElement::__construct(int $wFlags)
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `wFlags` | **int** | any combination of FormFlag constants |
-
-
-**See Also:**
-* \SKien\Formgenerator\FormFlags -   
-[[go to top]](#xmlform)
-
----
 ### add
 Add a child to this element.
 ```php

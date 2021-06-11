@@ -24,16 +24,13 @@ Special variant FormFloat with fixed two decimalpoints.
 | [addFlags](#addflags) |Add flags to element.|
 | [addStyle](#addstyle) |Add any style.|
 | [fromXML](#fromxml) |{@inheritDoc}|
-| [getHTML](#gethtml) |Build the HTML-notation for the input element.|
-| [readAdditionalXML](#readadditionalxml) |{@inheritDoc}|
 | [setClass](#setclass) |Set the CSS class of the element.|
 | [setExpandFolder](#setexpandfolder) |Set the folder to expand when call the filemanager.|
 | [setID](#setid) |Set ID for the element.|
 | [setMaxLength](#setmaxlength) |Set the maxlength attribute of the element.|
 | [setPlaceholder](#setplaceholder) |Set placeholder to display on empty input element.|
-| [setSelectImg](#setselectimg) |set image and title for select-button (leave strImg blank for default 'search')|
-| [setSuffix](#setsuffix) ||
-| [setTabindex](#settabindex) |Set the tab index of the element.|
+| [setSelectImg](#setselectimg) |Set image and title for select-button.|
+| [setSuffix](#setsuffix) |Set a suffix that is outputed after the element.|
 | [setTitle](#settitle) |Set text for the elements title attribute.|
 
 
@@ -51,7 +48,7 @@ public FormCur::__construct(string $strName, int|string $iSize, int $wFlags)
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `strName` | **string** |  |
-| `iSize` | **int|string** |  |
+| `iSize` | **int &#124; string** |  |
 | `wFlags` | **int** | default value = 0 |
 
 
@@ -78,7 +75,8 @@ public static FormCur::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\Fo
 
 
 **See Also:**
-* \SKien\Formgenerator\FormElement::fromXML() -   
+* [\SKien\Formgenerator\FormElement::fromXML()](FormElement#fromXML())  
+
 [[go to top]](#formcur)
 
 ---
@@ -86,25 +84,6 @@ public static FormCur::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\Fo
 
 ## Inherited methods
 
-### __construct
-Create any kind of form element.
-```php
-public FormElement::__construct(int $wFlags)
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `wFlags` | **int** | any combination of FormFlag constants |
-
-
-**See Also:**
-* \SKien\Formgenerator\FormFlags -   
-[[go to top]](#formcur)
-
----
 ### addAttribute
 Add any attribute.
 ```php
@@ -182,7 +161,7 @@ If the style allready exist, the value will be overwritten.
 ### fromXML
 {@inheritDoc}
 ```php
-public static FormInput::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
+public static FormFloat::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
 
 ```
 
@@ -199,45 +178,8 @@ public static FormInput::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\
 
 
 **See Also:**
-* \SKien\Formgenerator\FormElement::fromXML() -   
-[[go to top]](#formcur)
+* [\SKien\Formgenerator\FormElement::fromXML()](FormElement#fromXML())  
 
----
-### getHTML
-Build the HTML-notation for the input element.
-```php
-public FormInput::getHTML() : string
-
-```
-{@inheritDoc}
-
-
-**Return Type:** *string*
-
-
-
-**See Also:**
-* \SKien\Formgenerator\FormElement::getHTML() -   
-[[go to top]](#formcur)
-
----
-### readAdditionalXML
-{@inheritDoc}
-```php
-public FormInput::readAdditionalXML(\DOMElement $oXMLElement) : void
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-
-
-**See Also:**
-* \SKien\Formgenerator\FormElement::readAdditionalXML() -   
 [[go to top]](#formcur)
 
 ---
@@ -265,7 +207,9 @@ Set the folder to expand when call the filemanager.
 public FormInput::setExpandFolder(string $strExpandFolder) : void
 
 ```
-
+The `FormFlag::BROWSE_SERVER` flag have to be set with the constructor or with the
+`addFlags()` method.
+Only available, if the richfilemanager is configured.
 
 **Parameters:**
 
@@ -273,6 +217,9 @@ public FormInput::setExpandFolder(string $strExpandFolder) : void
 |-----------|------|-------------|
 | `strExpandFolder` | **string** |  |
 
+
+**See Also:**
+* [\SKien\Formgenerator\FormFlags::BROWSE_SERVER](FormFlags#BROWSE_SERVER)  
 
 [[go to top]](#formcur)
 
@@ -332,26 +279,32 @@ public FormInput::setPlaceholder(string $strPlaceholder) : void
 
 ---
 ### setSelectImg
-set image and title for select-button (leave strImg blank for default 'search')
+Set image and title for select-button.
 ```php
 public FormInput::setSelectImg(string $strImg, string $strTitle = '') : void
 
 ```
-
+The `FormFlag::ADD_SELBTN` flag have to be set with the constructor or with the
+`addFlags()` method.
+When the select button is clicked, the JS function `OnSelect(strField)` is called
+with the name of the element.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strImg` | **string** |  |
+| `strImg` | **string** | image to display (leave blank for default &#039;search&#039; - button) |
 | `strTitle` | **string** | (default = &#039;&#039;) |
 
+
+**See Also:**
+* [\SKien\Formgenerator\FormFlags::ADD_SELBTN](FormFlags#ADD_SELBTN)  
 
 [[go to top]](#formcur)
 
 ---
 ### setSuffix
-
+Set a suffix that is outputed after the element.
 ```php
 public FormInput::setSuffix(string $strSuffix) : void
 
@@ -364,27 +317,6 @@ public FormInput::setSuffix(string $strSuffix) : void
 |-----------|------|-------------|
 | `strSuffix` | **string** |  |
 
-
-[[go to top]](#formcur)
-
----
-### setTabindex
-Set the tab index of the element.
-```php
-public FormInput::setTabindex(int $iTabindex) : int
-
-```
-Method is called from the PageGenerator after an element is added to the form.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `iTabindex` | **int** |  |
-
-**Return Type:** *int*
-
-the number of indexes, the element needs
 
 [[go to top]](#formcur)
 

@@ -56,7 +56,7 @@ public FormImage::__construct(string $strName, string|int $img, string $strOnCli
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `strName` | **string** |  |
-| `img` | **string|int** | image to display or index to a standard image |
+| `img` | **string &#124; int** | image to display or index to a standard image |
 | `strOnClick` | **string** | JS onclick() handler |
 | `wFlags` | **int** |  |
 | `strStyle` | **string** | CSS style (default &#039;&#039;) |
@@ -103,7 +103,8 @@ public static FormImage::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\
 
 
 **See Also:**
-* \SKien\Formgenerator\FormElement::fromXML() -   
+* [\SKien\Formgenerator\FormElement::fromXML()](FormElement#fromXML())  
+
 [[go to top]](#formimage)
 
 ---
@@ -139,7 +140,8 @@ public FormImage::readAdditionalXML(\DOMElement $oXMLElement) : void
 
 
 **See Also:**
-* \SKien\Formgenerator\FormElement::readAdditionalXML() -   
+* [\SKien\Formgenerator\FormElement::readAdditionalXML()](FormElement#readAdditionalXML())  
+
 [[go to top]](#formimage)
 
 ---
@@ -165,25 +167,6 @@ public FormImage::setDefault(string $strDefault) : void
 
 ## Inherited methods
 
-### __construct
-Create any kind of form element.
-```php
-public FormElement::__construct(int $wFlags)
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `wFlags` | **int** | any combination of FormFlag constants |
-
-
-**See Also:**
-* \SKien\Formgenerator\FormFlags -   
-[[go to top]](#formimage)
-
----
 ### addAttribute
 Add any attribute.
 ```php

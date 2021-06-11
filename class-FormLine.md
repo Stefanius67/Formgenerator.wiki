@@ -102,7 +102,8 @@ public static FormLine::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\F
 
 
 **See Also:**
-* \SKien\Formgenerator\FormElement::fromXML() -   
+* [\SKien\Formgenerator\FormElement::fromXML()](FormElement#fromXML())  
+
 [[go to top]](#formline)
 
 ---
@@ -127,25 +128,6 @@ All direct child elements are generated inside this div.
 
 ## Inherited methods
 
-### __construct
-Create any kind of form element.
-```php
-public FormElement::__construct(int $wFlags)
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `wFlags` | **int** | any combination of FormFlag constants |
-
-
-**See Also:**
-* \SKien\Formgenerator\FormFlags -   
-[[go to top]](#formline)
-
----
 ### add
 Add a child to this element.
 ```php
