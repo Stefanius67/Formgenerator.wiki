@@ -348,9 +348,11 @@ public FormElement::__construct(int $wFlags)
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `wFlags` | **int** |  |
+| `wFlags` | **int** | any combination of FormFlag constants |
 
 
+**See Also:**
+* \SKien\Formgenerator\FormFlags -   
 [[go to top]](#formgenerator)
 
 ---
@@ -387,8 +389,8 @@ If the attribute allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** |  |
-| `strValue` | **string** |  |
+| `strName` | **string** | attribute name |
+| `strValue` | **string** | attribute value |
 
 
 [[go to top]](#formgenerator)
@@ -503,14 +505,14 @@ Add any style.
 public FormElement::addStyle(string $strName, string $strValue) : void
 
 ```
-If the attribute allready exist, the value will be overwritten.
+If the style allready exist, the value will be overwritten.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** |  |
-| `strValue` | **string** |  |
+| `strName` | **string** | style |
+| `strValue` | **string** | value |
 
 
 [[go to top]](#formgenerator)

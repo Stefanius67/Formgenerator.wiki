@@ -4,7 +4,7 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**
 
 ---
 
-**HTML form button element (inpt type="button")**
+**HTML form button element (input type="button")**
 
 
 
@@ -22,7 +22,7 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**
 | [addFlags](#addflags) |Add flags to element.|
 | [addStyle](#addstyle) |Add any style.|
 | [fromXML](#fromxml) |{@inheritDoc}|
-| [getHTML](#gethtml) |Build the HTML-notation for the button.|
+| [getHTML](#gethtml) |Build the HTML-notation for the input element.|
 | [readAdditionalXML](#readadditionalxml) |{@inheritDoc}|
 | [setClass](#setclass) |Set the CSS class of the element.|
 | [setExpandFolder](#setexpandfolder) |Set the folder to expand when call the filemanager.|
@@ -60,46 +60,6 @@ alignment of the text within the button but the alignment of the button within t
 [[go to top]](#formbutton)
 
 ---
-### fromXML
-{@inheritDoc}
-```php
-public static FormButton::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-| `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
-
-**Return Type:** *?\SKien\Formgenerator\FormElement*
-
-
-
-**See Also:**
-* \SKien\Formgenerator\FormElement::fromXML() -   
-[[go to top]](#formbutton)
-
----
-### getHTML
-Build the HTML-notation for the button.
-```php
-public FormButton::getHTML() : string
-
-```
-
-
-
-**Return Type:** *string*
-
-
-
-[[go to top]](#formbutton)
-
----
 
 
 ## Inherited methods
@@ -115,9 +75,11 @@ public FormElement::__construct(int $wFlags)
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `wFlags` | **int** |  |
+| `wFlags` | **int** | any combination of FormFlag constants |
 
 
+**See Also:**
+* \SKien\Formgenerator\FormFlags -   
 [[go to top]](#formbutton)
 
 ---
@@ -133,8 +95,8 @@ If the attribute allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** |  |
-| `strValue` | **string** |  |
+| `strName` | **string** | attribute name |
+| `strValue` | **string** | attribute value |
 
 
 [[go to top]](#formbutton)
@@ -182,14 +144,14 @@ Add any style.
 public FormElement::addStyle(string $strName, string $strValue) : void
 
 ```
-If the attribute allready exist, the value will be overwritten.
+If the style allready exist, the value will be overwritten.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** |  |
-| `strValue` | **string** |  |
+| `strName` | **string** | style |
+| `strValue` | **string** | value |
 
 
 [[go to top]](#formbutton)

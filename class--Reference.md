@@ -9,7 +9,7 @@
 |---    |---          |
 | [AbstractFormData](./class-AbstractFormData) | Abstract class representing data for the FormGenerator.|
 | [ArrayFormData](./class-ArrayFormData) | Data Class for the FormGenerator that can be initialized with arrays.|
-| [FormButton](./class-FormButton) | HTML form button element (inpt type=&quot;button&quot;)|
+| [FormButton](./class-FormButton) | HTML form button element (input type=&quot;button&quot;)|
 | [FormButtonBox](./class-FormButtonBox) | Button-Box with standard buttons to control the form.|
 | [FormCKEdit](./class-FormCKEdit) | WYSIWYG - HTML input using CKEditor.|
 | [FormCanvas](./class-FormCanvas) | Canvas element.|
