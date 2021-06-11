@@ -278,8 +278,8 @@ public FormInput::setSelectImg(string $strImg, string $strTitle = '') : void
 ```
 The `FormFlag::ADD_SELBTN` flag have to be set with the constructor or with the
 `addFlags()` method.
-When the select button is clicked, the JS function `OnSelect(strField)` is called
-with the name of the element.
+To handle the select button click, define  JS function `OnSelect(strField)`. The
+handler is called with the name of the element the select-button belongs to.
 
 **Parameters:**
 
