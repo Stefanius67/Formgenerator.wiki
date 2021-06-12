@@ -154,17 +154,18 @@ Add a child to this element.
 public FormCollection::add(\SKien\Formgenerator\FormElementInterface $oElement) : \SKien\Formgenerator\FormElementInterface
 
 ```
-
+Some properties of the element to add (parent, tabindex, ...) are changed/set
+with the call of this method.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `oElement` | **\SKien\Formgenerator\FormElementInterface** |  |
+| `oElement` | **\SKien\Formgenerator\FormElementInterface** | element to add |
 
 **Return Type:** *\SKien\Formgenerator\FormElementInterface*
 
-
+added element
 
 [[go to top]](#formfieldset)
 
@@ -219,12 +220,15 @@ public FormCollection::addDiv(int $iWidth, int $iAlign = FormDiv::CLEAR, string 
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `iWidth` | **int** | width of the div in percent |
-| `iAlign` | **int** | align (FormDiv::NONE, FormDiv::LEFT, FormDiv::RIGHT, FormDiv::CLEAR) |
+| `iAlign` | **int** | align (`FormDiv::NONE`, `FormDiv::LEFT`, `FormDiv::RIGHT`, `FormDiv::CLEAR`) |
 | `strID` | **string** | ID of the div |
 
 **Return Type:** *\SKien\Formgenerator\FormDiv*
 
 created div element
+
+**See Also:**
+* [\SKien\Formgenerator\FormDiv](class-FormDiv)  
 
 [[go to top]](#formfieldset)
 
@@ -242,12 +246,15 @@ public FormCollection::addFieldSet(string $strLegend, string $strID = '', int $i
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `strLegend` | **string** | text or image of the legend |
-| `strID` | **string** |  |
+| `strID` | **string** | ID of the fieldset |
 | `iType` | **int** | type of the legend (FormFieldSet::TEXT or FormFieldSet::IMAGE) |
 
 **Return Type:** *\SKien\Formgenerator\FormFieldSet*
 
 
+
+**See Also:**
+* [\SKien\Formgenerator\FormFieldSet](class-FormFieldSet)  
 
 [[go to top]](#formfieldset)
 
@@ -287,6 +294,9 @@ public FormCollection::addLine(string $strLabel = '&nbsp;') : \SKien\Formgenerat
 **Return Type:** *\SKien\Formgenerator\FormLine*
 
 
+
+**See Also:**
+* [\SKien\Formgenerator\FormLine](class-FormLine)  
 
 [[go to top]](#formfieldset)
 
@@ -334,7 +344,11 @@ Set width for the cols included in this element.
 public FormCollection::setColWidth(array $aColWidth, string $strDim = '%') : void
 
 ```
-
+> <b>Note:</b><br/>
+If the colwidth is not set, the element tries to get these settings from
+its parent element. If no colwidth is set there, the system continues
+with the next parent element until the property is set or the form generator
+element is reached.
 
 **Parameters:**
 

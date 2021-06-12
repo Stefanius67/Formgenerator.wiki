@@ -7,7 +7,7 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**
 **Checkbox input field.**
 
 As default, the value 'on' is submitted for a checked element. This value can be
-changed with the setBtnValue() method.<br/>
+changed with the `setBtnValue()` method.<br/>
 
 
 The checkbox element is a special case, as it behaves particularly regarding to the
@@ -71,7 +71,7 @@ public FormCheck::__construct(string $strName, int $wFlags, string $strSuffix = 
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `strName` | **string** | name AND id of the element |
-| `wFlags` | **int** | (default: 0) |
+| `wFlags` | **int** | any combination of FormFlag constants |
 | `strSuffix` | **string** | Text after the checkbox (default: &#039;&#039;) |
 
 
