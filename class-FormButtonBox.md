@@ -10,6 +10,14 @@ Supports the most used 'control' buttons for a form like
 `[OK]` `[Save]` `[Cancel]` ... <br/>
 Custom defined buttons can also be added.<br/>
 Language can be configured through the config file.
+<br/>
+> Note: <br/>
+  Alignment `FormFlags::ALIGN_CENTER` / `FormFlags::ALIGN_RIGHT` dont affect the
+  alignment of the text within the buttons but the alignment of the buttons within the line!
+
+
+All buttons marked as 'submit' causes the submit action for the form. All other buttons
+call the JS function `[Btn-Id]Clicked()`  that must be implemented.
 
 
 
@@ -18,24 +26,23 @@ Language can be configured through the config file.
 
 | Constant | Value | Description |
 |:---      |:---  |:---  |
-|<a name="none">`NONE`|0||
-|<a name="first">`FIRST`|0||
-|<a name="last">`LAST`|-1||
-|<a name="ok">`OK`|0x1||
-|<a name="open">`OPEN`|0x2||
-|<a name="save">`SAVE`|0x4||
-|<a name="yes">`YES`|0x8||
-|<a name="no">`NO`|0x10||
-|<a name="cancel">`CANCEL`|0x20||
-|<a name="close">`CLOSE`|0x40||
-|<a name="discard">`DISCARD`|0x80||
-|<a name="apply">`APPLY`|0x100||
-|<a name="reset">`RESET`|0x200||
-|<a name="retry">`RETRY`|0x400||
-|<a name="ignore">`IGNORE`|0x800||
-|<a name="back">`BACK`|0x1000||
-|<a name="yes_no_cancel">`YES_NO_CANCEL`|self::YES &#124; self::NO &#124; self::CANCEL||
-|<a name="save_cancel">`SAVE_CANCEL`|self::SAVE &#124; self::CANCEL||
+|<a name="first">`FIRST`|0|insert custom button at first position|
+|<a name="last">`LAST`|-1|insert custom button at last position|
+|<a name="ok">`OK`|0x1|An `[OK]` button for submit.|
+|<a name="open">`OPEN`|0x2|An `[Open]` button for submit.|
+|<a name="save">`SAVE`|0x4|A `[Save]` button for submit.|
+|<a name="yes">`YES`|0x8|A `[Yes]` button for submit.|
+|<a name="no">`NO`|0x10|A `[No]` button.|
+|<a name="cancel">`CANCEL`|0x20|A `[Cancel]` button.|
+|<a name="close">`CLOSE`|0x40|A `[Close]` button.|
+|<a name="discard">`DISCARD`|0x80|A `[Discard]` button.|
+|<a name="apply">`APPLY`|0x100|An `[Apply]` button for submit.|
+|<a name="reset">`RESET`|0x200|A `[Reset]` button.|
+|<a name="retry">`RETRY`|0x400|A `[Retry]` button for submit.|
+|<a name="ignore">`IGNORE`|0x800|An `[Ignore]` button.|
+|<a name="back">`BACK`|0x1000|A `[Back]` button.|
+|<a name="yes_no_cancel">`YES_NO_CANCEL`|self::YES &#124; self::NO &#124; self::CANCEL|`[Yes]` `[No]` `[Cancel]` buttons.|
+|<a name="save_cancel">`SAVE_CANCEL`|self::SAVE &#124; self::CANCEL|`[Save]` `[Cancel]` buttons.|
 
 
 

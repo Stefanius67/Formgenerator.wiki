@@ -6,7 +6,10 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**
 
 **Canvas element.**
 
-
+All attributes and styles except height and width (set with the constructor)
+can be set through the methods <ul>
+<li> addAttribute() </li>
+<li> addStyle() </li></ul>
 
 
 
@@ -22,7 +25,6 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**
 | [addFlags](#addflags) |Add flags to element.|
 | [addStyle](#addstyle) |Add any style.|
 | [fromXML](#fromxml) |{@inheritDoc}|
-| [getHTML](#gethtml) |build the HTML-notation for the cancas element|
 | [setClass](#setclass) |Set the CSS class of the element.|
 | [setExpandFolder](#setexpandfolder) |Set the folder to expand when call the filemanager.|
 | [setID](#setid) |Set ID for the element.|
@@ -40,10 +42,7 @@ Create o canvas element.
 ```php
 public FormCanvas::__construct(string $strID, int $iWidth, int $iHeight)
 ```
-All attributes and styles can except height and width can be set through
-the methods <ul>
-<li> addAttribute() </li>
-<li> addStyle() </li></ul>
+
 
 **Parameters:**
 
@@ -78,22 +77,6 @@ public static FormCanvas::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator
 
 **See Also:**
 * [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
-
-[[go to top]](#formcanvas)
-
----
-### getHTML
-build the HTML-notation for the cancas element
-```php
-public FormCanvas::getHTML() : string
-
-```
-
-
-
-**Return Type:** *string*
-
-
 
 [[go to top]](#formcanvas)
 

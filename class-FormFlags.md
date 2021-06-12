@@ -29,10 +29,10 @@ Full name:     **\SKien\Formgenerator\FormFlags**
 |<a name="disabled">`DISABLED`|0x400|field is disabled|
 |<a name="info">`INFO`|0x800|display static field as info (set CSS class `.info`)|
 |<a name="align_center">`ALIGN_CENTER`|0x1000|center text-align (buttons: align of the button)|
-|<a name="add_date_picker">`ADD_DATE_PICKER`|0x2000|field is extended with Cal-Button for datepicker|
+|<a name="add_date_picker">`ADD_DATE_PICKER`|0x2000|field is extended with Calendar-Button for datepicker|
 |<a name="add_time_picker">`ADD_TIME_PICKER`|0x4000|field is extended with Clock-Button for timepicker|
 |<a name="no_zero">`NO_ZERO`|0x8000|suppress zero-values|
-|<a name="password">`PASSWORD`|0x10000|suppress zero-values|
+|<a name="password">`PASSWORD`|0x10000|input for password|
 |<a name="file">`FILE`|0x20000|file input|
 |<a name="add_cur">`ADD_CUR`|0x40000|add Currency - Suffix|
 |<a name="trim">`TRIM`|0x80000|trim content (leading / trailing blanks)|

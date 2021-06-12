@@ -38,9 +38,9 @@ Create button element.
 ```php
 public FormButton::__construct(string $strId, string $strBtnText, string $strOnClick, int $wFlags, string $strStyle = '')
 ```
-Note: <br/>
-Alignment self::ALIGN_CENTER / self::ALIGN_RIGHT set through the $wFlags dont affect the
-alignment of the text within the button but the alignment of the button within the col!
+> Note: <br/>
+> Alignment `FormFlags::ALIGN_CENTER` / `FormFlags::ALIGN_RIGHT´ dont affect the
+  alignment of the text within the button but the alignment of the button within the col!
 
 **Parameters:**
 
@@ -49,7 +49,7 @@ alignment of the text within the button but the alignment of the button within t
 | `strId` | **string** | button id |
 | `strBtnText` | **string** | button text (value) |
 | `strOnClick` | **string** | onClick() handler |
-| `wFlags` | **int** |  |
+| `wFlags` | **int** | any combination of FormFlag constants |
 | `strStyle` | **string** | CSS style(s) (default: &#039;&#039;) |
 
 

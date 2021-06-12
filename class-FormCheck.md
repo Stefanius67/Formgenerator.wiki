@@ -6,7 +6,32 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**
 
 **Checkbox input field.**
 
+As default, the value 'on' is submitted for a checked element. This value can be
+changed with the setBtnValue() method.<br/>
 
+
+The checkbox element is a special case, as it behaves particularly regarding to the
+transferred value and does not support read-only mode.
+
+
+> <b>transfering 'unchecked' state</b><br/>
+  A hidden edit field with same name is inserted BEFORE the checkbox is crated and
+  always set its value to 'off'.<br/>
+  If the checkbox is activated, 'on' (or the value set with `setBtnValue`) is posted
+  as normal.<br/>
+  However, since the value of a non-activated checkbox is not transferred at all, in this
+  case the hidden field defined in the previous order comes into play and the fixed value
+  'off' is transferred.<br/>
+  This is particularly helpful/important if a database operation is to be carried out
+  dynamically on the basis of the transferred fields: If the 'off' were not transferred,
+  the field would not be taken into account either and would therefore never be set from
+  'on' to 'off'!!
+
+
+> <b>workaround for readonly state</b><br/>
+  Because checkboxes don't support readonly-attribute and disabled checkboxes
+  are not posted to reciever, we insert an hidden field with name and id to keep
+  value 'alive'.<br/>
 
 
 
@@ -21,9 +46,6 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**
 | [addClass](#addclass) |Add additional class to element.|
 | [addFlags](#addflags) |Add flags to element.|
 | [addStyle](#addstyle) |Add any style.|
-| [fromXML](#fromxml) |{@inheritDoc}|
-| [getHTML](#gethtml) |Build the HTML-markup for the checkbox.|
-| [readAdditionalXML](#readadditionalxml) |{@inheritDoc}|
 | [setBtnValue](#setbtnvalue) |Set the value that is posted, when the element is checked.|
 | [setClass](#setclass) |Set the CSS class of the element.|
 | [setExpandFolder](#setexpandfolder) |Set the folder to expand when call the filemanager.|
@@ -42,8 +64,7 @@ Create a checkbox.
 ```php
 public FormCheck::__construct(string $strName, int $wFlags, string $strSuffix = '')
 ```
-As default, the value 'on' is submitted for a checked element. This value can be
-changed with the setBtnValue() method.<br/>
+
 
 **Parameters:**
 
@@ -53,71 +74,6 @@ changed with the setBtnValue() method.<br/>
 | `wFlags` | **int** | (default: 0) |
 | `strSuffix` | **string** | Text after the checkbox (default: &#039;&#039;) |
 
-
-[[go to top]](#formcheck)
-
----
-### fromXML
-{@inheritDoc}
-```php
-public static FormCheck::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-| `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
-
-**Return Type:** *?\SKien\Formgenerator\FormElement*
-
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
-
-[[go to top]](#formcheck)
-
----
-### getHTML
-Build the HTML-markup for the checkbox.
-```php
-public FormCheck::getHTML() : string
-
-```
-Checkbox is a special case, as it behaves particularly with regard to the transferred
-value and does not support read-only mode.
-There is special treatment for both cases, which is explained in more detail in the
-respective code areas bolow.
-
-
-**Return Type:** *string*
-
-
-
-[[go to top]](#formcheck)
-
----
-### readAdditionalXML
-{@inheritDoc}
-```php
-public FormCheck::readAdditionalXML(\DOMElement $oXMLElement) : void
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::readAdditionalXML()](class-FormElement#readadditionalxml())  
 
 [[go to top]](#formcheck)
 
