@@ -57,9 +57,9 @@ public FormColor::__construct(string $strName, int|string $size = 6, int $wFlags
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** |  |
+| `strName` | **string** | Name (if no ID specified, name is used also as ID) |
 | `size` | **int &#124; string** | number set the size-attribute, a string is used for the width attribute |
-| `wFlags` | **int** | default 0 |
+| `wFlags` | **int** | any combination of FormFlag constants |
 
 
 [[go to top]](#formcolor)

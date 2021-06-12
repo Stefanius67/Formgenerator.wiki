@@ -8,10 +8,7 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**
 
 Default the separators tried to get from the local environment, but can be
 specified in the configuration.
-Default align is right - this can be overwritten ion the configuration.
-
-#### History
-- *2021-01-30*   initial version
+Default align is right - this also can be overwritten ion the configuration.
 
 
 
@@ -26,7 +23,6 @@ Default align is right - this can be overwritten ion the configuration.
 | [addClass](#addclass) |Add additional class to element.|
 | [addFlags](#addflags) |Add flags to element.|
 | [addStyle](#addstyle) |Add any style.|
-| [fromXML](#fromxml) |{@inheritDoc}|
 | [setClass](#setclass) |Set the CSS class of the element.|
 | [setExpandFolder](#setexpandfolder) |Set the folder to expand when call the filemanager.|
 | [setID](#setid) |Set ID for the element.|
@@ -42,7 +38,7 @@ Default align is right - this can be overwritten ion the configuration.
 ### __construct
 Creates input field for float values.
 ```php
-public FormFloat::__construct(string $strName, int|string $iSize, int $iDecimalPoints, int $wFlags)
+public FormFloat::__construct(string $strName, mixed $iSize, int $iDecimalPoints, int $wFlags)
 ```
 
 
@@ -50,36 +46,11 @@ public FormFloat::__construct(string $strName, int|string $iSize, int $iDecimalP
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** |  |
-| `iSize` | **int &#124; string** |  |
+| `strName` | **string** | Name (if no ID specified, name is used also as ID) |
+| `iSize` | **mixed** |  |
 | `iDecimalPoints` | **int** |  |
-| `wFlags` | **int** | default value = 0 |
+| `wFlags` | **int** | any combination of FormFlag constants |
 
-
-[[go to top]](#formfloat)
-
----
-### fromXML
-{@inheritDoc}
-```php
-public static FormFloat::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-| `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
-
-**Return Type:** *?\SKien\Formgenerator\FormElement*
-
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
 
 [[go to top]](#formfloat)
 

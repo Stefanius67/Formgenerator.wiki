@@ -6,7 +6,8 @@ Parent class:    **[\SKien\Formgenerator\FormFloat](./class-FormFloat)**
 
 **Input field for currency value.**
 
-Special variant FormFloat with fixed two decimalpoints.
+Special variant of FormFloat with
+- fixed two decimalpoints.
 - Separators can be specified alternating to the definition for the FormFloat
 - Currency symbol can be appended
 
@@ -23,7 +24,6 @@ Special variant FormFloat with fixed two decimalpoints.
 | [addClass](#addclass) |Add additional class to element.|
 | [addFlags](#addflags) |Add flags to element.|
 | [addStyle](#addstyle) |Add any style.|
-| [fromXML](#fromxml) |{@inheritDoc}|
 | [setClass](#setclass) |Set the CSS class of the element.|
 | [setExpandFolder](#setexpandfolder) |Set the folder to expand when call the filemanager.|
 | [setID](#setid) |Set ID for the element.|
@@ -39,7 +39,7 @@ Special variant FormFloat with fixed two decimalpoints.
 ### __construct
 Creates input field for currency values.
 ```php
-public FormCur::__construct(string $strName, int|string $iSize, int $wFlags)
+public FormCur::__construct(string $strName, mixed $iSize, int $wFlags)
 ```
 
 
@@ -47,35 +47,10 @@ public FormCur::__construct(string $strName, int|string $iSize, int $wFlags)
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** |  |
-| `iSize` | **int &#124; string** |  |
-| `wFlags` | **int** | default value = 0 |
+| `strName` | **string** | Name (if no ID specified, name is used also as ID) |
+| `iSize` | **mixed** |  |
+| `wFlags` | **int** | any combination of FormFlag constants |
 
-
-[[go to top]](#formcur)
-
----
-### fromXML
-{@inheritDoc}
-```php
-public static FormCur::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-| `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
-
-**Return Type:** *?\SKien\Formgenerator\FormElement*
-
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
 
 [[go to top]](#formcur)
 
@@ -154,31 +129,6 @@ If the style allready exist, the value will be overwritten.
 | `strName` | **string** | style |
 | `strValue` | **string** | value |
 
-
-[[go to top]](#formcur)
-
----
-### fromXML
-{@inheritDoc}
-```php
-public static FormFloat::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-| `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
-
-**Return Type:** *?\SKien\Formgenerator\FormElement*
-
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
 
 [[go to top]](#formcur)
 

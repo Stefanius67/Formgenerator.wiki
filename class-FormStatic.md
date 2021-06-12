@@ -25,6 +25,7 @@ Parent class:    **[\SKien\Formgenerator\FormElement](./class-FormElement)
 | [getHTML](#gethtml) |Build the HTML-notation for the static text|
 | [setClass](#setclass) |Set the CSS class of the element.|
 | [setID](#setid) |Set ID for the element.|
+| [setLabelFor](#setlabelfor) |Set the control for which a label should be created.|
 | [setTitle](#settitle) |Set text for the elements title attribute.|
 
 
@@ -33,7 +34,7 @@ Parent class:    **[\SKien\Formgenerator\FormElement](./class-FormElement)
 ### __construct
 Create a static text element.
 ```php
-public FormStatic::__construct(string $strText, int $wFlags)
+public FormStatic::__construct(string $strText, int $wFlags, string $strLabelFor = '')
 ```
 
 
@@ -41,8 +42,9 @@ public FormStatic::__construct(string $strText, int $wFlags)
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strText` | **string** |  |
-| `wFlags` | **int** |  |
+| `strText` | **string** | text to display |
+| `wFlags` | **int** | any combination of FormFlag constants |
+| `strLabelFor` | **string** | crate label for this element |
 
 
 [[go to top]](#formstatic)
@@ -84,6 +86,24 @@ public FormStatic::getHTML() : string
 
 **Return Type:** *string*
 
+
+
+[[go to top]](#formstatic)
+
+---
+### setLabelFor
+Set the control for which a label should be created.
+```php
+public FormStatic::setLabelFor(string $strLabelFor) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strLabelFor` | **string** |  |
 
 
 [[go to top]](#formstatic)
