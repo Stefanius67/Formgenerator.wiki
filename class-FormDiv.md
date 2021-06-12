@@ -305,17 +305,17 @@ public FormCollection::setColWidth(array $aColWidth, string $strDim = '%') : voi
 
 ```
 > <b>Note:</b><br/>
-If the colwidth is not set, the element tries to get these settings from
-its parent element. If no colwidth is set there, the system continues
-with the next parent element until the property is set or the form generator
-element is reached.
+If the colwidth is not set for a collection, the element tries to get
+these settings from its parent element. If no colwidth is set there,
+the system continues with the next parent element until the property
+is set or the form generator element is reached.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `aColWidth` | **array** |  |
-| `strDim` | **string** |  |
+| `aColWidth` | **array** | numeric array of width for each col |
+| `strDim` | **string** | dimension of the width values (&#039;%&#039;, &#039;px&#039;, &#039;em&#039;) |
 
 
 [[go to top]](#formdiv)
