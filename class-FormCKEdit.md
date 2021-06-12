@@ -20,28 +20,28 @@ RichFilemanager.md
 
 ## Constants
 
-| Constant | Value |
-|:---      |:---  |
-|`TB_SOURCE`|0x2|
-|`TB_BASIC_STYLES`|0x4|
-|`TB_PARAGRAPH`|0x8|
-|`TB_LINKS`|0x10|
-|`TB_IMAGE`|0x20|
-|`TB_COLOR`|0x40|
-|`TB_TABLE`|0x80|
-|`TB_STYLES_SELECT`|0x100|
-|`TB_TEMPLATES`|0x200|
-|`TB_PLACEHOLDERS`|0x400|
-|`TB_SNIPPET`|0x800|
-|`TB_SPECIAL_CHAR`|0x1000|
-|`TB_IFRAME`|0x2000|
-|`TB_SMALL`|0x4|
-|`TB_INSERT`|0x38a0|
-|`TB_CONTENT`|0xfffff53d|
-|`TB_FULL`|0xfffffdfd|
-|`BTN_TEXT`|0x1|
-|`BTN_ICON`|0x2|
-|`BTN_TEXT_ICON`|0x3|
+| Constant | Value | Description |
+|:---      |:---  |:---  |
+|<a name="tb_source">`TB_SOURCE`|0x2|'Source' - Button|
+|<a name="tb_basic_styles">`TB_BASIC_STYLES`|0x4|Basic Styles:  Bold, Italic, Underline, Subscript, Superscript, RemoveFormat|
+|<a name="tb_paragraph">`TB_PARAGRAPH`|0x8|Paragraph Formation: NumberedList, BulletedList, Outdent, Indent, JustifyLeft, -Center, -Right'|
+|<a name="tb_links">`TB_LINKS`|0x10|Links: link, Unlink|
+|<a name="tb_image">`TB_IMAGE`|0x20|Insert Image|
+|<a name="tb_color">`TB_COLOR`|0x40|Colors: Text-, Backgroundcolor|
+|<a name="tb_table">`TB_TABLE`|0x80|insert Table|
+|<a name="tb_styles_select">`TB_STYLES_SELECT`|0x100|SelectBox for defined Styles|
+|<a name="tb_templates">`TB_TEMPLATES`|0x200|Select predefined Templates|
+|<a name="tb_placeholders">`TB_PLACEHOLDERS`|0x400|SelectBox for Placeholders|
+|<a name="tb_snippet">`TB_SNIPPET`|0x800|Insert Codesnippet|
+|<a name="tb_special_char">`TB_SPECIAL_CHAR`|0x1000|Insert Special Chars|
+|<a name="tb_iframe">`TB_IFRAME`|0x2000|Insert Iframe|
+|<a name="tb_small">`TB_SMALL`|0x4|small toolbar (only basic styles)|
+|<a name="tb_insert">`TB_INSERT`|0x38a0|insert objects|
+|<a name="tb_content">`TB_CONTENT`|0xfffff53d|toolbar for content edit (no colors, templates and objects)|
+|<a name="tb_full">`TB_FULL`|0xfffffdfd|full toolbar (no templates)|
+|<a name="btn_text">`BTN_TEXT`|0x1|custom button only with text|
+|<a name="btn_icon">`BTN_ICON`|0x2|custom button only with icon|
+|<a name="btn_text_icon">`BTN_TEXT_ICON`|0x3|custom button with text and icon|
 
 
 
@@ -140,7 +140,7 @@ public static FormCKEdit::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromXML())  
+* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
 
 [[go to top]](#formckedit)
 
@@ -193,7 +193,7 @@ public FormCKEdit::readAdditionalXML(\DOMElement $oXMLElement) : void
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormElement::readAdditionalXML()](class-FormElement#readAdditionalXML())  
+* [\SKien\Formgenerator\FormElement::readAdditionalXML()](class-FormElement#readadditionalxml())  
 
 [[go to top]](#formckedit)
 
@@ -424,7 +424,7 @@ public static FormTextArea::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerat
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromXML())  
+* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
 
 [[go to top]](#formckedit)
 
@@ -481,7 +481,7 @@ Only available, if the richfilemanager is configured.
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFlags::BROWSE_SERVER](class-FormFlags#BROWSE_SERVER)  
+* [\SKien\Formgenerator\FormFlags::BROWSE_SERVER](class-FormFlags#browse_server)  
 
 [[go to top]](#formckedit)
 
@@ -560,7 +560,7 @@ handler is called with the name of the element the select-button belongs to.
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFlags::ADD_SELBTN](class-FormFlags#ADD_SELBTN)  
+* [\SKien\Formgenerator\FormFlags::ADD_SELBTN](class-FormFlags#add_selbtn)  
 
 [[go to top]](#formckedit)
 

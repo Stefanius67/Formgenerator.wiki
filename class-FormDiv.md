@@ -14,12 +14,12 @@ elements for JS hide/show operations
 
 ## Constants
 
-| Constant | Value |
-|:---      |:---  |
-|`NONE`|-1|
-|`CLEAR`|0|
-|`LEFT`|1|
-|`RIGHT`|2|
+| Constant | Value | Description |
+|:---      |:---  |:---  |
+|<a name="none">`NONE`|-1|float styles for the div|
+|<a name="clear">`CLEAR`|0||
+|<a name="left">`LEFT`|1||
+|<a name="right">`RIGHT`|2||
 
 
 
@@ -83,7 +83,7 @@ public static FormDiv::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\Fo
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromXML())  
+* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
 
 [[go to top]](#formdiv)
 

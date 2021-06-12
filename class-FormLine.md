@@ -14,9 +14,9 @@ Parent class:    **[\SKien\Formgenerator\FormCollection](./class-FormColle
 
 ## Constants
 
-| Constant | Value |
-|:---      |:---  |
-|`HR`|'<hr>'|
+| Constant | Value | Description |
+|:---      |:---  |:---  |
+|<a name="hr">`HR`|'<hr>'|line contains only HR - no further childs!|
 
 
 
@@ -102,7 +102,7 @@ public static FormLine::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\F
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromXML())  
+* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
 
 [[go to top]](#formline)
 

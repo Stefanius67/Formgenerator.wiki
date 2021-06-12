@@ -75,7 +75,7 @@ public static FormRadioGroup::fromXML(\DOMElement $oXMLElement, \SKien\Formgener
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromXML())  
+* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
 
 [[go to top]](#formradiogroup)
 
@@ -112,7 +112,7 @@ public FormRadioGroup::readAdditionalXML(\DOMElement $oXMLElement) : void
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormElement::readAdditionalXML()](class-FormElement#readAdditionalXML())  
+* [\SKien\Formgenerator\FormElement::readAdditionalXML()](class-FormElement#readadditionalxml())  
 
 [[go to top]](#formradiogroup)
 
@@ -251,7 +251,7 @@ Only available, if the richfilemanager is configured.
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFlags::BROWSE_SERVER](class-FormFlags#BROWSE_SERVER)  
+* [\SKien\Formgenerator\FormFlags::BROWSE_SERVER](class-FormFlags#browse_server)  
 
 [[go to top]](#formradiogroup)
 
@@ -330,7 +330,7 @@ handler is called with the name of the element the select-button belongs to.
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFlags::ADD_SELBTN](class-FormFlags#ADD_SELBTN)  
+* [\SKien\Formgenerator\FormFlags::ADD_SELBTN](class-FormFlags#add_selbtn)  
 
 [[go to top]](#formradiogroup)
 

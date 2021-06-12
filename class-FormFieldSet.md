@@ -13,10 +13,10 @@ Parent class:    **[\SKien\Formgenerator\FormCollection](./class-FormColle
 
 ## Constants
 
-| Constant | Value |
-|:---      |:---  |
-|`TEXT`|0|
-|`IMAGE`|1|
+| Constant | Value | Description |
+|:---      |:---  |:---  |
+|<a name="text">`TEXT`|0|legend of the fieldset contains text|
+|<a name="image">`IMAGE`|1|legend of the fieldset contains an image|
 
 
 
@@ -84,7 +84,7 @@ public static FormFieldSet::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerat
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromXML())  
+* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
 
 [[go to top]](#formfieldset)
 
@@ -121,7 +121,7 @@ public FormFieldSet::readAdditionalXML(\DOMElement $oXMLElement) : void
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormElement::readAdditionalXML()](class-FormElement#readAdditionalXML())  
+* [\SKien\Formgenerator\FormElement::readAdditionalXML()](class-FormElement#readadditionalxml())  
 
 [[go to top]](#formfieldset)
 

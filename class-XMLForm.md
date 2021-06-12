@@ -13,16 +13,16 @@ Parent class:    **[\SKien\Formgenerator\FormGenerator](./class-FormGenera
 
 ## Constants
 
-| Constant | Value |
-|:---      |:---  |
-|`E_OK`|0|
-|`E_FILE_NOT_EXIST`|1|
-|`E_XML_ERROR`|2|
-|`E_XSD_ERROR`|3|
-|`E_MISSING_ROOT`|4|
-|`E_MISSING_FORM`|5|
-|`E_UNKNOWN_FORM_ELEMENT`|6|
-|`XML_SCHEMA`|'FormGenerator.xsd'|
+| Constant | Value | Description |
+|:---      |:---  |:---  |
+|<a name="e_ok">`E_OK`|0||
+|<a name="e_file_not_exist">`E_FILE_NOT_EXIST`|1||
+|<a name="e_xml_error">`E_XML_ERROR`|2||
+|<a name="e_xsd_error">`E_XSD_ERROR`|3||
+|<a name="e_missing_root">`E_MISSING_ROOT`|4||
+|<a name="e_missing_form">`E_MISSING_FORM`|5||
+|<a name="e_unknown_form_element">`E_UNKNOWN_FORM_ELEMENT`|6||
+|<a name="xml_schema">`XML_SCHEMA`|'FormGenerator.xsd'||
 
 
 

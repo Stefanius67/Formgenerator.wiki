@@ -16,26 +16,26 @@ Language can be configured through the config file.
 
 ## Constants
 
-| Constant | Value |
-|:---      |:---  |
-|`NONE`|0|
-|`FIRST`|0|
-|`LAST`|-1|
-|`OK`|0x1|
-|`OPEN`|0x2|
-|`SAVE`|0x4|
-|`YES`|0x8|
-|`NO`|0x10|
-|`CANCEL`|0x20|
-|`CLOSE`|0x40|
-|`DISCARD`|0x80|
-|`APPLY`|0x100|
-|`RESET`|0x200|
-|`RETRY`|0x400|
-|`IGNORE`|0x800|
-|`BACK`|0x1000|
-|`YES_NO_CANCEL`|self::YES &#124; self::NO &#124; self::CANCEL|
-|`SAVE_CANCEL`|self::SAVE &#124; self::CANCEL|
+| Constant | Value | Description |
+|:---      |:---  |:---  |
+|<a name="none">`NONE`|0||
+|<a name="first">`FIRST`|0||
+|<a name="last">`LAST`|-1||
+|<a name="ok">`OK`|0x1||
+|<a name="open">`OPEN`|0x2||
+|<a name="save">`SAVE`|0x4||
+|<a name="yes">`YES`|0x8||
+|<a name="no">`NO`|0x10||
+|<a name="cancel">`CANCEL`|0x20||
+|<a name="close">`CLOSE`|0x40||
+|<a name="discard">`DISCARD`|0x80||
+|<a name="apply">`APPLY`|0x100||
+|<a name="reset">`RESET`|0x200||
+|<a name="retry">`RETRY`|0x400||
+|<a name="ignore">`IGNORE`|0x800||
+|<a name="back">`BACK`|0x1000||
+|<a name="yes_no_cancel">`YES_NO_CANCEL`|self::YES &#124; self::NO &#124; self::CANCEL||
+|<a name="save_cancel">`SAVE_CANCEL`|self::SAVE &#124; self::CANCEL||
 
 
 

@@ -13,14 +13,14 @@ Parent class:    **[\SKien\Formgenerator\FormElement](./class-FormElement)
 
 ## Constants
 
-| Constant | Value |
-|:---      |:---  |
-|`IMG_DELETE`|1|
-|`IMG_SEARCH`|2|
-|`IMG_BROWSE`|3|
-|`IMG_DATE_PICKER`|4|
-|`IMG_TIME_PICKER`|5|
-|`IMG_DTU`|6|
+| Constant | Value | Description |
+|:---      |:---  |:---  |
+|<a name="img_delete">`IMG_DELETE`|1|standard delete image|
+|<a name="img_search">`IMG_SEARCH`|2|standard search image|
+|<a name="img_browse">`IMG_BROWSE`|3|standard search image|
+|<a name="img_date_picker">`IMG_DATE_PICKER`|4|standard image for date picker|
+|<a name="img_time_picker">`IMG_TIME_PICKER`|5|standard image for time picker|
+|<a name="img_dtu">`IMG_DTU`|6|standard image for dtu insert (DTU: Date-Time-User)|
 
 
 
@@ -103,7 +103,7 @@ public static FormImage::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromXML())  
+* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
 
 [[go to top]](#formimage)
 
@@ -140,7 +140,7 @@ public FormImage::readAdditionalXML(\DOMElement $oXMLElement) : void
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormElement::readAdditionalXML()](class-FormElement#readAdditionalXML())  
+* [\SKien\Formgenerator\FormElement::readAdditionalXML()](class-FormElement#readadditionalxml())  
 
 [[go to top]](#formimage)
 
