@@ -15,7 +15,7 @@
 | [FormCanvas](./class-FormCanvas) | Canvas element.|
 | [FormCheck](./class-FormCheck) | Checkbox input field.|
 | [FormCollection](./class-FormCollection) | Base-class for all elements that can have child elements.|
-| [FormColor](./class-FormColor) | Element to select Color.|
+| [FormColor](./class-FormColor) | Element for color input with picker.|
 | [FormCur](./class-FormCur) | Input field for currency value.|
 | [FormDate](./class-FormDate) | Input field for date value.|
 | [FormDiv](./class-FormDiv) | Represents a &lt;div&gt; inside of the form.|

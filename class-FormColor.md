@@ -4,17 +4,23 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**
 
 ---
 
-**Element to select Color.**
+**Element for color input with picker.**
 
-Uses the JSColor - picker version 2.4.5  (https://jscolor.com/)
+![FormColor](./images/FormColor.png)<br/>
 
-<br/><br/>
-<b>!!! For commercial use take care of the JSColor licence conditions !!!</b>
+Some settings for the picker can be modified through the configuration: <ul>
+<li>border color  </li>
+<li>border radius  </li>
+<li>padding  </li>
+<li>background color  </li>
+<li>position (bottom, left, right,top  </li>
+<li>palette colors for selection  </li></ul>
+The posted value is the color in HTML notation.
 
+Uses the JSColor-picker version 2.4.5  (https://jscolor.com/)
 
-**See Also:**
+> <b>!!! For commercial use take care of the JSColor licence conditions !!!</b>
 
-* https://jscolor.com/ - 
 
 
 
@@ -28,7 +34,6 @@ Uses the JSColor - picker version 2.4.5  (https://jscolor.com/)
 | [addClass](#addclass) |Add additional class to element.|
 | [addFlags](#addflags) |Add flags to element.|
 | [addStyle](#addstyle) |Add any style.|
-| [fromXML](#fromxml) |{@inheritDoc}|
 | [setClass](#setclass) |Set the CSS class of the element.|
 | [setExpandFolder](#setexpandfolder) |Set the folder to expand when call the filemanager.|
 | [setID](#setid) |Set ID for the element.|
@@ -56,31 +61,6 @@ public FormColor::__construct(string $strName, int|string $size = 6, int $wFlags
 | `size` | **int &#124; string** | number set the size-attribute, a string is used for the width attribute |
 | `wFlags` | **int** | default 0 |
 
-
-[[go to top]](#formcolor)
-
----
-### fromXML
-{@inheritDoc}
-```php
-public static FormColor::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-| `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
-
-**Return Type:** *?\SKien\Formgenerator\FormElement*
-
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
 
 [[go to top]](#formcolor)
 
