@@ -4,9 +4,9 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**
 
 ---
 
-**Range slider element**
+**Range slider element.**
 
-
+![FormRange](./images/FormRange.png)<br/>
 
 
 
@@ -16,19 +16,16 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**
 ## Overview
 | Method | Description |
 |:---  |:---         |
-| [__construct](#__construct) |Create a simple input element.|
+| [__construct](#__construct) |Create a range slider.|
 | [addAttribute](#addattribute) |Add any attribute.|
 | [addClass](#addclass) |Add additional class to element.|
 | [addFlags](#addflags) |Add flags to element.|
 | [addStyle](#addstyle) |Add any style.|
-| [fromXML](#fromxml) |{@inheritDoc}|
-| [getHTML](#gethtml) |Build the HTML-notation for the input element.|
-| [readAdditionalXML](#readadditionalxml) |{@inheritDoc}|
 | [setClass](#setclass) |Set the CSS class of the element.|
 | [setExpandFolder](#setexpandfolder) |Set the folder to expand when call the filemanager.|
 | [setID](#setid) |Set ID for the element.|
 | [setMaxLength](#setmaxlength) |Set the maxlength attribute of the element.|
-| [setMinMax](#setminmax) |Set min/max value accepted by input field.|
+| [setMinMax](#setminmax) |Set min/max value for the slider.|
 | [setPlaceholder](#setplaceholder) |Set placeholder to display on empty input element.|
 | [setSelectImg](#setselectimg) |Set image and title for select-button.|
 | [setStep](#setstep) |Set step width to be performed by slider.|
@@ -39,7 +36,7 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**
 ## Methods
 
 ### __construct
-Create a simple input element.
+Create a range slider.
 ```php
 public FormRange::__construct(string $strName, string $strWidth, int $iMin, int $iMax = 100, int $wFlags)
 ```
@@ -49,83 +46,18 @@ public FormRange::__construct(string $strName, string $strWidth, int $iMin, int 
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | name of input |
+| `strName` | **string** | name of the Element |
 | `strWidth` | **string** | width |
-| `iMin` | **int** |  |
-| `iMax` | **int** |  |
-| `wFlags` | **int** | flags (default = 0) |
+| `iMin` | **int** | min value of the slider |
+| `iMax` | **int** | max value of the slider |
+| `wFlags` | **int** | any combination of FormFlag constants |
 
-
-[[go to top]](#formrange)
-
----
-### fromXML
-{@inheritDoc}
-```php
-public static FormRange::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-| `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
-
-**Return Type:** *?\SKien\Formgenerator\FormElement*
-
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
-
-[[go to top]](#formrange)
-
----
-### getHTML
-Build the HTML-notation for the input element.
-```php
-public FormRange::getHTML() : string
-
-```
-{@inheritDoc}
-
-
-**Return Type:** *string*
-
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::getHTML()](class-FormElement#gethtml())  
-
-[[go to top]](#formrange)
-
----
-### readAdditionalXML
-{@inheritDoc}
-```php
-public FormRange::readAdditionalXML(\DOMElement $oXMLElement) : void
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::readAdditionalXML()](class-FormElement#readadditionalxml())  
 
 [[go to top]](#formrange)
 
 ---
 ### setMinMax
-Set min/max value accepted by input field.
+Set min/max value for the slider.
 ```php
 public FormRange::setMinMax(int $iMin, int $iMax) : void
 
@@ -136,8 +68,8 @@ public FormRange::setMinMax(int $iMin, int $iMax) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `iMin` | **int** | - set to null, if no limitation wanted |
-| `iMax` | **int** | - set to null, if no limitation wanted |
+| `iMin` | **int** |  |
+| `iMax` | **int** |  |
 
 
 [[go to top]](#formrange)

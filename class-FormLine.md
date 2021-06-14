@@ -32,8 +32,6 @@ Parent class:    **[\SKien\Formgenerator\FormCollection](./class-FormColle
 | [addFlags](#addflags) |Add flags to element.|
 | [addLine](#addline) |Add new line to this fieldset|
 | [addStyle](#addstyle) |Add any style.|
-| [fromXML](#fromxml) |{@inheritDoc}|
-| [getHTML](#gethtml) |Build the HTML code for the element.|
 | [setClass](#setclass) |Set the CSS class of the element.|
 | [setColWidth](#setcolwidth) |Set width for the cols included in this element.|
 | [setID](#setid) |Set ID for the element.|
@@ -48,13 +46,13 @@ Create new line.
 public FormLine::__construct(string $strLabel)
 ```
 Label is allways the first child / col of the line.
-With $strLabel = self::HR a horizontal line is created.
+With `$strLabel = self::HR` a horizontal line is created.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strLabel` | **string** |  |
+| `strLabel` | **string** | text for label |
 
 
 [[go to top]](#formline)
@@ -66,6 +64,8 @@ Add a child to the line.
 public FormLine::add(\SKien\Formgenerator\FormElementInterface $oElement) : \SKien\Formgenerator\FormElementInterface
 
 ```
+Some properties of the element to add (parent, tabindex, ...) are changed/set
+with the call of this method.
 next col index is passed to the element and the col count is inkremented with
 each element added to this line.
 
@@ -73,53 +73,11 @@ each element added to this line.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `oElement` | **\SKien\Formgenerator\FormElementInterface** |  |
+| `oElement` | **\SKien\Formgenerator\FormElementInterface** | element to add |
 
 **Return Type:** *\SKien\Formgenerator\FormElementInterface*
 
-
-
-[[go to top]](#formline)
-
----
-### fromXML
-{@inheritDoc}
-```php
-public static FormLine::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-| `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
-
-**Return Type:** *?\SKien\Formgenerator\FormElement*
-
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
-
-[[go to top]](#formline)
-
----
-### getHTML
-Build the HTML code for the element.
-```php
-public FormLine::getHTML() : string
-
-```
-The line is 'abstract' and representet by a div. <br/>
-All direct child elements are generated inside this div.
-
-
-**Return Type:** *string*
-
-
+added element
 
 [[go to top]](#formline)
 

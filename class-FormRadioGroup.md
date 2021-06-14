@@ -4,7 +4,7 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**
 
 ---
 
-**Radiogroup input.**
+**Group of radio buttons.**
 
 
 
@@ -21,9 +21,6 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**
 | [addClass](#addclass) |Add additional class to element.|
 | [addFlags](#addflags) |Add flags to element.|
 | [addStyle](#addstyle) |Add any style.|
-| [fromXML](#fromxml) |{@inheritDoc}|
-| [getHTML](#gethtml) |Build the HTML-markup for the radio group.|
-| [readAdditionalXML](#readadditionalxml) |{@inheritDoc}|
 | [setClass](#setclass) |Set the CSS class of the element.|
 | [setExpandFolder](#setexpandfolder) |Set the folder to expand when call the filemanager.|
 | [setID](#setid) |Set ID for the element.|
@@ -55,68 +52,6 @@ public FormRadioGroup::__construct(string $strName, int $wFlags)
 [[go to top]](#formradiogroup)
 
 ---
-### fromXML
-{@inheritDoc}
-```php
-public static FormRadioGroup::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-| `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
-
-**Return Type:** *?\SKien\Formgenerator\FormElement*
-
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
-
-[[go to top]](#formradiogroup)
-
----
-### getHTML
-Build the HTML-markup for the radio group.
-```php
-public FormRadioGroup::getHTML() : string
-
-```
-
-
-
-**Return Type:** *string*
-
-
-
-[[go to top]](#formradiogroup)
-
----
-### readAdditionalXML
-{@inheritDoc}
-```php
-public FormRadioGroup::readAdditionalXML(\DOMElement $oXMLElement) : void
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::readAdditionalXML()](class-FormElement#readadditionalxml())  
-
-[[go to top]](#formradiogroup)
-
----
 ### setSelectOptions
 Set the select options for the element.
 ```php
@@ -124,8 +59,7 @@ public FormRadioGroup::setSelectOptions(array $aOptions) : void
 
 ```
 If no selection options are passed to the element via this method, an
-attempt is made in the getHTML () method to determine an assigned list
-via the data provider.
+attempt is made to determine an assigned list via the data provider.
 
 **Parameters:**
 

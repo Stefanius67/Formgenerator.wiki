@@ -6,7 +6,8 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**
 
 **Input element for integer value.**
 
-
+The default align of the input field is right - this can be overwritten
+in the configuration.
 
 
 
@@ -21,8 +22,6 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**
 | [addClass](#addclass) |Add additional class to element.|
 | [addFlags](#addflags) |Add flags to element.|
 | [addStyle](#addstyle) |Add any style.|
-| [fromXML](#fromxml) |{@inheritDoc}|
-| [readAdditionalXML](#readadditionalxml) |{@inheritDoc}|
 | [setClass](#setclass) |Set the CSS class of the element.|
 | [setExpandFolder](#setexpandfolder) |Set the folder to expand when call the filemanager.|
 | [setID](#setid) |Set ID for the element.|
@@ -47,56 +46,10 @@ public FormInt::__construct(string $strName, int|string $iSize, int $wFlags)
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | name of input |
-| `iSize` | **int &#124; string** | size in digits |
-| `wFlags` | **int** | flags (default = 0) |
+| `strName` | **string** | Name of input |
+| `iSize` | **int &#124; string** | integer value set the size-attribute, a string is used for the width attribute |
+| `wFlags` | **int** | any combination of FormFlag constants |
 
-
-[[go to top]](#formint)
-
----
-### fromXML
-{@inheritDoc}
-```php
-public static FormInt::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-| `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
-
-**Return Type:** *?\SKien\Formgenerator\FormElement*
-
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
-
-[[go to top]](#formint)
-
----
-### readAdditionalXML
-{@inheritDoc}
-```php
-public FormInt::readAdditionalXML(\DOMElement $oXMLElement) : void
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::readAdditionalXML()](class-FormElement#readadditionalxml())  
 
 [[go to top]](#formint)
 
