@@ -9,13 +9,17 @@ Parent class:    **[\SKien\Formgenerator\FormElement](./class-FormElement)
 The image can be bound to an input field that contains the filename (-&gt; `src`)
 of the image. This field can be readonly or hidden.
 If an image is bound to an input field, there is also the posibilty to set a default
-image, that is displayed, if the bounded field is empty.
+image, that is displayed, when the bounded field is empty.
 
 > <b>Example:</b><br/>
   The image is bounded to the field 'strPortrait' that contains the path of a
   portrait comming from a databaase record. For an empty/new record or even if
   no portrait has been selected so far, an specified default image will be displayed
   (e.g. an placeholder)
+
+
+ An example for a bounded image can be found in ColumnForm.php and ColumnFormXML.php in
+ the example directory.
 
 
 
@@ -61,7 +65,7 @@ public FormImage::__construct(string $strName, string|int $img, string $strOnCli
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** |  |
+| `strName` | **string** | Name of the image |
 | `img` | **string &#124; int** | image to display or index to a standard image |
 | `strOnClick` | **string** | JS onclick() handler |
 | `wFlags` | **int** | any combination of FormFlag constants |
@@ -83,7 +87,7 @@ public FormImage::bindTo(string $strBoundTo) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strBoundTo` | **string** |  |
+| `strBoundTo` | **string** | Name of the input element |
 
 
 [[go to top]](#formimage)
