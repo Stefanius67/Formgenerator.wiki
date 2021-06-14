@@ -6,9 +6,10 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**
 
 **Input field for float value.**
 
-Default the separators tried to get from the local environment, but can be
-specified in the configuration.
-Default align is right - this also can be overwritten ion the configuration.
+By default the separators are tried to get from the local environment, but
+they can be specified in the configuration.
+The default align of the input field is right - this also can be overwritten
+in the configuration.
 
 
 
