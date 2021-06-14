@@ -32,9 +32,7 @@ Parent class:    **[\SKien\Formgenerator\FormCollection](./class-FormColle
 | [addFlags](#addflags) |Add flags to element.|
 | [addLine](#addline) |Add new line to this fieldset|
 | [addStyle](#addstyle) |Add any style.|
-| [fromXML](#fromxml) |{@inheritDoc}|
 | [getHTML](#gethtml) |Build the HTML-notation for the fieldset.|
-| [readAdditionalXML](#readadditionalxml) |{@inheritDoc}|
 | [setClass](#setclass) |Set the CSS class of the element.|
 | [setColWidth](#setcolwidth) |Set width for the cols included in this element.|
 | [setID](#setid) |Set ID for the element.|
@@ -57,34 +55,9 @@ must be set with setImageHeight().
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `strLegend` | **string** | text or image for the legend |
-| `strID` | **string** |  |
-| `iType` | **int** |  |
+| `strID` | **string** | ID of the fieldset |
+| `iType` | **int** | (FormFieldSet::TXET or FormFieldSet::IMAGE) |
 
-
-[[go to top]](#formfieldset)
-
----
-### fromXML
-{@inheritDoc}
-```php
-public static FormFieldSet::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-| `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
-
-**Return Type:** *?\SKien\Formgenerator\FormElement*
-
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
 
 [[go to top]](#formfieldset)
 
@@ -101,27 +74,6 @@ public FormFieldSet::getHTML() : string
 **Return Type:** *string*
 
 
-
-[[go to top]](#formfieldset)
-
----
-### readAdditionalXML
-{@inheritDoc}
-```php
-public FormFieldSet::readAdditionalXML(\DOMElement $oXMLElement) : void
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::readAdditionalXML()](class-FormElement#readadditionalxml())  
 
 [[go to top]](#formfieldset)
 

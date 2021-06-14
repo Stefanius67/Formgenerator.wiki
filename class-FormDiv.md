@@ -4,9 +4,9 @@ Parent class:    **[\SKien\Formgenerator\FormCollection](./class-FormColle
 
 ---
 
-**Represents a <div> inside of the form.**
+**Represents a &lt;div&gt; inside of the form.**
 
-It can be used to arrange some fieldset horizontally or to group some
+Div's can be used to arrange some fieldset horizontally or to group some
 elements for JS hide/show operations
 
 
@@ -16,17 +16,17 @@ elements for JS hide/show operations
 
 | Constant | Value | Description |
 |:---      |:---  |:---  |
-|<a name="none">`NONE`|-1|float styles for the div|
-|<a name="clear">`CLEAR`|0||
-|<a name="left">`LEFT`|1||
-|<a name="right">`RIGHT`|2||
+|<a name="none">`NONE`|-1|'normal' div with no float style|
+|<a name="clear">`CLEAR`|0|Use `CLEAR` div after one or more floating divs|
+|<a name="left">`LEFT`|1|Left floating div|
+|<a name="right">`RIGHT`|2|Right floating div|
 
 
 
 ## Overview
 | Method | Description |
 |:---  |:---         |
-| [__construct](#__construct) |Create a Div element|
+| [__construct](#__construct) |Create a Div element.|
 | [add](#add) |Add a child to this element.|
 | [addAttribute](#addattribute) |Add any attribute.|
 | [addClass](#addclass) |Add additional class to element.|
@@ -35,8 +35,6 @@ elements for JS hide/show operations
 | [addFlags](#addflags) |Add flags to element.|
 | [addLine](#addline) |Add new line to this fieldset|
 | [addStyle](#addstyle) |Add any style.|
-| [fromXML](#fromxml) |{@inheritDoc}|
-| [getHTML](#gethtml) |Build the HTML-notation for the div element.|
 | [setClass](#setclass) |Set the CSS class of the element.|
 | [setColWidth](#setcolwidth) |Set width for the cols included in this element.|
 | [setID](#setid) |Set ID for the element.|
@@ -46,7 +44,7 @@ elements for JS hide/show operations
 ## Methods
 
 ### __construct
-Create a Div element
+Create a Div element.
 ```php
 public FormDiv::__construct(int $iWidth, int $iAlign = self::CLEAR)
 ```
@@ -56,49 +54,8 @@ public FormDiv::__construct(int $iWidth, int $iAlign = self::CLEAR)
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `iWidth` | **int** |  |
-| `iAlign` | **int** |  |
-
-
-[[go to top]](#formdiv)
-
----
-### fromXML
-{@inheritDoc}
-```php
-public static FormDiv::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-| `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
-
-**Return Type:** *?\SKien\Formgenerator\FormElement*
-
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
-
-[[go to top]](#formdiv)
-
----
-### getHTML
-Build the HTML-notation for the div element.
-```php
-public FormDiv::getHTML() : string
-
-```
-
-
-
-**Return Type:** *string*
-
+| `iWidth` | **int** | width of the div in % |
+| `iAlign` | **int** | align of the div (FormDiv::NONE, FormDiv::LEFT, FormDiv::RIGHT, FormDiv::CLEAR) |
 
 
 [[go to top]](#formdiv)

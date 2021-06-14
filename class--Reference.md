@@ -18,7 +18,7 @@
 | [FormColor](./class-FormColor) | Element for color input with picker.|
 | [FormCur](./class-FormCur) | Input field for currency value.|
 | [FormDate](./class-FormDate) | Input field for date value.|
-| [FormDiv](./class-FormDiv) | Represents a &lt;div&gt; inside of the form.|
+| [FormDiv](./class-FormDiv) | Represents a &amp;lt;div&amp;gt; inside of the form.|
 | [FormElement](./class-FormElement) | Base-class for all elements of a form.|
 | [FormFieldSet](./class-FormFieldSet) | Class to create fieldset as parent of lines.|
 | [FormFlags](./class-FormFlags) | Class to handle all the different flags to control the form elements.|

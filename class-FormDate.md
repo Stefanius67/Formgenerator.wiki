@@ -11,7 +11,9 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**
 Size is fixed to 10 characters.
 Default the format is tried to get from the local environment, but can be
 specified in the configuration.
-The value thsat is posted is always in the specified date format!
+
+
+The value that is posted is always in the specified date format!
 
 
 
