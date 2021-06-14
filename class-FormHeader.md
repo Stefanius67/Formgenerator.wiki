@@ -16,13 +16,11 @@ Parent class:    **[\SKien\Formgenerator\FormElement](./class-FormElement)
 ## Overview
 | Method | Description |
 |:---  |:---         |
-| [__construct](#__construct) |Create header element (<h2> header)|
+| [__construct](#__construct) |Create header element.|
 | [addAttribute](#addattribute) |Add any attribute.|
 | [addClass](#addclass) |Add additional class to element.|
 | [addFlags](#addflags) |Add flags to element.|
 | [addStyle](#addstyle) |Add any style.|
-| [fromXML](#fromxml) |{@inheritDoc}|
-| [getHTML](#gethtml) |Build the HTML-notation for the header text|
 | [setClass](#setclass) |Set the CSS class of the element.|
 | [setID](#setid) |Set ID for the element.|
 | [setTitle](#settitle) |Set text for the elements title attribute.|
@@ -31,7 +29,7 @@ Parent class:    **[\SKien\Formgenerator\FormElement](./class-FormElement)
 ## Methods
 
 ### __construct
-Create header element (<h2> header)
+Create header element.
 ```php
 public FormHeader::__construct(string $strText, \SKien\Formgenerator\number $iLevel = 2)
 ```
@@ -41,49 +39,8 @@ public FormHeader::__construct(string $strText, \SKien\Formgenerator\number $iLe
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strText` | **string** |  |
-| `iLevel` | **\SKien\Formgenerator\number** |  |
-
-
-[[go to top]](#formheader)
-
----
-### fromXML
-{@inheritDoc}
-```php
-public static FormHeader::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-| `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
-
-**Return Type:** *?\SKien\Formgenerator\FormElement*
-
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
-
-[[go to top]](#formheader)
-
----
-### getHTML
-Build the HTML-notation for the header text
-```php
-public FormHeader::getHTML() : string
-
-```
-
-
-
-**Return Type:** *string*
-
+| `strText` | **string** | Text to display |
+| `iLevel` | **\SKien\Formgenerator\number** | level of the header (&amp;lt;h1&amp;gt; ... &amp;lt;h5&amp;gt;) |
 
 
 [[go to top]](#formheader)

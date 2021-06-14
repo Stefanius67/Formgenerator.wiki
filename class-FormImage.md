@@ -6,7 +6,16 @@ Parent class:    **[\SKien\Formgenerator\FormElement](./class-FormElement)
 
 **Element to display image inside of a form.**
 
+The image can be bound to an input field that contains the filename (-&gt; `src`)
+of the image. This field can be readonly or hidden.
+If an image is bound to an input field, there is also the posibilty to set a default
+image, that is displayed, if the bounded field is empty.
 
+> <b>Example:</b><br/>
+  The image is bounded to the field 'strPortrait' that contains the path of a
+  portrait comming from a databaase record. For an empty/new record or even if
+  no portrait has been selected so far, an specified default image will be displayed
+  (e.g. an placeholder)
 
 
 
@@ -33,9 +42,6 @@ Parent class:    **[\SKien\Formgenerator\FormElement](./class-FormElement)
 | [addFlags](#addflags) |Add flags to element.|
 | [addStyle](#addstyle) |Add any style.|
 | [bindTo](#bindto) |Bind the image to an input field that contains the imagepath.|
-| [fromXML](#fromxml) |{@inheritDoc}|
-| [getHTML](#gethtml) |Build the HTML-notation for the image.|
-| [readAdditionalXML](#readadditionalxml) |{@inheritDoc}|
 | [setClass](#setclass) |Set the CSS class of the element.|
 | [setDefault](#setdefault) |Set a default image, if no image set or the bounded input contains no data.|
 | [setID](#setid) |Set ID for the element.|
@@ -58,7 +64,7 @@ public FormImage::__construct(string $strName, string|int $img, string $strOnCli
 | `strName` | **string** |  |
 | `img` | **string &#124; int** | image to display or index to a standard image |
 | `strOnClick` | **string** | JS onclick() handler |
-| `wFlags` | **int** |  |
+| `wFlags` | **int** | any combination of FormFlag constants |
 | `strStyle` | **string** | CSS style (default &#039;&#039;) |
 
 
@@ -79,68 +85,6 @@ public FormImage::bindTo(string $strBoundTo) : void
 |-----------|------|-------------|
 | `strBoundTo` | **string** |  |
 
-
-[[go to top]](#formimage)
-
----
-### fromXML
-{@inheritDoc}
-```php
-public static FormImage::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-| `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
-
-**Return Type:** *?\SKien\Formgenerator\FormElement*
-
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
-
-[[go to top]](#formimage)
-
----
-### getHTML
-Build the HTML-notation for the image.
-```php
-public FormImage::getHTML() : string
-
-```
-
-
-
-**Return Type:** *string*
-
-
-
-[[go to top]](#formimage)
-
----
-### readAdditionalXML
-{@inheritDoc}
-```php
-public FormImage::readAdditionalXML(\DOMElement $oXMLElement) : void
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::readAdditionalXML()](class-FormElement#readadditionalxml())  
 
 [[go to top]](#formimage)
 
