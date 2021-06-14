@@ -7,7 +7,11 @@ Parent class:    **[\SKien\Formgenerator\FormCollection](./class-FormColle
 **Represents a &lt;div&gt; inside of the form.**
 
 Div's can be used to arrange some fieldset horizontally or to group some
-elements for JS hide/show operations
+elements for JS hide/show operations.
+
+An example of arranging two div / fieldsets horizontally and adjusting the
+height of the two can be found in ColumnForm.php and ColumnFormXML.php in
+the example directory.
 
 
 
