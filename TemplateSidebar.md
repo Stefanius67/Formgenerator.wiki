@@ -1,6 +1,6 @@
 
   * [Home](./Home)
-  * [Formgenerator Reference](./class--Reference)
+  * [xxxxxxxxxxxxxxx Reference](./class--Reference)
     * \SKien\Formgenerator
 
       * Classes
