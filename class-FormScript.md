@@ -16,13 +16,11 @@ Parent class:    **[\SKien\Formgenerator\FormElement](./class-FormElement)
 ## Overview
 | Method | Description |
 |:---  |:---         |
-| [__construct](#__construct) |Create any kind of form element.|
+| [__construct](#__construct) |Cretae a script tag inside of the form.|
 | [addAttribute](#addattribute) |Add any attribute.|
 | [addClass](#addclass) |Add additional class to element.|
 | [addFlags](#addflags) |Add flags to element.|
 | [addStyle](#addstyle) |Add any style.|
-| [fromXML](#fromxml) |{@inheritDoc}|
-| [getHTML](#gethtml) |Insert the script at current position of the form.|
 | [setClass](#setclass) |Set the CSS class of the element.|
 | [setID](#setid) |Set ID for the element.|
 | [setTitle](#settitle) |Set text for the elements title attribute.|
@@ -31,7 +29,7 @@ Parent class:    **[\SKien\Formgenerator\FormElement](./class-FormElement)
 ## Methods
 
 ### __construct
-Create any kind of form element.
+Cretae a script tag inside of the form.
 ```php
 public FormScript::__construct(string $strScript)
 ```
@@ -41,48 +39,7 @@ public FormScript::__construct(string $strScript)
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strScript` | **string** |  |
-
-
-[[go to top]](#formscript)
-
----
-### fromXML
-{@inheritDoc}
-```php
-public static FormScript::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-| `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
-
-**Return Type:** *?\SKien\Formgenerator\FormElement*
-
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
-
-[[go to top]](#formscript)
-
----
-### getHTML
-Insert the script at current position of the form.
-```php
-public FormScript::getHTML() : string
-
-```
-
-
-
-**Return Type:** *string*
-
+| `strScript` | **string** | Script to insert |
 
 
 [[go to top]](#formscript)
