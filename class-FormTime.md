@@ -6,8 +6,16 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**
 
 **Input field for time value.**
 
-- size always 10
-- field will be added to JS form validation
+![FormTime](./images/FormTime.png)<br/>
+
+Size is fixed to 10 characters.
+Default the format is tried to get from the local environment, but can be
+specified in the configuration.
+
+It can be configured to display the time value with or without seconds.
+The timepicker also uses this settings.
+
+The value that is posted is always in the specified date format!
 
 
 
@@ -22,7 +30,6 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**
 | [addClass](#addclass) |Add additional class to element.|
 | [addFlags](#addflags) |Add flags to element.|
 | [addStyle](#addstyle) |Add any style.|
-| [fromXML](#fromxml) |{@inheritDoc}|
 | [setClass](#setclass) |Set the CSS class of the element.|
 | [setExpandFolder](#setexpandfolder) |Set the folder to expand when call the filemanager.|
 | [setID](#setid) |Set ID for the element.|
@@ -46,34 +53,9 @@ public FormTime::__construct(string $strName, int $wFlags)
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** |  |
-| `wFlags` | **int** |  |
+| `strName` | **string** | Name (if no ID specified, name is used also as ID) |
+| `wFlags` | **int** | any combination of FormFlag constants |
 
-
-[[go to top]](#formtime)
-
----
-### fromXML
-{@inheritDoc}
-```php
-public static FormTime::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-| `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
-
-**Return Type:** *?\SKien\Formgenerator\FormElement*
-
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
 
 [[go to top]](#formtime)
 

@@ -21,8 +21,6 @@ Parent class:    **[\SKien\Formgenerator\FormElement](./class-FormElement)
 | [addClass](#addclass) |Add additional class to element.|
 | [addFlags](#addflags) |Add flags to element.|
 | [addStyle](#addstyle) |Add any style.|
-| [fromXML](#fromxml) |{@inheritDoc}|
-| [getHTML](#gethtml) |Build the HTML-notation for the static text|
 | [setClass](#setclass) |Set the CSS class of the element.|
 | [setID](#setid) |Set ID for the element.|
 | [setLabelFor](#setlabelfor) |Set the control for which a label should be created.|
@@ -45,47 +43,6 @@ public FormStatic::__construct(string $strText, int $wFlags, string $strLabelFor
 | `strText` | **string** | text to display |
 | `wFlags` | **int** | any combination of FormFlag constants |
 | `strLabelFor` | **string** | crate label for this element |
-
-
-[[go to top]](#formstatic)
-
----
-### fromXML
-{@inheritDoc}
-```php
-public static FormStatic::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-| `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
-
-**Return Type:** *?\SKien\Formgenerator\FormElement*
-
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
-
-[[go to top]](#formstatic)
-
----
-### getHTML
-Build the HTML-notation for the static text
-```php
-public FormStatic::getHTML() : string
-
-```
-
-
-
-**Return Type:** *string*
-
 
 
 [[go to top]](#formstatic)

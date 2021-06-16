@@ -21,8 +21,6 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**
 | [addClass](#addclass) |Add additional class to element.|
 | [addFlags](#addflags) |Add flags to element.|
 | [addStyle](#addstyle) |Add any style.|
-| [fromXML](#fromxml) |{@inheritDoc}|
-| [getHTML](#gethtml) |Build the HTML-notation for the textarea|
 | [setClass](#setclass) |Set the CSS class of the element.|
 | [setExpandFolder](#setexpandfolder) |Set the folder to expand when call the filemanager.|
 | [setID](#setid) |Set ID for the element.|
@@ -46,52 +44,11 @@ public FormTextArea::__construct(string $strName, int $iCols, int $iRows, string
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** |  |
-| `iCols` | **int** |  |
-| `iRows` | **int** |  |
-| `strWidth` | **string** |  |
-| `wFlags` | **int** |  |
-
-
-[[go to top]](#formtextarea)
-
----
-### fromXML
-{@inheritDoc}
-```php
-public static FormTextArea::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-| `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
-
-**Return Type:** *?\SKien\Formgenerator\FormElement*
-
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
-
-[[go to top]](#formtextarea)
-
----
-### getHTML
-Build the HTML-notation for the textarea
-```php
-public FormTextArea::getHTML() : string
-
-```
-
-
-
-**Return Type:** *string*
-
+| `strName` | **string** | Name (if no ID specified, name is used also as ID) |
+| `iCols` | **int** | col count |
+| `iRows` | **int** | row count |
+| `strWidth` | **string** | width of the textarea |
+| `wFlags` | **int** | any combination of FormFlag constants |
 
 
 [[go to top]](#formtextarea)

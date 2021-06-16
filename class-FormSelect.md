@@ -21,15 +21,12 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**
 | [addClass](#addclass) |Add additional class to element.|
 | [addFlags](#addflags) |Add flags to element.|
 | [addStyle](#addstyle) |Add any style.|
-| [fromXML](#fromxml) |{@inheritDoc}|
-| [getHTML](#gethtml) |Build the HTML code for the element|
-| [readAdditionalXML](#readadditionalxml) |{@inheritDoc}|
 | [setClass](#setclass) |Set the CSS class of the element.|
 | [setExpandFolder](#setexpandfolder) |Set the folder to expand when call the filemanager.|
 | [setID](#setid) |Set ID for the element.|
 | [setMaxLength](#setmaxlength) |Set the maxlength attribute of the element.|
 | [setPlaceholder](#setplaceholder) |Set placeholder to display on empty input element.|
-| [setSelectBtnText](#setselectbtntext) |set text for selectbutton.|
+| [setSelectBtnText](#setselectbtntext) |Set text for selectbutton.|
 | [setSelectImg](#setselectimg) |Set image and title for select-button.|
 | [setSelectOptions](#setselectoptions) |Set the select options for the element.|
 | [setSuffix](#setsuffix) |Set a suffix that is outputed after the element.|
@@ -51,9 +48,9 @@ value is replaced by a button with text specified with setSelectBtnText.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | name and id |
+| `strName` | **string** | Name (if no ID specified, name is used also as ID) |
 | `iSize` | **int** | size of list. 1 =&gt; dropdown list (default: 1) |
-| `wFlags` | **int** | flags (default: 0) |
+| `wFlags` | **int** | any combination of FormFlag constants |
 
 
 **See Also:**
@@ -62,70 +59,8 @@ value is replaced by a button with text specified with setSelectBtnText.
 [[go to top]](#formselect)
 
 ---
-### fromXML
-{@inheritDoc}
-```php
-public static FormSelect::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-| `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
-
-**Return Type:** *?\SKien\Formgenerator\FormElement*
-
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
-
-[[go to top]](#formselect)
-
----
-### getHTML
-Build the HTML code for the element
-```php
-public FormSelect::getHTML() : string
-
-```
-
-
-
-**Return Type:** *string*
-
-
-
-[[go to top]](#formselect)
-
----
-### readAdditionalXML
-{@inheritDoc}
-```php
-public FormSelect::readAdditionalXML(\DOMElement $oXMLElement) : void
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::readAdditionalXML()](class-FormElement#readadditionalxml())  
-
-[[go to top]](#formselect)
-
----
 ### setSelectBtnText
-set text for selectbutton.
+Set text for selectbutton.
 ```php
 public FormSelect::setSelectBtnText(string $strSelectBtnText) : void
 

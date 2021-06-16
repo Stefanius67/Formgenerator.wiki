@@ -55,7 +55,6 @@ RichFilemanager.md
 | [addFlags](#addflags) |Add flags to element.|
 | [addStyle](#addstyle) |Add any style.|
 | [fromXML](#fromxml) |{@inheritDoc}|
-| [getHTML](#gethtml) |Build the HTML-notation for the textarea|
 | [getStyle](#getstyle) |Build CKEditor specific styles.|
 | [getToolbar](#gettoolbar) |Returns currently defined toolbar.|
 | [readAdditionalXML](#readadditionalxml) |{@inheritDoc}|
@@ -399,47 +398,6 @@ If the style allready exist, the value will be overwritten.
 |-----------|------|-------------|
 | `strName` | **string** | style |
 | `strValue` | **string** | value |
-
-
-[[go to top]](#formckedit)
-
----
-### fromXML
-{@inheritDoc}
-```php
-public static FormTextArea::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator\FormCollection $oFormParent) : ?\SKien\Formgenerator\FormElement
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-| `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
-
-**Return Type:** *?\SKien\Formgenerator\FormElement*
-
-
-
-**See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
-
-[[go to top]](#formckedit)
-
----
-### getHTML
-Build the HTML-notation for the textarea
-```php
-public FormTextArea::getHTML() : string
-
-```
-
-
-
-**Return Type:** *string*
-
 
 
 [[go to top]](#formckedit)

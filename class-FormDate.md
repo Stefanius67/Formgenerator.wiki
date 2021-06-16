@@ -6,7 +6,7 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**
 
 **Input field for date value.**
 
-![FormColor](./images/FormDate.png)<br/>
+![FormDate](./images/FormDate.png)<br/>
 
 Size is fixed to 10 characters.
 Default the format is tried to get from the local environment, but can be
