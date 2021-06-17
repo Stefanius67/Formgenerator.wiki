@@ -13,10 +13,10 @@ Parent class:    **[\SKien\Formgenerator\FormCollection](./class-FormColle
 
 ## Constants
 
-| Constant | Value | Description |
-|:---      |:---  |:---  |
-|<a name="text">`TEXT`|0|legend of the fieldset contains text|
-|<a name="image">`IMAGE`|1|legend of the fieldset contains an image|
+| Constant  | Description |
+|:---       |:---  |
+|<a name="text">`TEXT`|legend of the fieldset contains text|
+|<a name="image">`IMAGE`|legend of the fieldset contains an image|
 
 
 
@@ -38,7 +38,6 @@ Parent class:    **[\SKien\Formgenerator\FormCollection](./class-FormColle
 | [setID](#setid) |Set ID for the element.|
 | [setImageHeight](#setimageheight) |Set height of legend image in pixels.|
 | [setTitle](#settitle) |Set text for the elements title attribute.|
-
 
 ## Methods
 

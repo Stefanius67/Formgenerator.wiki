@@ -19,7 +19,6 @@ as form data to the formgenerator**
 | [getSelectOptions](#getselectoptions) |The FormGenerator tries to get the select options for select fields through this method by the name of the input element.|
 | [getValue](#getvalue) |The FormGenerator tries to get the value for each input element through this method by the name of the input element.|
 
-
 ## Methods
 
 ### getSelectOptions

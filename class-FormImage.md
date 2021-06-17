@@ -26,14 +26,14 @@ image, that is displayed, when the bounded field is empty.
 
 ## Constants
 
-| Constant | Value | Description |
-|:---      |:---  |:---  |
-|<a name="img_delete">`IMG_DELETE`|1|standard delete image|
-|<a name="img_search">`IMG_SEARCH`|2|standard search image|
-|<a name="img_browse">`IMG_BROWSE`|3|standard search image|
-|<a name="img_date_picker">`IMG_DATE_PICKER`|4|standard image for date picker|
-|<a name="img_time_picker">`IMG_TIME_PICKER`|5|standard image for time picker|
-|<a name="img_dtu">`IMG_DTU`|6|standard image for dtu insert (DTU: Date-Time-User)|
+| Constant  | Description |
+|:---       |:---  |
+|<a name="img_delete">`IMG_DELETE`|standard delete image|
+|<a name="img_search">`IMG_SEARCH`|standard search image|
+|<a name="img_browse">`IMG_BROWSE`|standard search image|
+|<a name="img_date_picker">`IMG_DATE_PICKER`|standard image for date picker|
+|<a name="img_time_picker">`IMG_TIME_PICKER`|standard image for time picker|
+|<a name="img_dtu">`IMG_DTU`|standard image for dtu insert (DTU: Date-Time-User)|
 
 
 
@@ -50,7 +50,6 @@ image, that is displayed, when the bounded field is empty.
 | [setDefault](#setdefault) |Set a default image, if no image set or the bounded input contains no data.|
 | [setID](#setid) |Set ID for the element.|
 | [setTitle](#settitle) |Set text for the elements title attribute.|
-
 
 ## Methods
 

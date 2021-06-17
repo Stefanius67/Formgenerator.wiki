@@ -13,16 +13,15 @@ Parent class:    **[\SKien\Formgenerator\FormGenerator](./class-FormGenera
 
 ## Constants
 
-| Constant | Value | Description |
-|:---      |:---  |:---  |
-|<a name="e_ok">`E_OK`|0|no xml/xsd error occurred|
-|<a name="e_file_not_exist">`E_FILE_NOT_EXIST`|1|the specified file does not exist|
-|<a name="e_xml_error">`E_XML_ERROR`|2|any xml syntax error|
-|<a name="e_xsd_error">`E_XSD_ERROR`|3|error while xsd schema validation|
-|<a name="e_missing_root">`E_MISSING_ROOT`|4|the root element &lt;FormGenerator&gt; is missing|
-|<a name="e_missing_form">`E_MISSING_FORM`|5|no &lt;Form&gt; element found|
-|<a name="e_unknown_form_element">`E_UNKNOWN_FORM_ELEMENT`|6|an unknown form element found|
-|<a name="xml_schema">`XML_SCHEMA`|'FormGenerator.xsd'|the XSD schema to validate against|
+| Constant  | Description |
+|:---       |:---  |
+|<a name="e_ok">`E_OK`|no xml/xsd error occurred|
+|<a name="e_file_not_exist">`E_FILE_NOT_EXIST`|the specified file does not exist|
+|<a name="e_xml_error">`E_XML_ERROR`|any xml syntax error|
+|<a name="e_xsd_error">`E_XSD_ERROR`|error while xsd schema validation|
+|<a name="e_missing_root">`E_MISSING_ROOT`|the root element &lt;FormGenerator&gt; is missing|
+|<a name="e_missing_form">`E_MISSING_FORM`|no &lt;Form&gt; element found|
+|<a name="e_unknown_form_element">`E_UNKNOWN_FORM_ELEMENT`|an unknown form element found|
 
 
 
@@ -61,7 +60,6 @@ Parent class:    **[\SKien\Formgenerator\FormGenerator](./class-FormGenera
 | [setSchemaValidation](#setschemavalidation) |enable/disable the schema validation (default set to true)|
 | [setTarget](#settarget) |Set the target|
 | [setTitle](#settitle) |Set text for the elements title attribute.|
-
 
 ## Methods
 
@@ -142,6 +140,26 @@ public XMLForm::setSchemaValidation(bool $bSchemaValidate) : void
 
 ## Inherited methods
 
+### __construct
+Create any kind of form element.
+```php
+public FormElement::__construct(int $wFlags)
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `wFlags` | **int** | any combination of FormFlag constants |
+
+
+**See Also:**
+* [\SKien\Formgenerator\FormFlags](class-FormFlags)  
+
+[[go to top]](#xmlform)
+
+---
 ### add
 Add a child to this element.
 ```php

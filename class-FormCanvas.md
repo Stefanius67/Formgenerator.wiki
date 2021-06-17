@@ -34,7 +34,6 @@ can be set through the methods <ul>
 | [setSuffix](#setsuffix) |Set a suffix that is outputed after the element.|
 | [setTitle](#settitle) |Set text for the elements title attribute.|
 
-
 ## Methods
 
 ### __construct

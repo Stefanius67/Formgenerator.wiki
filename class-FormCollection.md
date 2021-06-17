@@ -31,7 +31,6 @@ Parent class:    **[\SKien\Formgenerator\FormElement](./class-FormElement)
 | [setID](#setid) |Set ID for the element.|
 | [setTitle](#settitle) |Set text for the elements title attribute.|
 
-
 ## Methods
 
 ### __construct

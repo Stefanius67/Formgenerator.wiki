@@ -18,12 +18,12 @@ the example directory.
 
 ## Constants
 
-| Constant | Value | Description |
-|:---      |:---  |:---  |
-|<a name="none">`NONE`|-1|'normal' div with no float style|
-|<a name="clear">`CLEAR`|0|Use `CLEAR` div after one or more floating divs|
-|<a name="left">`LEFT`|1|Left floating div|
-|<a name="right">`RIGHT`|2|Right floating div|
+| Constant  | Description |
+|:---       |:---  |
+|<a name="none">`NONE`|'normal' div with no float style|
+|<a name="clear">`CLEAR`|Use `CLEAR` div after one or more floating divs|
+|<a name="left">`LEFT`|Left floating div|
+|<a name="right">`RIGHT`|Right floating div|
 
 
 
@@ -43,7 +43,6 @@ the example directory.
 | [setColWidth](#setcolwidth) |Set width for the cols included in this element.|
 | [setID](#setid) |Set ID for the element.|
 | [setTitle](#settitle) |Set text for the elements title attribute.|
-
 
 ## Methods
 

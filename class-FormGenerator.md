@@ -47,7 +47,6 @@ Before doing the formdefinition, some minimum prerequisites have to be fulfilled
 | [setTarget](#settarget) |Set the target|
 | [setTitle](#settitle) |Set text for the elements title attribute.|
 
-
 ## Methods
 
 ### __construct

@@ -14,9 +14,9 @@ Parent class:    **[\SKien\Formgenerator\FormCollection](./class-FormColle
 
 ## Constants
 
-| Constant | Value | Description |
-|:---      |:---  |:---  |
-|<a name="hr">`HR`|'<hr>'|line contains only HR - no further childs!|
+| Constant  | Description |
+|:---       |:---  |
+|<a name="hr">`HR`|line contains only HR - no further childs!|
 
 
 
@@ -36,7 +36,6 @@ Parent class:    **[\SKien\Formgenerator\FormCollection](./class-FormColle
 | [setColWidth](#setcolwidth) |Set width for the cols included in this element.|
 | [setID](#setid) |Set ID for the element.|
 | [setTitle](#settitle) |Set text for the elements title attribute.|
-
 
 ## Methods
 

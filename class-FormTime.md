@@ -39,7 +39,6 @@ The value that is posted is always in the specified date format!
 | [setSuffix](#setsuffix) |Set a suffix that is outputed after the element.|
 | [setTitle](#settitle) |Set text for the elements title attribute.|
 
-
 ## Methods
 
 ### __construct

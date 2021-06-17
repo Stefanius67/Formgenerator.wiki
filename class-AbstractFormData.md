@@ -22,7 +22,6 @@ Implements:    **\SKien\Formgenerator\FormDataInterface**
 | [setSelectOptions](#setselectoptions) |Set select options for specified element.|
 | [setValue](#setvalue) |Set value for specified element.|
 
-
 ## Methods
 
 ### getSelectOptions

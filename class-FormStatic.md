@@ -37,7 +37,6 @@ The static element can be used for different purposes:
 | [setLabelFor](#setlabelfor) |Set the control for which a label should be created.|
 | [setTitle](#settitle) |Set text for the elements title attribute.|
 
-
 ## Methods
 
 ### __construct

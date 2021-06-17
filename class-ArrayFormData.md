@@ -22,7 +22,6 @@ Parent class:    **[\SKien\Formgenerator\AbstractFormData](./class-Abstrac
 | [setSelectOptions](#setselectoptions) |Set select options for specified element.|
 | [setValue](#setvalue) |Set value for specified element.|
 
-
 ## Methods
 
 ### __construct

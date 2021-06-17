@@ -25,7 +25,6 @@ where the data provider is accessed.
 | [setSelectOptions](#setselectoptions) |Set select options for specified element.|
 | [setValue](#setvalue) |Set value for specified element.|
 
-
 ## Methods
 
 ### __construct

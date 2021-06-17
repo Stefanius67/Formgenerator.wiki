@@ -20,28 +20,28 @@ RichFilemanager.md
 
 ## Constants
 
-| Constant | Value | Description |
-|:---      |:---  |:---  |
-|<a name="tb_source">`TB_SOURCE`|0x2|'Source' - Button|
-|<a name="tb_basic_styles">`TB_BASIC_STYLES`|0x4|Basic Styles:  Bold, Italic, Underline, Subscript, Superscript, RemoveFormat|
-|<a name="tb_paragraph">`TB_PARAGRAPH`|0x8|Paragraph Formation: NumberedList, BulletedList, Outdent, Indent, JustifyLeft, -Center, -Right'|
-|<a name="tb_links">`TB_LINKS`|0x10|Links: link, Unlink|
-|<a name="tb_image">`TB_IMAGE`|0x20|Insert Image|
-|<a name="tb_color">`TB_COLOR`|0x40|Colors: Text-, Backgroundcolor|
-|<a name="tb_table">`TB_TABLE`|0x80|insert Table|
-|<a name="tb_styles_select">`TB_STYLES_SELECT`|0x100|SelectBox for defined Styles|
-|<a name="tb_templates">`TB_TEMPLATES`|0x200|Select predefined Templates|
-|<a name="tb_placeholders">`TB_PLACEHOLDERS`|0x400|SelectBox for Placeholders|
-|<a name="tb_snippet">`TB_SNIPPET`|0x800|Insert Codesnippet|
-|<a name="tb_special_char">`TB_SPECIAL_CHAR`|0x1000|Insert Special Chars|
-|<a name="tb_iframe">`TB_IFRAME`|0x2000|Insert Iframe|
-|<a name="tb_small">`TB_SMALL`|0x4|small toolbar (only basic styles)|
-|<a name="tb_insert">`TB_INSERT`|0x38a0|insert objects|
-|<a name="tb_content">`TB_CONTENT`|0xfffff53d|toolbar for content edit (no colors, templates and objects)|
-|<a name="tb_full">`TB_FULL`|0xfffffdfd|full toolbar (no templates)|
-|<a name="btn_text">`BTN_TEXT`|0x1|custom button only with text|
-|<a name="btn_icon">`BTN_ICON`|0x2|custom button only with icon|
-|<a name="btn_text_icon">`BTN_TEXT_ICON`|0x3|custom button with text and icon|
+| Constant  | Description |
+|:---       |:---  |
+|<a name="tb_source">`TB_SOURCE`|'Source' - Button|
+|<a name="tb_basic_styles">`TB_BASIC_STYLES`|Basic Styles:  Bold, Italic, Underline, Subscript, Superscript, RemoveFormat|
+|<a name="tb_paragraph">`TB_PARAGRAPH`|Paragraph Formation: NumberedList, BulletedList, Outdent, Indent, JustifyLeft, -Center, -Right'|
+|<a name="tb_links">`TB_LINKS`|Links: link, Unlink|
+|<a name="tb_image">`TB_IMAGE`|Insert Image|
+|<a name="tb_color">`TB_COLOR`|Colors: Text-, Backgroundcolor|
+|<a name="tb_table">`TB_TABLE`|insert Table|
+|<a name="tb_styles_select">`TB_STYLES_SELECT`|SelectBox for defined Styles|
+|<a name="tb_templates">`TB_TEMPLATES`|Select predefined Templates|
+|<a name="tb_placeholders">`TB_PLACEHOLDERS`|SelectBox for Placeholders|
+|<a name="tb_snippet">`TB_SNIPPET`|Insert Codesnippet|
+|<a name="tb_special_char">`TB_SPECIAL_CHAR`|Insert Special Chars|
+|<a name="tb_iframe">`TB_IFRAME`|Insert Iframe|
+|<a name="tb_small">`TB_SMALL`|small toolbar (only basic styles)|
+|<a name="tb_insert">`TB_INSERT`|insert objects|
+|<a name="tb_content">`TB_CONTENT`|toolbar for content edit (no colors, templates and objects)|
+|<a name="tb_full">`TB_FULL`|full toolbar (no templates)|
+|<a name="btn_text">`BTN_TEXT`|custom button only with text|
+|<a name="btn_icon">`BTN_ICON`|custom button only with icon|
+|<a name="btn_text_icon">`BTN_TEXT_ICON`|custom button with text and icon|
 
 
 
@@ -73,7 +73,6 @@ RichFilemanager.md
 | [setSuffix](#setsuffix) |Set a suffix that is outputed after the element.|
 | [setTitle](#settitle) |Set text for the elements title attribute.|
 | [setToolbar](#settoolbar) |Define toolbar to display.|
-
 
 ## Methods
 

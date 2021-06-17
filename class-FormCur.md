@@ -33,7 +33,6 @@ Special variant of FormFloat with
 | [setSuffix](#setsuffix) |Set a suffix that is outputed after the element.|
 | [setTitle](#settitle) |Set text for the elements title attribute.|
 
-
 ## Methods
 
 ### __construct
