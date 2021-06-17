@@ -76,7 +76,7 @@ public static FormCanvas::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
+* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml)  
 
 [[go to top]](#formcanvas)
 

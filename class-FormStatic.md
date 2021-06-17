@@ -6,7 +6,18 @@ Parent class:    **[\SKien\Formgenerator\FormElement](./class-FormElement)
 
 **Static Text element.**
 
+The static element can be used for different purposes:
+- just for the normal output of a text
+- as a label that is assigned to a specific input element
+  - set the `$strLabelFor` param in the constructor or use the `setLabelFor()` method
+- As a hint
+  - set the `FormFlags::HINT` flag
+- To display an error message
+  - set the `FormFlags::ERROR` flag
+- As an information field
+  - set the `FormFlags::INFO` flag
 
+![FormStatic](./images/FormStatic.png)<br/>
 
 
 

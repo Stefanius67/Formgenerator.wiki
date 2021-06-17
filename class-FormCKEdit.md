@@ -139,7 +139,7 @@ public static FormCKEdit::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml())  
+* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml)  
 
 [[go to top]](#formckedit)
 
@@ -192,7 +192,7 @@ public FormCKEdit::readAdditionalXML(\DOMElement $oXMLElement) : void
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormElement::readAdditionalXML()](class-FormElement#readadditionalxml())  
+* [\SKien\Formgenerator\FormElement::readAdditionalXML()](class-FormElement#readadditionalxml)  
 
 [[go to top]](#formckedit)
 

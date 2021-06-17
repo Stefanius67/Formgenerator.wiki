@@ -54,7 +54,7 @@ value is replaced by a button with text specified with setSelectBtnText.
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormSelect::setSelectBtnText()](class-FormSelect#setselectbtntext())  
+* [\SKien\Formgenerator\FormSelect::setSelectBtnText()](class-FormSelect#setselectbtntext)  
 
 [[go to top]](#formselect)
 
@@ -93,6 +93,9 @@ via the data provider.
 |-----------|------|-------------|
 | `aOptions` | **array** |  |
 
+
+**See Also:**
+* [\SKien\Formgenerator\AbstractFormData::getSelectOptions()](class-AbstractFormData#getselectoptions)  
 
 [[go to top]](#formselect)
 

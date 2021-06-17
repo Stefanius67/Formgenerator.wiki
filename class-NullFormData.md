@@ -96,7 +96,7 @@ public AbstractFormData::setSelectOptions(string $strName, array $aOptions) : vo
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `strName` | **string** | name of the element |
-| `aOptions` | **array** | associative array of &#039;option&#039; =&gt; value |
+| `aOptions` | **array** | associative array with &#039;option&#039; =&gt; value elements |
 
 
 [[go to top]](#nullformdata)
