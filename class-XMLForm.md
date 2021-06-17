@@ -15,14 +15,14 @@ Parent class:    **[\SKien\Formgenerator\FormGenerator](./class-FormGenera
 
 | Constant | Value | Description |
 |:---      |:---  |:---  |
-|<a name="e_ok">`E_OK`|0||
-|<a name="e_file_not_exist">`E_FILE_NOT_EXIST`|1||
-|<a name="e_xml_error">`E_XML_ERROR`|2||
-|<a name="e_xsd_error">`E_XSD_ERROR`|3||
-|<a name="e_missing_root">`E_MISSING_ROOT`|4||
-|<a name="e_missing_form">`E_MISSING_FORM`|5||
-|<a name="e_unknown_form_element">`E_UNKNOWN_FORM_ELEMENT`|6||
-|<a name="xml_schema">`XML_SCHEMA`|'FormGenerator.xsd'||
+|<a name="e_ok">`E_OK`|0|no xml/xsd error occurred|
+|<a name="e_file_not_exist">`E_FILE_NOT_EXIST`|1|the specified file does not exist|
+|<a name="e_xml_error">`E_XML_ERROR`|2|any xml syntax error|
+|<a name="e_xsd_error">`E_XSD_ERROR`|3|error while xsd schema validation|
+|<a name="e_missing_root">`E_MISSING_ROOT`|4|the root element &lt;FormGenerator&gt; is missing|
+|<a name="e_missing_form">`E_MISSING_FORM`|5|no &lt;Form&gt; element found|
+|<a name="e_unknown_form_element">`E_UNKNOWN_FORM_ELEMENT`|6|an unknown form element found|
+|<a name="xml_schema">`XML_SCHEMA`|'FormGenerator.xsd'|the XSD schema to validate against|
 
 
 

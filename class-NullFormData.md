@@ -4,9 +4,12 @@ Parent class:    **[\SKien\Formgenerator\AbstractFormData](./class-Abstrac
 
 ---
 
-**Empty FormData used to initialize FormGenerator Data member.**
+**Empty FormData class.**
 
-
+If no formdata is passed to the formgenerator, instance of this class is
+created internaly. This ensures that a valid instance is always set
+internally and this not have to be checked at every point in the code
+where the data provider is accessed.
 
 
 

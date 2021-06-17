@@ -36,7 +36,7 @@
 | [FormStatic](./class-FormStatic) | Static Text element.|
 | [FormTextArea](./class-FormTextArea) | Text Area element.|
 | [FormTime](./class-FormTime) | Input field for time value.|
-| [NullFormData](./class-NullFormData) | Empty FormData used to initialize FormGenerator Data member.|
+| [NullFormData](./class-NullFormData) | Empty FormData class.|
 | [XMLForm](./class-XMLForm) | An instance of this class is the starting point of each form.|
 
 
