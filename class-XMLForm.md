@@ -1,6 +1,6 @@
 <a name="xmlform"></a>
 Full name:     **\SKien\Formgenerator\XMLForm**    
-Parent class:    **[\SKien\Formgenerator\FormGenerator](./class-FormGenerator)**  
+Parent class:    **[\SKien\Formgenerator\FormGenerator](./Class-FormGenerator)**  
 
 ---
 
@@ -164,7 +164,7 @@ public FormElement::__construct(int $wFlags)
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFlags](class-FormFlags)  
+* [\SKien\Formgenerator\FormFlags](Class-FormFlags)  
 
 [[go to top]](#xmlform)
 
@@ -253,7 +253,7 @@ public FormCollection::addDiv(int $iWidth, int $iAlign = FormDiv::CLEAR, string 
 created div element
 
 **See Also:**
-* [\SKien\Formgenerator\FormDiv](class-FormDiv)  
+* [\SKien\Formgenerator\FormDiv](Class-FormDiv)  
 
 [[go to top]](#xmlform)
 
@@ -280,7 +280,7 @@ public FormCollection::addFieldSet(string $strLegend, string $strID = '', int $i
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFieldSet](class-FormFieldSet)  
+* [\SKien\Formgenerator\FormFieldSet](Class-FormFieldSet)  
 
 [[go to top]](#xmlform)
 
@@ -324,7 +324,7 @@ public FormCollection::addLine(string $strLabel = '&nbsp;') : \SKien\Formgenerat
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormLine](class-FormLine)  
+* [\SKien\Formgenerator\FormLine](Class-FormLine)  
 
 [[go to top]](#xmlform)
 

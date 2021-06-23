@@ -44,7 +44,7 @@ public FormElement::__construct(int $wFlags)
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFlags](class-FormFlags)  
+* [\SKien\Formgenerator\FormFlags](Class-FormFlags)  
 
 [[go to top]](#formelement)
 

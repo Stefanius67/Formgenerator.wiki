@@ -1,6 +1,6 @@
 <a name="formcur"></a>
 Full name:     **\SKien\Formgenerator\FormCur**    
-Parent class:    **[\SKien\Formgenerator\FormFloat](./class-FormFloat)**  
+Parent class:    **[\SKien\Formgenerator\FormFloat](./Class-FormFloat)**  
 
 ---
 
@@ -175,7 +175,7 @@ Only available, if the richfilemanager is configured.
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFlags::BROWSE_SERVER](class-FormFlags#browse_server)  
+* [\SKien\Formgenerator\FormFlags::BROWSE_SERVER](Class-FormFlags#browse_server)  
 
 [[go to top]](#formcur)
 
@@ -258,7 +258,7 @@ handler is called with the name of the element the select-button belongs to.
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFlags::ADD_SELBTN](class-FormFlags#add_selbtn)  
+* [\SKien\Formgenerator\FormFlags::ADD_SELBTN](Class-FormFlags#add_selbtn)  
 
 [[go to top]](#formcur)
 

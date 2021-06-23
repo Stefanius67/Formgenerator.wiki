@@ -1,6 +1,6 @@
 <a name="formheader"></a>
 Full name:     **\SKien\Formgenerator\FormHeader**    
-Parent class:    **[\SKien\Formgenerator\FormElement](./class-FormElement)**  
+Parent class:    **[\SKien\Formgenerator\FormElement](./Class-FormElement)**  
 
 ---
 

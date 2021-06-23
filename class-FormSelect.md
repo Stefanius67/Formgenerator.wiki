@@ -1,6 +1,6 @@
 <a name="formselect"></a>
 Full name:     **\SKien\Formgenerator\FormSelect**    
-Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**  
+Parent class:    **[\SKien\Formgenerator\FormInput](./Class-FormInput)**  
 
 ---
 
@@ -54,7 +54,7 @@ value is replaced by a button with text specified with setSelectBtnText.
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormSelect::setSelectBtnText()](class-FormSelect#setselectbtntext)  
+* [\SKien\Formgenerator\FormSelect::setSelectBtnText()](Class-FormSelect#setselectbtntext)  
 
 [[go to top]](#formselect)
 
@@ -97,7 +97,7 @@ via the data provider.
 
 
 **See Also:**
-* [\SKien\Formgenerator\AbstractFormData::getSelectOptions()](class-AbstractFormData#getselectoptions)  
+* [\SKien\Formgenerator\AbstractFormData::getSelectOptions()](Class-AbstractFormData#getselectoptions)  
 
 [[go to top]](#formselect)
 
@@ -222,7 +222,7 @@ Only available, if the richfilemanager is configured.
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFlags::BROWSE_SERVER](class-FormFlags#browse_server)  
+* [\SKien\Formgenerator\FormFlags::BROWSE_SERVER](Class-FormFlags#browse_server)  
 
 [[go to top]](#formselect)
 
@@ -305,7 +305,7 @@ handler is called with the name of the element the select-button belongs to.
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFlags::ADD_SELBTN](class-FormFlags#add_selbtn)  
+* [\SKien\Formgenerator\FormFlags::ADD_SELBTN](Class-FormFlags#add_selbtn)  
 
 [[go to top]](#formselect)
 

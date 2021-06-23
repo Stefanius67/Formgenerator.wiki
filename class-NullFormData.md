@@ -1,6 +1,6 @@
 <a name="nullformdata"></a>
 Full name:     **\SKien\Formgenerator\NullFormData**    
-Parent class:    **[\SKien\Formgenerator\AbstractFormData](./class-AbstractFormData)**  
+Parent class:    **[\SKien\Formgenerator\AbstractFormData](./Class-AbstractFormData)**  
 
 ---
 

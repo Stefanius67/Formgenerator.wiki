@@ -1,6 +1,6 @@
 <a name="formcanvas"></a>
 Full name:     **\SKien\Formgenerator\FormCanvas**    
-Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**  
+Parent class:    **[\SKien\Formgenerator\FormInput](./Class-FormInput)**  
 
 ---
 
@@ -77,7 +77,7 @@ public static FormCanvas::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormElement::fromXML()](class-FormElement#fromxml)  
+* [\SKien\Formgenerator\FormElement::fromXML()](Class-FormElement#fromxml)  
 
 [[go to top]](#formcanvas)
 
@@ -202,7 +202,7 @@ Only available, if the richfilemanager is configured.
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFlags::BROWSE_SERVER](class-FormFlags#browse_server)  
+* [\SKien\Formgenerator\FormFlags::BROWSE_SERVER](Class-FormFlags#browse_server)  
 
 [[go to top]](#formcanvas)
 
@@ -285,7 +285,7 @@ handler is called with the name of the element the select-button belongs to.
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFlags::ADD_SELBTN](class-FormFlags#add_selbtn)  
+* [\SKien\Formgenerator\FormFlags::ADD_SELBTN](Class-FormFlags#add_selbtn)  
 
 [[go to top]](#formcanvas)
 

@@ -1,6 +1,6 @@
 <a name="formscript"></a>
 Full name:     **\SKien\Formgenerator\FormScript**    
-Parent class:    **[\SKien\Formgenerator\FormElement](./class-FormElement)**  
+Parent class:    **[\SKien\Formgenerator\FormElement](./Class-FormElement)**  
 
 ---
 

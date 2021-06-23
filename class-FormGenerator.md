@@ -1,6 +1,6 @@
 <a name="formgenerator"></a>
 Full name:     **\SKien\Formgenerator\FormGenerator**    
-Parent class:    **[\SKien\Formgenerator\FormCollection](./class-FormCollection)**  
+Parent class:    **[\SKien\Formgenerator\FormCollection](./Class-FormCollection)**  
 
 ---
 
@@ -436,7 +436,7 @@ public FormCollection::addDiv(int $iWidth, int $iAlign = FormDiv::CLEAR, string 
 created div element
 
 **See Also:**
-* [\SKien\Formgenerator\FormDiv](class-FormDiv)  
+* [\SKien\Formgenerator\FormDiv](Class-FormDiv)  
 
 [[go to top]](#formgenerator)
 
@@ -463,7 +463,7 @@ public FormCollection::addFieldSet(string $strLegend, string $strID = '', int $i
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFieldSet](class-FormFieldSet)  
+* [\SKien\Formgenerator\FormFieldSet](Class-FormFieldSet)  
 
 [[go to top]](#formgenerator)
 
@@ -507,7 +507,7 @@ public FormCollection::addLine(string $strLabel = '&nbsp;') : \SKien\Formgenerat
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormLine](class-FormLine)  
+* [\SKien\Formgenerator\FormLine](Class-FormLine)  
 
 [[go to top]](#formgenerator)
 
