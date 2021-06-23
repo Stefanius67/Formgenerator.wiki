@@ -4,7 +4,7 @@
     * [Designing the form](./Quickstart#chapter-1)
     * [Connecting the form with Data](./Quickstart#chapter-2)
   * [The Formelements](./The-Formelements)
-    * [Class Hierarchy](./Class-Hierarchy)
+    * [Class Hierarchy](./The-Class-Hierarchy)
     * [Class Reference](./Class--Reference)
       * [AbstractFormData](./Class-AbstractFormData)
       * [ArrayFormData](./Class-ArrayFormData)
