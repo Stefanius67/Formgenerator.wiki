@@ -6,8 +6,6 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./class-FormInput)**
 
 **Element for color input with picker.**
 
-![FormColor](./images/FormColor.png)<br/>
-
 Some settings for the picker can be modified through the configuration: <ul>
 <li>border color  </li>
 <li>border radius  </li>
@@ -20,6 +18,9 @@ The posted value is the color in HTML notation.
 Uses the JSColor-picker version 2.4.5  (https://jscolor.com/)
 
 > <b>!!! For commercial use take care of the JSColor licence conditions !!!</b>
+
+![formcolor](./images/FormColor.png)
+
 
 
 
@@ -47,6 +48,7 @@ Uses the JSColor-picker version 2.4.5  (https://jscolor.com/)
 
 ### __construct
 Creates input field for color values.
+
 ```php
 public FormColor::__construct(string $strName, int|string $size = 6, int $wFlags)
 ```
@@ -70,6 +72,7 @@ public FormColor::__construct(string $strName, int|string $size = 6, int $wFlags
 
 ### addAttribute
 Add any attribute.
+
 ```php
 public FormElement::addAttribute(string $strName, string $strValue = '') : void
 
@@ -89,6 +92,7 @@ If the attribute allready exist, the value will be overwritten.
 ---
 ### addClass
 Add additional class to element.
+
 ```php
 public FormElement::addClass(string $strClass) : void
 
@@ -107,6 +111,7 @@ Class is added to the existing classname separated with a blank
 ---
 ### addFlags
 Add flags to element.
+
 ```php
 public FormElement::addFlags(int $wFlags) : void
 
@@ -125,6 +130,7 @@ public FormElement::addFlags(int $wFlags) : void
 ---
 ### addStyle
 Add any style.
+
 ```php
 public FormElement::addStyle(string $strName, string $strValue) : void
 
@@ -144,6 +150,7 @@ If the style allready exist, the value will be overwritten.
 ---
 ### setClass
 Set the CSS class of the element.
+
 ```php
 public FormElement::setClass(string $strClass) : void
 
@@ -162,6 +169,7 @@ Any previously setting will be overwritten.
 ---
 ### setExpandFolder
 Set the folder to expand when call the filemanager.
+
 ```php
 public FormInput::setExpandFolder(string $strExpandFolder) : void
 
@@ -185,6 +193,7 @@ Only available, if the richfilemanager is configured.
 ---
 ### setID
 Set ID for the element.
+
 ```php
 public FormElement::setID(string $strID) : void
 
@@ -203,6 +212,7 @@ public FormElement::setID(string $strID) : void
 ---
 ### setMaxLength
 Set the maxlength attribute of the element.
+
 ```php
 public FormInput::setMaxLength(int $iMaxLength) : void
 
@@ -221,6 +231,7 @@ public FormInput::setMaxLength(int $iMaxLength) : void
 ---
 ### setPlaceholder
 Set placeholder to display on empty input element.
+
 ```php
 public FormInput::setPlaceholder(string $strPlaceholder) : void
 
@@ -239,6 +250,7 @@ public FormInput::setPlaceholder(string $strPlaceholder) : void
 ---
 ### setSelectImg
 Set image and title for select-button.
+
 ```php
 public FormInput::setSelectImg(string $strImg, string $strTitle = '') : void
 
@@ -252,8 +264,8 @@ handler is called with the name of the element the select-button belongs to.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strImg` | **string** | image to display (leave blank for default &#039;search&#039; - button) |
-| `strTitle` | **string** | (default = &#039;&#039;) |
+| `strImg` | **string** | image to display (leave blank for default 'search' - button) |
+| `strTitle` | **string** | (default = '') |
 
 
 **See Also:**
@@ -264,6 +276,7 @@ handler is called with the name of the element the select-button belongs to.
 ---
 ### setSuffix
 Set a suffix that is outputed after the element.
+
 ```php
 public FormInput::setSuffix(string $strSuffix) : void
 
@@ -282,6 +295,7 @@ public FormInput::setSuffix(string $strSuffix) : void
 ---
 ### setTitle
 Set text for the elements title attribute.
+
 ```php
 public FormElement::setTitle(string $strTitle) : void
 

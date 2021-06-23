@@ -36,6 +36,7 @@ in the configuration.
 
 ### __construct
 Create a simple input element.
+
 ```php
 public FormInt::__construct(string $strName, int|string $iSize, int $wFlags)
 ```
@@ -55,6 +56,7 @@ public FormInt::__construct(string $strName, int|string $iSize, int $wFlags)
 ---
 ### setMinMax
 Set min/max value accepted by input field.
+
 ```php
 public FormInt::setMinMax(int $iMin, int $iMax) : void
 
@@ -78,6 +80,7 @@ public FormInt::setMinMax(int $iMin, int $iMax) : void
 
 ### addAttribute
 Add any attribute.
+
 ```php
 public FormElement::addAttribute(string $strName, string $strValue = '') : void
 
@@ -97,6 +100,7 @@ If the attribute allready exist, the value will be overwritten.
 ---
 ### addClass
 Add additional class to element.
+
 ```php
 public FormElement::addClass(string $strClass) : void
 
@@ -115,6 +119,7 @@ Class is added to the existing classname separated with a blank
 ---
 ### addFlags
 Add flags to element.
+
 ```php
 public FormElement::addFlags(int $wFlags) : void
 
@@ -133,6 +138,7 @@ public FormElement::addFlags(int $wFlags) : void
 ---
 ### addStyle
 Add any style.
+
 ```php
 public FormElement::addStyle(string $strName, string $strValue) : void
 
@@ -152,6 +158,7 @@ If the style allready exist, the value will be overwritten.
 ---
 ### setClass
 Set the CSS class of the element.
+
 ```php
 public FormElement::setClass(string $strClass) : void
 
@@ -170,6 +177,7 @@ Any previously setting will be overwritten.
 ---
 ### setExpandFolder
 Set the folder to expand when call the filemanager.
+
 ```php
 public FormInput::setExpandFolder(string $strExpandFolder) : void
 
@@ -193,6 +201,7 @@ Only available, if the richfilemanager is configured.
 ---
 ### setID
 Set ID for the element.
+
 ```php
 public FormElement::setID(string $strID) : void
 
@@ -211,6 +220,7 @@ public FormElement::setID(string $strID) : void
 ---
 ### setMaxLength
 Set the maxlength attribute of the element.
+
 ```php
 public FormInput::setMaxLength(int $iMaxLength) : void
 
@@ -229,6 +239,7 @@ public FormInput::setMaxLength(int $iMaxLength) : void
 ---
 ### setPlaceholder
 Set placeholder to display on empty input element.
+
 ```php
 public FormInput::setPlaceholder(string $strPlaceholder) : void
 
@@ -247,6 +258,7 @@ public FormInput::setPlaceholder(string $strPlaceholder) : void
 ---
 ### setSelectImg
 Set image and title for select-button.
+
 ```php
 public FormInput::setSelectImg(string $strImg, string $strTitle = '') : void
 
@@ -260,8 +272,8 @@ handler is called with the name of the element the select-button belongs to.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strImg` | **string** | image to display (leave blank for default &#039;search&#039; - button) |
-| `strTitle` | **string** | (default = &#039;&#039;) |
+| `strImg` | **string** | image to display (leave blank for default 'search' - button) |
+| `strTitle` | **string** | (default = '') |
 
 
 **See Also:**
@@ -272,6 +284,7 @@ handler is called with the name of the element the select-button belongs to.
 ---
 ### setSuffix
 Set a suffix that is outputed after the element.
+
 ```php
 public FormInput::setSuffix(string $strSuffix) : void
 
@@ -290,6 +303,7 @@ public FormInput::setSuffix(string $strSuffix) : void
 ---
 ### setTitle
 Set text for the elements title attribute.
+
 ```php
 public FormElement::setTitle(string $strTitle) : void
 

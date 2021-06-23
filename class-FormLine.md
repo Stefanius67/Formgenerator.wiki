@@ -41,6 +41,7 @@ Parent class:    **[\SKien\Formgenerator\FormCollection](./class-FormColle
 
 ### __construct
 Create new line.
+
 ```php
 public FormLine::__construct(string $strLabel)
 ```
@@ -59,6 +60,7 @@ With `$strLabel = self::HR` a horizontal line is created.
 ---
 ### add
 Add a child to the line.
+
 ```php
 public FormLine::add(\SKien\Formgenerator\FormElementInterface $oElement) : \SKien\Formgenerator\FormElementInterface
 
@@ -87,6 +89,7 @@ added element
 
 ### add
 Add a child to this element.
+
 ```php
 public FormCollection::add(\SKien\Formgenerator\FormElementInterface $oElement) : \SKien\Formgenerator\FormElementInterface
 
@@ -109,6 +112,7 @@ added element
 ---
 ### addAttribute
 Add any attribute.
+
 ```php
 public FormElement::addAttribute(string $strName, string $strValue = '') : void
 
@@ -128,6 +132,7 @@ If the attribute allready exist, the value will be overwritten.
 ---
 ### addClass
 Add additional class to element.
+
 ```php
 public FormElement::addClass(string $strClass) : void
 
@@ -146,6 +151,7 @@ Class is added to the existing classname separated with a blank
 ---
 ### addDiv
 Add a new div as child.
+
 ```php
 public FormCollection::addDiv(int $iWidth, int $iAlign = FormDiv::CLEAR, string $strID = '') : \SKien\Formgenerator\FormDiv
 
@@ -172,6 +178,7 @@ created div element
 ---
 ### addFieldSet
 Add a new fieldset to the element.
+
 ```php
 public FormCollection::addFieldSet(string $strLegend, string $strID = '', int $iType = FormFieldSet::TEXT) : \SKien\Formgenerator\FormFieldSet
 
@@ -198,6 +205,7 @@ public FormCollection::addFieldSet(string $strLegend, string $strID = '', int $i
 ---
 ### addFlags
 Add flags to element.
+
 ```php
 public FormElement::addFlags(int $wFlags) : void
 
@@ -216,6 +224,7 @@ public FormElement::addFlags(int $wFlags) : void
 ---
 ### addLine
 Add new line to this fieldset
+
 ```php
 public FormCollection::addLine(string $strLabel = '&nbsp;') : \SKien\Formgenerator\FormLine
 
@@ -226,7 +235,7 @@ public FormCollection::addLine(string $strLabel = '&nbsp;') : \SKien\Formgenerat
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strLabel` | **string** | (default: &#039;&amp;nbsp;&#039;) |
+| `strLabel` | **string** | (default: '&nbsp;') |
 
 **Return Type:** *\SKien\Formgenerator\FormLine*
 
@@ -240,6 +249,7 @@ public FormCollection::addLine(string $strLabel = '&nbsp;') : \SKien\Formgenerat
 ---
 ### addStyle
 Add any style.
+
 ```php
 public FormElement::addStyle(string $strName, string $strValue) : void
 
@@ -259,6 +269,7 @@ If the style allready exist, the value will be overwritten.
 ---
 ### setClass
 Set the CSS class of the element.
+
 ```php
 public FormElement::setClass(string $strClass) : void
 
@@ -277,6 +288,7 @@ Any previously setting will be overwritten.
 ---
 ### setColWidth
 Set width for the cols included in this element.
+
 ```php
 public FormCollection::setColWidth(array $aColWidth, string $strDim = '%') : void
 
@@ -292,7 +304,7 @@ is set or the form generator element is reached.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `aColWidth` | **array** | numeric array of width for each col |
-| `strDim` | **string** | dimension of the width values (&#039;%&#039;, &#039;px&#039;, &#039;em&#039;) |
+| `strDim` | **string** | dimension of the width values ('%', 'px', 'em') |
 
 
 [[go to top]](#formline)
@@ -300,6 +312,7 @@ is set or the form generator element is reached.
 ---
 ### setID
 Set ID for the element.
+
 ```php
 public FormElement::setID(string $strID) : void
 
@@ -318,6 +331,7 @@ public FormElement::setID(string $strID) : void
 ---
 ### setTitle
 Set text for the elements title attribute.
+
 ```php
 public FormElement::setTitle(string $strTitle) : void
 

@@ -26,6 +26,7 @@ Parent class:    **[\SKien\Formgenerator\AbstractFormData](./class-Abstrac
 
 ### __construct
 Creating an ArrayFormData instance.
+
 ```php
 public ArrayFormData::__construct(array $aData, array $aSelectOptions = [])
 ```
@@ -35,8 +36,8 @@ public ArrayFormData::__construct(array $aData, array $aSelectOptions = [])
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `aData` | **array** | associative array &#039;name&#039; =&gt; value |
-| `aSelectOptions` | **array** | associative array &#039;name&#039; =&gt; selectoptions-array |
+| `aData` | **array** | associative array 'name' => value |
+| `aSelectOptions` | **array** | associative array 'name' => selectoptions-array |
 
 
 [[go to top]](#arrayformdata)
@@ -48,6 +49,7 @@ public ArrayFormData::__construct(array $aData, array $aSelectOptions = [])
 
 ### getSelectOptions
 Get the select options for specified element.
+
 ```php
 public AbstractFormData::getSelectOptions(string $strName) : array
 
@@ -69,6 +71,7 @@ empty array, if no options for requested element available
 ---
 ### getValue
 Get the value for the specified element.
+
 ```php
 public AbstractFormData::getValue(string $strName) : mixed
 
@@ -90,6 +93,7 @@ empty string, if no value for requested element available
 ---
 ### setSelectOptions
 Set select options for specified element.
+
 ```php
 public AbstractFormData::setSelectOptions(string $strName, array $aOptions) : void
 
@@ -101,7 +105,7 @@ public AbstractFormData::setSelectOptions(string $strName, array $aOptions) : vo
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `strName` | **string** | name of the element |
-| `aOptions` | **array** | associative array with &#039;option&#039; =&gt; value elements |
+| `aOptions` | **array** | associative array with 'option' => value elements |
 
 
 [[go to top]](#arrayformdata)
@@ -109,6 +113,7 @@ public AbstractFormData::setSelectOptions(string $strName, array $aOptions) : vo
 ---
 ### setValue
 Set value for specified element.
+
 ```php
 public AbstractFormData::setValue(string $strName, mixed $value) : void
 

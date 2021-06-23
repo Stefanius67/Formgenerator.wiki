@@ -37,7 +37,7 @@
 | [FormTextArea](./class-FormTextArea) | Text Area element.|
 | [FormTime](./class-FormTime) | Input field for time value.|
 | [NullFormData](./class-NullFormData) | Empty FormData class.|
-| [XMLForm](./class-XMLForm) | An instance of this class is the starting point of each form.|
+| [XMLForm](./class-XMLForm) | An instance of this class is the starting point of each form based on XML definition.|
 
 
 

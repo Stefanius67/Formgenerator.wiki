@@ -29,6 +29,7 @@ Parent class:    **[\SKien\Formgenerator\FormElement](./class-FormElement)
 
 ### __construct
 Cretae a script tag inside of the form.
+
 ```php
 public FormScript::__construct(string $strScript)
 ```
@@ -50,6 +51,7 @@ public FormScript::__construct(string $strScript)
 
 ### addAttribute
 Add any attribute.
+
 ```php
 public FormElement::addAttribute(string $strName, string $strValue = '') : void
 
@@ -69,6 +71,7 @@ If the attribute allready exist, the value will be overwritten.
 ---
 ### addClass
 Add additional class to element.
+
 ```php
 public FormElement::addClass(string $strClass) : void
 
@@ -87,6 +90,7 @@ Class is added to the existing classname separated with a blank
 ---
 ### addFlags
 Add flags to element.
+
 ```php
 public FormElement::addFlags(int $wFlags) : void
 
@@ -105,6 +109,7 @@ public FormElement::addFlags(int $wFlags) : void
 ---
 ### addStyle
 Add any style.
+
 ```php
 public FormElement::addStyle(string $strName, string $strValue) : void
 
@@ -124,6 +129,7 @@ If the style allready exist, the value will be overwritten.
 ---
 ### setClass
 Set the CSS class of the element.
+
 ```php
 public FormElement::setClass(string $strClass) : void
 
@@ -142,6 +148,7 @@ Any previously setting will be overwritten.
 ---
 ### setID
 Set ID for the element.
+
 ```php
 public FormElement::setID(string $strID) : void
 
@@ -160,6 +167,7 @@ public FormElement::setID(string $strID) : void
 ---
 ### setTitle
 Set text for the elements title attribute.
+
 ```php
 public FormElement::setTitle(string $strTitle) : void
 

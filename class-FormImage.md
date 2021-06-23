@@ -55,6 +55,7 @@ image, that is displayed, when the bounded field is empty.
 
 ### __construct
 Create image element.
+
 ```php
 public FormImage::__construct(string $strName, string|int $img, string $strOnClick, int $wFlags, string $strStyle = '')
 ```
@@ -68,7 +69,7 @@ public FormImage::__construct(string $strName, string|int $img, string $strOnCli
 | `img` | **string &#124; int** | image to display or index to a standard image |
 | `strOnClick` | **string** | JS onclick() handler |
 | `wFlags` | **int** | any combination of FormFlag constants |
-| `strStyle` | **string** | CSS style (default &#039;&#039;) |
+| `strStyle` | **string** | CSS style (default '') |
 
 
 [[go to top]](#formimage)
@@ -76,6 +77,7 @@ public FormImage::__construct(string $strName, string|int $img, string $strOnCli
 ---
 ### bindTo
 Bind the image to an input field that contains the imagepath.
+
 ```php
 public FormImage::bindTo(string $strBoundTo) : void
 
@@ -94,6 +96,7 @@ public FormImage::bindTo(string $strBoundTo) : void
 ---
 ### setDefault
 Set a default image, if no image set or the bounded input contains no data.
+
 ```php
 public FormImage::setDefault(string $strDefault) : void
 
@@ -116,6 +119,7 @@ public FormImage::setDefault(string $strDefault) : void
 
 ### addAttribute
 Add any attribute.
+
 ```php
 public FormElement::addAttribute(string $strName, string $strValue = '') : void
 
@@ -135,6 +139,7 @@ If the attribute allready exist, the value will be overwritten.
 ---
 ### addClass
 Add additional class to element.
+
 ```php
 public FormElement::addClass(string $strClass) : void
 
@@ -153,6 +158,7 @@ Class is added to the existing classname separated with a blank
 ---
 ### addFlags
 Add flags to element.
+
 ```php
 public FormElement::addFlags(int $wFlags) : void
 
@@ -171,6 +177,7 @@ public FormElement::addFlags(int $wFlags) : void
 ---
 ### addStyle
 Add any style.
+
 ```php
 public FormElement::addStyle(string $strName, string $strValue) : void
 
@@ -190,6 +197,7 @@ If the style allready exist, the value will be overwritten.
 ---
 ### setClass
 Set the CSS class of the element.
+
 ```php
 public FormElement::setClass(string $strClass) : void
 
@@ -208,6 +216,7 @@ Any previously setting will be overwritten.
 ---
 ### setID
 Set ID for the element.
+
 ```php
 public FormElement::setID(string $strID) : void
 
@@ -226,6 +235,7 @@ public FormElement::setID(string $strID) : void
 ---
 ### setTitle
 Set text for the elements title attribute.
+
 ```php
 public FormElement::setTitle(string $strTitle) : void
 

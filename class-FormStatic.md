@@ -6,7 +6,7 @@ Parent class:    **[\SKien\Formgenerator\FormElement](./class-FormElement)
 
 **Static Text element.**
 
-The static element can be used for different purposes:
+The FormStatic element can be used for different purposes:
 - just for the normal output of a text
 - as a label that is assigned to a specific input element
   - set the `$strLabelFor` param in the constructor or use the `setLabelFor()` method
@@ -17,7 +17,8 @@ The static element can be used for different purposes:
 - As an information field
   - set the `FormFlags::INFO` flag
 
-![FormStatic](./images/FormStatic.png)<br/>
+![formstatic](./images/FormStatic.png)
+
 
 
 
@@ -41,6 +42,7 @@ The static element can be used for different purposes:
 
 ### __construct
 Create a static text element.
+
 ```php
 public FormStatic::__construct(string $strText, int $wFlags, string $strLabelFor = '')
 ```
@@ -60,6 +62,7 @@ public FormStatic::__construct(string $strText, int $wFlags, string $strLabelFor
 ---
 ### setLabelFor
 Set the control for which a label should be created.
+
 ```php
 public FormStatic::setLabelFor(string $strLabelFor) : void
 
@@ -82,6 +85,7 @@ public FormStatic::setLabelFor(string $strLabelFor) : void
 
 ### addAttribute
 Add any attribute.
+
 ```php
 public FormElement::addAttribute(string $strName, string $strValue = '') : void
 
@@ -101,6 +105,7 @@ If the attribute allready exist, the value will be overwritten.
 ---
 ### addClass
 Add additional class to element.
+
 ```php
 public FormElement::addClass(string $strClass) : void
 
@@ -119,6 +124,7 @@ Class is added to the existing classname separated with a blank
 ---
 ### addFlags
 Add flags to element.
+
 ```php
 public FormElement::addFlags(int $wFlags) : void
 
@@ -137,6 +143,7 @@ public FormElement::addFlags(int $wFlags) : void
 ---
 ### addStyle
 Add any style.
+
 ```php
 public FormElement::addStyle(string $strName, string $strValue) : void
 
@@ -156,6 +163,7 @@ If the style allready exist, the value will be overwritten.
 ---
 ### setClass
 Set the CSS class of the element.
+
 ```php
 public FormElement::setClass(string $strClass) : void
 
@@ -174,6 +182,7 @@ Any previously setting will be overwritten.
 ---
 ### setID
 Set ID for the element.
+
 ```php
 public FormElement::setID(string $strID) : void
 
@@ -192,6 +201,7 @@ public FormElement::setID(string $strID) : void
 ---
 ### setTitle
 Set text for the elements title attribute.
+
 ```php
 public FormElement::setTitle(string $strTitle) : void
 

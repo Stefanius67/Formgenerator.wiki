@@ -29,6 +29,7 @@ where the data provider is accessed.
 
 ### __construct
 create empty array for both iterators.
+
 ```php
 public NullFormData::__construct()
 ```
@@ -45,6 +46,7 @@ public NullFormData::__construct()
 
 ### getSelectOptions
 Get the select options for specified element.
+
 ```php
 public AbstractFormData::getSelectOptions(string $strName) : array
 
@@ -66,6 +68,7 @@ empty array, if no options for requested element available
 ---
 ### getValue
 Get the value for the specified element.
+
 ```php
 public AbstractFormData::getValue(string $strName) : mixed
 
@@ -87,6 +90,7 @@ empty string, if no value for requested element available
 ---
 ### setSelectOptions
 Set select options for specified element.
+
 ```php
 public AbstractFormData::setSelectOptions(string $strName, array $aOptions) : void
 
@@ -98,7 +102,7 @@ public AbstractFormData::setSelectOptions(string $strName, array $aOptions) : vo
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `strName` | **string** | name of the element |
-| `aOptions` | **array** | associative array with &#039;option&#039; =&gt; value elements |
+| `aOptions` | **array** | associative array with 'option' => value elements |
 
 
 [[go to top]](#nullformdata)
@@ -106,6 +110,7 @@ public AbstractFormData::setSelectOptions(string $strName, array $aOptions) : vo
 ---
 ### setValue
 Set value for specified element.
+
 ```php
 public AbstractFormData::setValue(string $strName, mixed $value) : void
 

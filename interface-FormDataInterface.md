@@ -24,6 +24,7 @@ as form data to the formgenerator**
 ### getSelectOptions
 The FormGenerator tries to get the select options for select fields through this
 method by the name of the input element.
+
 ```php
 public FormDataInterface::getSelectOptions(string $strName) : array
 
@@ -47,6 +48,7 @@ option names and the value the associated value.
 ### getValue
 The FormGenerator tries to get the value for each input element through this
 method by the name of the input element.
+
 ```php
 public FormDataInterface::getValue(string $strName) : mixed
 

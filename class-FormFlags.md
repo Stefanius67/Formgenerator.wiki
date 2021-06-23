@@ -52,6 +52,7 @@ Full name:     **\SKien\Formgenerator\FormFlags**
 
 ### __construct
 create a flag object
+
 ```php
 public FormFlags::__construct(int $wFlags)
 ```

@@ -51,6 +51,7 @@ Before doing the formdefinition, some minimum prerequisites have to be fulfilled
 
 ### __construct
 Create a FormGenerator.
+
 ```php
 public FormGenerator::__construct(\SKien\Formgenerator\FormDataInterface $oData, string $strID = 'FormGenerator')
 ```
@@ -69,6 +70,7 @@ Set some values to default.
 ---
 ### adjustColHeight
 Adjust the height of the two specified columns.
+
 ```php
 public FormGenerator::adjustColHeight(string $strCol1, string $strCol2) : void
 
@@ -90,6 +92,7 @@ smaller columns is set to the height of the bigger one.
 ---
 ### getConfig
 Get the configuration.
+
 ```php
 public FormGenerator::getConfig() : \SKien\Config\ConfigInterface
 
@@ -106,6 +109,7 @@ public FormGenerator::getConfig() : \SKien\Config\ConfigInterface
 ---
 ### getData
 Get the form data.
+
 ```php
 public FormGenerator::getData() : \SKien\Formgenerator\FormDataInterface
 
@@ -122,6 +126,7 @@ public FormGenerator::getData() : \SKien\Formgenerator\FormDataInterface
 ---
 ### getDebugMode
 Get state of the debug mode.
+
 ```php
 public FormGenerator::getDebugMode() : bool
 
@@ -138,6 +143,7 @@ public FormGenerator::getDebugMode() : bool
 ---
 ### getForm
 Create HTML for defined form.
+
 ```php
 public FormGenerator::getForm() : string
 
@@ -154,6 +160,7 @@ public FormGenerator::getForm() : string
 ---
 ### getScript
 Build needed configuration for JS scripts.
+
 ```php
 public FormGenerator::getScript() : string
 
@@ -171,6 +178,7 @@ public FormGenerator::getScript() : string
 ---
 ### getStyle
 Build needed CSS styles.
+
 ```php
 public FormGenerator::getStyle() : string
 
@@ -188,6 +196,7 @@ public FormGenerator::getStyle() : string
 ---
 ### setAction
 Set the action executed when submit the form.
+
 ```php
 public FormGenerator::setAction(string $strAction) : void
 
@@ -198,7 +207,7 @@ If not changed here, <i><b>$_SERVER['QUERY_STRING']</b></i> is used.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strAction` | **string** | (default = &#039;&#039;) |
+| `strAction` | **string** | (default = '') |
 
 
 [[go to top]](#formgenerator)
@@ -206,6 +215,7 @@ If not changed here, <i><b>$_SERVER['QUERY_STRING']</b></i> is used.
 ---
 ### setConfig
 Set the configuration.
+
 ```php
 public FormGenerator::setConfig(\SKien\Config\ConfigInterface $oConfig) : void
 
@@ -224,6 +234,7 @@ public FormGenerator::setConfig(\SKien\Config\ConfigInterface $oConfig) : void
 ---
 ### setData
 Set the form data.
+
 ```php
 public FormGenerator::setData(\SKien\Formgenerator\FormDataInterface $oData) : void
 
@@ -242,6 +253,7 @@ public FormGenerator::setData(\SKien\Formgenerator\FormDataInterface $oData) : v
 ---
 ### setDebugMode
 Sets the debug mode to output more information.
+
 ```php
 public FormGenerator::setDebugMode(bool $bDebugMode) : void
 
@@ -261,6 +273,7 @@ turn on the debug mode.
 ---
 ### setFormWidth
 Set explicit width of the form.
+
 ```php
 public FormGenerator::setFormWidth(int $iWidth) : void
 
@@ -279,6 +292,7 @@ public FormGenerator::setFormWidth(int $iWidth) : void
 ---
 ### setImagePath
 Set the path to images.
+
 ```php
 public FormGenerator::setImagePath(string $strPath) : void
 
@@ -297,6 +311,7 @@ public FormGenerator::setImagePath(string $strPath) : void
 ---
 ### setReadOnly
 Sets the whole form to readonly.
+
 ```php
 public FormGenerator::setReadOnly(bool $bReadOnly) : void
 
@@ -316,6 +331,7 @@ with Close-Button
 ---
 ### setTarget
 Set the target
+
 ```php
 public FormGenerator::setTarget(string $strFormTarget) : void
 
@@ -338,6 +354,7 @@ public FormGenerator::setTarget(string $strFormTarget) : void
 
 ### add
 Add a child to this element.
+
 ```php
 public FormCollection::add(\SKien\Formgenerator\FormElementInterface $oElement) : \SKien\Formgenerator\FormElementInterface
 
@@ -360,6 +377,7 @@ added element
 ---
 ### addAttribute
 Add any attribute.
+
 ```php
 public FormElement::addAttribute(string $strName, string $strValue = '') : void
 
@@ -379,6 +397,7 @@ If the attribute allready exist, the value will be overwritten.
 ---
 ### addClass
 Add additional class to element.
+
 ```php
 public FormElement::addClass(string $strClass) : void
 
@@ -397,6 +416,7 @@ Class is added to the existing classname separated with a blank
 ---
 ### addDiv
 Add a new div as child.
+
 ```php
 public FormCollection::addDiv(int $iWidth, int $iAlign = FormDiv::CLEAR, string $strID = '') : \SKien\Formgenerator\FormDiv
 
@@ -423,6 +443,7 @@ created div element
 ---
 ### addFieldSet
 Add a new fieldset to the element.
+
 ```php
 public FormCollection::addFieldSet(string $strLegend, string $strID = '', int $iType = FormFieldSet::TEXT) : \SKien\Formgenerator\FormFieldSet
 
@@ -449,6 +470,7 @@ public FormCollection::addFieldSet(string $strLegend, string $strID = '', int $i
 ---
 ### addFlags
 Add flags to element.
+
 ```php
 public FormElement::addFlags(int $wFlags) : void
 
@@ -467,6 +489,7 @@ public FormElement::addFlags(int $wFlags) : void
 ---
 ### addLine
 Add new line to this fieldset
+
 ```php
 public FormCollection::addLine(string $strLabel = '&nbsp;') : \SKien\Formgenerator\FormLine
 
@@ -477,7 +500,7 @@ public FormCollection::addLine(string $strLabel = '&nbsp;') : \SKien\Formgenerat
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strLabel` | **string** | (default: &#039;&amp;nbsp;&#039;) |
+| `strLabel` | **string** | (default: '&nbsp;') |
 
 **Return Type:** *\SKien\Formgenerator\FormLine*
 
@@ -491,6 +514,7 @@ public FormCollection::addLine(string $strLabel = '&nbsp;') : \SKien\Formgenerat
 ---
 ### addStyle
 Add any style.
+
 ```php
 public FormElement::addStyle(string $strName, string $strValue) : void
 
@@ -510,6 +534,7 @@ If the style allready exist, the value will be overwritten.
 ---
 ### setClass
 Set the CSS class of the element.
+
 ```php
 public FormElement::setClass(string $strClass) : void
 
@@ -528,6 +553,7 @@ Any previously setting will be overwritten.
 ---
 ### setColWidth
 Set width for the cols included in this element.
+
 ```php
 public FormCollection::setColWidth(array $aColWidth, string $strDim = '%') : void
 
@@ -543,7 +569,7 @@ is set or the form generator element is reached.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `aColWidth` | **array** | numeric array of width for each col |
-| `strDim` | **string** | dimension of the width values (&#039;%&#039;, &#039;px&#039;, &#039;em&#039;) |
+| `strDim` | **string** | dimension of the width values ('%', 'px', 'em') |
 
 
 [[go to top]](#formgenerator)
@@ -551,6 +577,7 @@ is set or the form generator element is reached.
 ---
 ### setID
 Set ID for the element.
+
 ```php
 public FormElement::setID(string $strID) : void
 
@@ -569,6 +596,7 @@ public FormElement::setID(string $strID) : void
 ---
 ### setTitle
 Set text for the elements title attribute.
+
 ```php
 public FormElement::setTitle(string $strTitle) : void
 
