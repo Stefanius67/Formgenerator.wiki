@@ -1,5 +1,5 @@
   * [Home](./Home)
-    * [Examples]/./Examples)
+    * [Examples](./Examples)
   * [Configuration](./Configuration)
   * [Quickstart](./Quickstart)
     * [Designing the form](./Quickstart#chapter-1)
