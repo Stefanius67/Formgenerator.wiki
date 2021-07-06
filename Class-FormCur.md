@@ -39,7 +39,7 @@ Special variant of FormFloat with
 Creates input field for currency values.
 
 ```php
-public FormCur::__construct(string $strName, mixed $iSize, int $wFlags)
+public FormCur::__construct(string $strName, int|string $size, int $wFlags)
 ```
 
 
@@ -48,7 +48,7 @@ public FormCur::__construct(string $strName, mixed $iSize, int $wFlags)
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `strName` | **string** | Name (if no ID specified, name is used also as ID) |
-| `iSize` | **mixed** |  |
+| `size` | **int &#124; string** | number set the size-attribute, a string is used for the width attribute |
 | `wFlags` | **int** | any combination of FormFlag constants |
 
 
@@ -66,6 +66,7 @@ Add any attribute.
 public FormElement::addAttribute(string $strName, string $strValue = '') : void
 
 ```
+Attributes with null value are ignored!
 If the attribute allready exist, the value will be overwritten.
 
 **Parameters:**

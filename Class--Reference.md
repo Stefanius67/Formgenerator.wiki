@@ -29,6 +29,7 @@
 | [FormInput](./Class-FormInput) | Base-class for all elements intended to get user input.|
 | [FormInt](./Class-FormInt) | Input element for integer value.|
 | [FormLine](./Class-FormLine) | Class to create a line starting with label.|
+| [FormMeter](./Class-FormMeter) | Meter element.|
 | [FormRadioGroup](./Class-FormRadioGroup) | Group of radio buttons.|
 | [FormRange](./Class-FormRange) | Range slider element.|
 | [FormScript](./Class-FormScript) | Class to insert a script tag inside of the form.|

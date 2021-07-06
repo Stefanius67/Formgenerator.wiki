@@ -39,7 +39,7 @@ in the configuration.
 Creates input field for float values.
 
 ```php
-public FormFloat::__construct(string $strName, mixed $iSize, int $iDecimalPoints, int $wFlags)
+public FormFloat::__construct(string $strName, int|string $size, int $iDecimalPoints, int $wFlags)
 ```
 
 
@@ -48,7 +48,7 @@ public FormFloat::__construct(string $strName, mixed $iSize, int $iDecimalPoints
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `strName` | **string** | Name (if no ID specified, name is used also as ID) |
-| `iSize` | **mixed** |  |
+| `size` | **int &#124; string** | number set the size-attribute, a string is used for the width attribute |
 | `iDecimalPoints` | **int** |  |
 | `wFlags` | **int** | any combination of FormFlag constants |
 
@@ -67,6 +67,7 @@ Add any attribute.
 public FormElement::addAttribute(string $strName, string $strValue = '') : void
 
 ```
+Attributes with null value are ignored!
 If the attribute allready exist, the value will be overwritten.
 
 **Parameters:**

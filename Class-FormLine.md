@@ -35,6 +35,7 @@ Parent class:    **[\SKien\Formgenerator\FormCollection](./Class-FormColle
 | [setClass](#setclass) |Set the CSS class of the element.|
 | [setColWidth](#setcolwidth) |Set width for the cols included in this element.|
 | [setID](#setid) |Set ID for the element.|
+| [setLabelFor](#setlabelfor) |Set the control for which a label should be created.|
 | [setTitle](#settitle) |Set text for the elements title attribute.|
 
 ## Methods
@@ -43,9 +44,12 @@ Parent class:    **[\SKien\Formgenerator\FormCollection](./Class-FormColle
 Create new line.
 
 ```php
-public FormLine::__construct(string $strLabel)
+public FormLine::__construct(string $strLabel, string $strLabelFor = '')
 ```
-Label is allways the first child / col of the line.
+The label is allways the first child / col of the line.
+If you want a line that contains any other element in the first col, you must
+leave the label empty AND set the width of the first col of the line to 0
+(`setColWidth([0, xx, xx, ...])`).
 With `$strLabel = self::HR` a horizontal line is created.
 
 **Parameters:**
@@ -53,6 +57,7 @@ With `$strLabel = self::HR` a horizontal line is created.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `strLabel` | **string** | text for label |
+| `strLabelFor` | **string** | crate label for this element |
 
 
 [[go to top]](#formline)
@@ -79,6 +84,25 @@ each element added to this line.
 **Return Type:** *\SKien\Formgenerator\FormElementInterface*
 
 added element
+
+[[go to top]](#formline)
+
+---
+### setLabelFor
+Set the control for which a label should be created.
+
+```php
+public FormLine::setLabelFor(string $strLabelFor) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strLabelFor` | **string** |  |
+
 
 [[go to top]](#formline)
 
@@ -117,6 +141,7 @@ Add any attribute.
 public FormElement::addAttribute(string $strName, string $strValue = '') : void
 
 ```
+Attributes with null value are ignored!
 If the attribute allready exist, the value will be overwritten.
 
 **Parameters:**

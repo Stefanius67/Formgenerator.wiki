@@ -65,6 +65,7 @@ Add any attribute.
 public FormElement::addAttribute(string $strName, string $strValue = '') : void
 
 ```
+Attributes with null value are ignored!
 If the attribute allready exist, the value will be overwritten.
 
 **Parameters:**
