@@ -29,6 +29,7 @@
       * [FormInput](./Class-FormInput)
       * [FormInt](./Class-FormInt)
       * [FormLine](./Class-FormLine)
+      * [FormMeter](./Class-FormMeter)
       * [FormRadioGroup](./Class-FormRadioGroup)
       * [FormRange](./Class-FormRange)
       * [FormScript](./Class-FormScript)
