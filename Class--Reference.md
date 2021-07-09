@@ -34,6 +34,7 @@
 | [FormRange](./Class-FormRange) | Range slider element.|
 | [FormScript](./Class-FormScript) | Class to insert a script tag inside of the form.|
 | [FormSelect](./Class-FormSelect) | HTML select element.|
+| [FormStarRate](./Class-FormStarRate) | Element for rating input with stars.|
 | [FormStatic](./Class-FormStatic) | Static Text element.|
 | [FormTextArea](./Class-FormTextArea) | Text Area element.|
 | [FormTime](./Class-FormTime) | Input field for time value.|

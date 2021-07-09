@@ -31,6 +31,7 @@
         * [FormRange](./Class-FormRange)
         * [FormScript](./Class-FormScript)
         * [FormSelect](./Class-FormSelect)
+        * [FormStarRate](./Class-FormStarRate)
         * [FormStatic](./Class-FormStatic)
         * [FormTextArea](./Class-FormTextArea)
         * [FormTime](./Class-FormTime)
