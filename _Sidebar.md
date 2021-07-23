@@ -35,6 +35,7 @@
       * [FormScript](./Class-FormScript)
       * [FormSelect](./Class-FormSelect)
       * [FormStatic](./Class-FormStatic)
+      * [FormStarRate](./Class-FormStarRate)
       * [FormTextArea](./Class-FormTextArea)
       * [FormTime](./Class-FormTime)
       * [NullFormData](./Class-NullFormData)
