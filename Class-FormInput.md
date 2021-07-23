@@ -6,7 +6,7 @@ Parent class:    **[\SKien\Formgenerator\FormElement](./Class-FormElement)
 
 **Base-class for all elements intended to get user input.**
 
-If direrctly used, a simple `&lt;input&gt;` element is created.
+If direrctly used, a simple `input` element is created.
 
 
 
@@ -51,7 +51,7 @@ public FormInput::__construct(string $strName, int|string $size, int $wFlags, in
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFlags](Class-FormFlags)  
+- [\SKien\Formgenerator\FormFlags](Class-FormFlags)
 
 [[go to top]](#forminput)
 
@@ -75,7 +75,7 @@ Only available, if the richfilemanager is configured.
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFlags::BROWSE_SERVER](Class-FormFlags#browse_server)  
+- [\SKien\Formgenerator\FormFlags::BROWSE_SERVER](Class-FormFlags#browse_server)
 
 [[go to top]](#forminput)
 
@@ -139,7 +139,7 @@ handler is called with the name of the element the select-button belongs to.
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFlags::ADD_SELBTN](Class-FormFlags#add_selbtn)  
+- [\SKien\Formgenerator\FormFlags::ADD_SELBTN](Class-FormFlags#add_selbtn)
 
 [[go to top]](#forminput)
 

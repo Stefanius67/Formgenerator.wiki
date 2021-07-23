@@ -10,7 +10,7 @@ Size is fixed to 10 characters.
 Default the format is tried to get from the local environment, but can be
 specified in the configuration.
 
-The value that is posted is always in the specified date format!
+The value that is submitted is always a string in the specified date format!
 
 ![formdate](./images/FormDate.png)
 
@@ -179,7 +179,7 @@ Only available, if the richfilemanager is configured.
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFlags::BROWSE_SERVER](Class-FormFlags#browse_server)  
+- [\SKien\Formgenerator\FormFlags::BROWSE_SERVER](Class-FormFlags#browse_server)
 
 [[go to top]](#formdate)
 
@@ -262,7 +262,7 @@ handler is called with the name of the element the select-button belongs to.
 
 
 **See Also:**
-* [\SKien\Formgenerator\FormFlags::ADD_SELBTN](Class-FormFlags#add_selbtn)  
+- [\SKien\Formgenerator\FormFlags::ADD_SELBTN](Class-FormFlags#add_selbtn)
 
 [[go to top]](#formdate)
 
