@@ -5,7 +5,7 @@ Implements:    **\SKien\Formgenerator\FormElementInterface**
 
 ---
 
-**Base-class for all elements of a form.**
+### Base-class for all elements of a form.
 
 
 
@@ -40,7 +40,7 @@ public FormElement::__construct(int $wFlags)
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `wFlags` | **int** | any combination of FormFlag constants |
+| `wFlags` | **int**  | any combination of FormFlag constants |
 
 
 **See Also:**
@@ -63,8 +63,8 @@ If the attribute allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | attribute name |
-| `strValue` | **string** | attribute value |
+| `strName` | **string**  | attribute name |
+| `strValue` | **string**  | attribute value |
 
 
 [[go to top]](#formelement)
@@ -83,7 +83,7 @@ Class is added to the existing classname separated with a blank
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strClass` | **string** |  |
+| `strClass` | **string**  |  |
 
 
 [[go to top]](#formelement)
@@ -102,7 +102,7 @@ public FormElement::addFlags(int $wFlags) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `wFlags` | **int** |  |
+| `wFlags` | **int**  |  |
 
 
 [[go to top]](#formelement)
@@ -121,8 +121,8 @@ If the style allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | style |
-| `strValue` | **string** | value |
+| `strName` | **string**  | style |
+| `strValue` | **string**  | value |
 
 
 [[go to top]](#formelement)
@@ -141,7 +141,7 @@ Any previously setting will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strClass` | **string** |  |
+| `strClass` | **string**  |  |
 
 
 [[go to top]](#formelement)
@@ -160,7 +160,7 @@ public FormElement::setID(string $strID) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strID` | **string** |  |
+| `strID` | **string**  |  |
 
 
 [[go to top]](#formelement)
@@ -179,7 +179,7 @@ public FormElement::setTitle(string $strTitle) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strTitle` | **string** |  |
+| `strTitle` | **string**  |  |
 
 
 [[go to top]](#formelement)

@@ -4,7 +4,7 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./Class-FormInput)**
 
 ---
 
-**Checkbox input field.**
+### Checkbox input field.
 
 As default, the value 'on' is submitted for a checked element. This value can be
 changed with the `setBtnValue()` method.<br/>
@@ -70,9 +70,9 @@ public FormCheck::__construct(string $strName, int $wFlags, string $strSuffix = 
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | name AND id of the element |
-| `wFlags` | **int** | any combination of FormFlag constants |
-| `strSuffix` | **string** | Text after the checkbox (default: '') |
+| `strName` | **string**  | name AND id of the element |
+| `wFlags` | **int**  | any combination of FormFlag constants |
+| `strSuffix` | **string**  | Text after the checkbox (default: '') |
 
 
 [[go to top]](#formcheck)
@@ -91,7 +91,7 @@ public FormCheck::setBtnValue(string $strBtnValue) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strBtnValue` | **string** |  |
+| `strBtnValue` | **string**  |  |
 
 
 [[go to top]](#formcheck)
@@ -115,8 +115,8 @@ If the attribute allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | attribute name |
-| `strValue` | **string** | attribute value |
+| `strName` | **string**  | attribute name |
+| `strValue` | **string**  | attribute value |
 
 
 [[go to top]](#formcheck)
@@ -135,7 +135,7 @@ Class is added to the existing classname separated with a blank
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strClass` | **string** |  |
+| `strClass` | **string**  |  |
 
 
 [[go to top]](#formcheck)
@@ -154,7 +154,7 @@ public FormElement::addFlags(int $wFlags) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `wFlags` | **int** |  |
+| `wFlags` | **int**  |  |
 
 
 [[go to top]](#formcheck)
@@ -173,8 +173,8 @@ If the style allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | style |
-| `strValue` | **string** | value |
+| `strName` | **string**  | style |
+| `strValue` | **string**  | value |
 
 
 [[go to top]](#formcheck)
@@ -193,7 +193,7 @@ Any previously setting will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strClass` | **string** |  |
+| `strClass` | **string**  |  |
 
 
 [[go to top]](#formcheck)
@@ -214,7 +214,7 @@ Only available, if the richfilemanager is configured.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strExpandFolder` | **string** |  |
+| `strExpandFolder` | **string**  |  |
 
 
 **See Also:**
@@ -236,7 +236,7 @@ public FormElement::setID(string $strID) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strID` | **string** |  |
+| `strID` | **string**  |  |
 
 
 [[go to top]](#formcheck)
@@ -255,7 +255,7 @@ public FormInput::setMaxLength(int $iMaxLength) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `iMaxLength` | **int** |  |
+| `iMaxLength` | **int**  |  |
 
 
 [[go to top]](#formcheck)
@@ -274,7 +274,7 @@ public FormInput::setPlaceholder(string $strPlaceholder) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPlaceholder` | **string** |  |
+| `strPlaceholder` | **string**  |  |
 
 
 [[go to top]](#formcheck)
@@ -296,8 +296,8 @@ handler is called with the name of the element the select-button belongs to.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strImg` | **string** | image to display (leave blank for default 'search' - button) |
-| `strTitle` | **string** | (default = '') |
+| `strImg` | **string**  | image to display (leave blank for default 'search' - button) |
+| `strTitle` | **string**  | (default = '') |
 
 
 **See Also:**
@@ -319,7 +319,7 @@ public FormInput::setSuffix(string $strSuffix) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strSuffix` | **string** |  |
+| `strSuffix` | **string**  |  |
 
 
 [[go to top]](#formcheck)
@@ -338,7 +338,7 @@ public FormElement::setTitle(string $strTitle) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strTitle` | **string** |  |
+| `strTitle` | **string**  |  |
 
 
 [[go to top]](#formcheck)

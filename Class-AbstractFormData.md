@@ -5,7 +5,7 @@ Implements:    **\SKien\Formgenerator\FormDataInterface**
 
 ---
 
-**Abstract class representing data for the FormGenerator.**
+### Abstract class representing data for the FormGenerator.
 
 
 
@@ -37,7 +37,7 @@ public AbstractFormData::getSelectOptions(string $strName) : array
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | name of the element |
+| `strName` | **string**  | name of the element |
 
 **Return Type:** *array*
 
@@ -59,7 +59,7 @@ public AbstractFormData::getValue(string $strName) : mixed
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | name of the element |
+| `strName` | **string**  | name of the element |
 
 **Return Type:** *mixed*
 
@@ -81,8 +81,8 @@ public AbstractFormData::setSelectOptions(string $strName, array $aOptions) : vo
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | name of the element |
-| `aOptions` | **array** | associative array with 'option' => value elements |
+| `strName` | **string**  | name of the element |
+| `aOptions` | **array**  | associative array with 'option' => value elements |
 
 
 [[go to top]](#abstractformdata)
@@ -101,8 +101,8 @@ public AbstractFormData::setValue(string $strName, mixed $value) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | name of the element |
-| `value` | **mixed** | value to set |
+| `strName` | **string**  | name of the element |
+| `value` | **mixed**  | value to set |
 
 
 [[go to top]](#abstractformdata)

@@ -4,7 +4,7 @@ Parent class:    **[\SKien\Formgenerator\FormCollection](./Class-FormColle
 
 ---
 
-**Class to create a line starting with label.**
+### Class to create a line starting with label.
 
 - create as child of a FormField using FormFieldSet::addLine().
 - create standalone as direct child of the form
@@ -56,8 +56,8 @@ With `$strLabel = self::HR` a horizontal line is created.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strLabel` | **string** | text for label |
-| `strLabelFor` | **string** | crate label for this element |
+| `strLabel` | **string**  | text for label |
+| `strLabelFor` | **string**  | crate label for this element |
 
 
 [[go to top]](#formline)
@@ -79,7 +79,7 @@ each element added to this line.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `oElement` | **\SKien\Formgenerator\FormElementInterface** | element to add |
+| `oElement` | **\SKien\Formgenerator\FormElementInterface**  | element to add |
 
 **Return Type:** *\SKien\Formgenerator\FormElementInterface*
 
@@ -101,7 +101,7 @@ public FormLine::setLabelFor(string $strLabelFor) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strLabelFor` | **string** |  |
+| `strLabelFor` | **string**  |  |
 
 
 [[go to top]](#formline)
@@ -125,7 +125,7 @@ with the call of this method.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `oElement` | **\SKien\Formgenerator\FormElementInterface** | element to add |
+| `oElement` | **\SKien\Formgenerator\FormElementInterface**  | element to add |
 
 **Return Type:** *\SKien\Formgenerator\FormElementInterface*
 
@@ -148,8 +148,8 @@ If the attribute allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | attribute name |
-| `strValue` | **string** | attribute value |
+| `strName` | **string**  | attribute name |
+| `strValue` | **string**  | attribute value |
 
 
 [[go to top]](#formline)
@@ -168,7 +168,7 @@ Class is added to the existing classname separated with a blank
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strClass` | **string** |  |
+| `strClass` | **string**  |  |
 
 
 [[go to top]](#formline)
@@ -187,9 +187,9 @@ public FormCollection::addDiv(int $iWidth, int $iAlign = FormDiv::CLEAR, string 
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `iWidth` | **int** | width of the div in percent |
-| `iAlign` | **int** | align (`FormDiv::NONE`, `FormDiv::LEFT`, `FormDiv::RIGHT`, `FormDiv::CLEAR`) |
-| `strID` | **string** | ID of the div |
+| `iWidth` | **int**  | width of the div in percent |
+| `iAlign` | **int**  | align (`FormDiv::NONE`, `FormDiv::LEFT`, `FormDiv::RIGHT`, `FormDiv::CLEAR`) |
+| `strID` | **string**  | ID of the div |
 
 **Return Type:** *\SKien\Formgenerator\FormDiv*
 
@@ -214,9 +214,9 @@ public FormCollection::addFieldSet(string $strLegend, string $strID = '', int $i
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strLegend` | **string** | text or image of the legend |
-| `strID` | **string** | ID of the fieldset |
-| `iType` | **int** | type of the legend (FormFieldSet::TEXT or FormFieldSet::IMAGE) |
+| `strLegend` | **string**  | text or image of the legend |
+| `strID` | **string**  | ID of the fieldset |
+| `iType` | **int**  | type of the legend (FormFieldSet::TEXT or FormFieldSet::IMAGE) |
 
 **Return Type:** *\SKien\Formgenerator\FormFieldSet*
 
@@ -241,7 +241,7 @@ public FormElement::addFlags(int $wFlags) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `wFlags` | **int** |  |
+| `wFlags` | **int**  |  |
 
 
 [[go to top]](#formline)
@@ -260,7 +260,7 @@ public FormCollection::addLine(string $strLabel = '&nbsp;') : \SKien\Formgenerat
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strLabel` | **string** | (default: '&nbsp;') |
+| `strLabel` | **string**  | (default: '&nbsp;') |
 
 **Return Type:** *\SKien\Formgenerator\FormLine*
 
@@ -285,8 +285,8 @@ If the style allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | style |
-| `strValue` | **string** | value |
+| `strName` | **string**  | style |
+| `strValue` | **string**  | value |
 
 
 [[go to top]](#formline)
@@ -305,7 +305,7 @@ Any previously setting will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strClass` | **string** |  |
+| `strClass` | **string**  |  |
 
 
 [[go to top]](#formline)
@@ -328,8 +328,8 @@ is set or the form generator element is reached.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `aColWidth` | **array** | numeric array of width for each col |
-| `strDim` | **string** | dimension of the width values ('%', 'px', 'em') |
+| `aColWidth` | **array**  | numeric array of width for each col |
+| `strDim` | **string**  | dimension of the width values ('%', 'px', 'em') |
 
 
 [[go to top]](#formline)
@@ -348,7 +348,7 @@ public FormElement::setID(string $strID) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strID` | **string** |  |
+| `strID` | **string**  |  |
 
 
 [[go to top]](#formline)
@@ -367,7 +367,7 @@ public FormElement::setTitle(string $strTitle) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strTitle` | **string** |  |
+| `strTitle` | **string**  |  |
 
 
 [[go to top]](#formline)

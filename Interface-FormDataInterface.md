@@ -3,8 +3,8 @@ Full name:     **\SKien\Formgenerator\FormDataInterface**
 
 ---
 
-**Interface that must be implementet by the Data object that is passed
-as form data to the formgenerator**
+### Interface that must be implementet by the Data object that is passed
+as form data to the formgenerator
 
 
 
@@ -36,7 +36,7 @@ option names and the value the associated value.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** |  |
+| `strName` | **string**  |  |
 
 **Return Type:** *array*
 
@@ -59,7 +59,7 @@ The return type depends on the type of input element, the data is fetched for.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** |  |
+| `strName` | **string**  |  |
 
 **Return Type:** *mixed*
 

@@ -3,7 +3,7 @@ Full name:     **\SKien\Formgenerator\FormFlags**
 
 ---
 
-**Class to handle all the different flags to control the form elements.**
+### Class to handle all the different flags to control the form elements.
 
 
 
@@ -62,7 +62,7 @@ public FormFlags::__construct(int $wFlags)
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `wFlags` | **int** | any combination of FormFlag constants |
+| `wFlags` | **int**  | any combination of FormFlag constants |
 
 
 [[go to top]](#formflags)

@@ -4,7 +4,7 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./Class-FormInput)**
 
 ---
 
-**Element for rating input with stars.**
+### Element for rating input with stars.
 
 This element can be used to select rating between 1 ... n stars. It is based
 on radio-input + CSS and uses UTF-8 Symbols for the stars - no Javascript
@@ -65,8 +65,8 @@ public FormStarRate::__construct(string $strName, int $wFlags)
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | name AND id of the element |
-| `wFlags` | **int** | (default: 0) |
+| `strName` | **string**  | name AND id of the element |
+| `wFlags` | **int**  | (default: 0) |
 
 
 [[go to top]](#formstarrate)
@@ -85,7 +85,7 @@ public FormStarRate::setSubmitTitle(bool $bSet = true) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `bSet` | **bool** |  |
+| `bSet` | **bool**  |  |
 
 
 [[go to top]](#formstarrate)
@@ -104,7 +104,7 @@ The count of titles also results in the number of stars!
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `aTitles` | **array** | [0]: lowest [n-1]: highest |
+| `aTitles` | **array**  | [0]: lowest [n-1]: highest |
 
 
 [[go to top]](#formstarrate)
@@ -128,8 +128,8 @@ If the attribute allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | attribute name |
-| `strValue` | **string** | attribute value |
+| `strName` | **string**  | attribute name |
+| `strValue` | **string**  | attribute value |
 
 
 [[go to top]](#formstarrate)
@@ -148,7 +148,7 @@ Class is added to the existing classname separated with a blank
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strClass` | **string** |  |
+| `strClass` | **string**  |  |
 
 
 [[go to top]](#formstarrate)
@@ -167,7 +167,7 @@ public FormElement::addFlags(int $wFlags) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `wFlags` | **int** |  |
+| `wFlags` | **int**  |  |
 
 
 [[go to top]](#formstarrate)
@@ -186,8 +186,8 @@ If the style allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | style |
-| `strValue` | **string** | value |
+| `strName` | **string**  | style |
+| `strValue` | **string**  | value |
 
 
 [[go to top]](#formstarrate)
@@ -206,7 +206,7 @@ Any previously setting will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strClass` | **string** |  |
+| `strClass` | **string**  |  |
 
 
 [[go to top]](#formstarrate)
@@ -227,7 +227,7 @@ Only available, if the richfilemanager is configured.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strExpandFolder` | **string** |  |
+| `strExpandFolder` | **string**  |  |
 
 
 **See Also:**
@@ -249,7 +249,7 @@ public FormElement::setID(string $strID) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strID` | **string** |  |
+| `strID` | **string**  |  |
 
 
 [[go to top]](#formstarrate)
@@ -268,7 +268,7 @@ public FormInput::setMaxLength(int $iMaxLength) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `iMaxLength` | **int** |  |
+| `iMaxLength` | **int**  |  |
 
 
 [[go to top]](#formstarrate)
@@ -287,7 +287,7 @@ public FormInput::setPlaceholder(string $strPlaceholder) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPlaceholder` | **string** |  |
+| `strPlaceholder` | **string**  |  |
 
 
 [[go to top]](#formstarrate)
@@ -309,8 +309,8 @@ handler is called with the name of the element the select-button belongs to.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strImg` | **string** | image to display (leave blank for default 'search' - button) |
-| `strTitle` | **string** | (default = '') |
+| `strImg` | **string**  | image to display (leave blank for default 'search' - button) |
+| `strTitle` | **string**  | (default = '') |
 
 
 **See Also:**
@@ -332,7 +332,7 @@ public FormInput::setSuffix(string $strSuffix) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strSuffix` | **string** |  |
+| `strSuffix` | **string**  |  |
 
 
 [[go to top]](#formstarrate)
@@ -351,7 +351,7 @@ public FormElement::setTitle(string $strTitle) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strTitle` | **string** |  |
+| `strTitle` | **string**  |  |
 
 
 [[go to top]](#formstarrate)

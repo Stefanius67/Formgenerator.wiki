@@ -4,7 +4,7 @@ Parent class:    **[\SKien\Formgenerator\FormElement](./Class-FormElement)
 
 ---
 
-**Element to display image inside of a form.**
+### Element to display image inside of a form.
 
 The image can be bound to an input field that contains the filename (-&gt; `src`)
 of the image. This field can be readonly or hidden.
@@ -65,11 +65,11 @@ public FormImage::__construct(string $strName, string|int $img, string $strOnCli
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | Name of the image |
-| `img` | **string &#124; int** | image to display or index to a standard image |
-| `strOnClick` | **string** | JS onclick() handler |
-| `wFlags` | **int** | any combination of FormFlag constants |
-| `strStyle` | **string** | CSS style (default '') |
+| `strName` | **string**  | Name of the image |
+| `img` | **string &#124; int**  | image to display or index to a standard image |
+| `strOnClick` | **string**  | JS onclick() handler |
+| `wFlags` | **int**  | any combination of FormFlag constants |
+| `strStyle` | **string**  | CSS style (default '') |
 
 
 [[go to top]](#formimage)
@@ -88,7 +88,7 @@ public FormImage::bindTo(string $strBoundTo) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strBoundTo` | **string** | Name of the input element |
+| `strBoundTo` | **string**  | Name of the input element |
 
 
 [[go to top]](#formimage)
@@ -107,7 +107,7 @@ public FormImage::setDefault(string $strDefault) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strDefault` | **string** |  |
+| `strDefault` | **string**  |  |
 
 
 [[go to top]](#formimage)
@@ -131,8 +131,8 @@ If the attribute allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | attribute name |
-| `strValue` | **string** | attribute value |
+| `strName` | **string**  | attribute name |
+| `strValue` | **string**  | attribute value |
 
 
 [[go to top]](#formimage)
@@ -151,7 +151,7 @@ Class is added to the existing classname separated with a blank
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strClass` | **string** |  |
+| `strClass` | **string**  |  |
 
 
 [[go to top]](#formimage)
@@ -170,7 +170,7 @@ public FormElement::addFlags(int $wFlags) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `wFlags` | **int** |  |
+| `wFlags` | **int**  |  |
 
 
 [[go to top]](#formimage)
@@ -189,8 +189,8 @@ If the style allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | style |
-| `strValue` | **string** | value |
+| `strName` | **string**  | style |
+| `strValue` | **string**  | value |
 
 
 [[go to top]](#formimage)
@@ -209,7 +209,7 @@ Any previously setting will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strClass` | **string** |  |
+| `strClass` | **string**  |  |
 
 
 [[go to top]](#formimage)
@@ -228,7 +228,7 @@ public FormElement::setID(string $strID) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strID` | **string** |  |
+| `strID` | **string**  |  |
 
 
 [[go to top]](#formimage)
@@ -247,7 +247,7 @@ public FormElement::setTitle(string $strTitle) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strTitle` | **string** |  |
+| `strTitle` | **string**  |  |
 
 
 [[go to top]](#formimage)

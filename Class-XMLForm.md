@@ -4,7 +4,7 @@ Parent class:    **[\SKien\Formgenerator\FormGenerator](./Class-FormGenera
 
 ---
 
-**An instance of this class is the starting point of each form based on XML definition.**
+### An instance of this class is the starting point of each form based on XML definition.
 
 
 
@@ -96,7 +96,7 @@ public XMLForm::loadXML(string $strXMLFile) : int
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strXMLFile` | **string** |  |
+| `strXMLFile` | **string**  |  |
 
 **Return Type:** *int*
 
@@ -118,7 +118,7 @@ public XMLForm::setPlainError(bool $bPlainError) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `bPlainError` | **bool** |  |
+| `bPlainError` | **bool**  |  |
 
 
 [[go to top]](#xmlform)
@@ -137,7 +137,7 @@ public XMLForm::setSchemaValidation(bool $bSchemaValidate) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `bSchemaValidate` | **bool** |  |
+| `bSchemaValidate` | **bool**  |  |
 
 
 [[go to top]](#xmlform)
@@ -159,7 +159,7 @@ public FormElement::__construct(int $wFlags)
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `wFlags` | **int** | any combination of FormFlag constants |
+| `wFlags` | **int**  | any combination of FormFlag constants |
 
 
 **See Also:**
@@ -182,7 +182,7 @@ with the call of this method.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `oElement` | **\SKien\Formgenerator\FormElementInterface** | element to add |
+| `oElement` | **\SKien\Formgenerator\FormElementInterface**  | element to add |
 
 **Return Type:** *\SKien\Formgenerator\FormElementInterface*
 
@@ -205,8 +205,8 @@ If the attribute allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | attribute name |
-| `strValue` | **string** | attribute value |
+| `strName` | **string**  | attribute name |
+| `strValue` | **string**  | attribute value |
 
 
 [[go to top]](#xmlform)
@@ -225,7 +225,7 @@ Class is added to the existing classname separated with a blank
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strClass` | **string** |  |
+| `strClass` | **string**  |  |
 
 
 [[go to top]](#xmlform)
@@ -244,9 +244,9 @@ public FormCollection::addDiv(int $iWidth, int $iAlign = FormDiv::CLEAR, string 
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `iWidth` | **int** | width of the div in percent |
-| `iAlign` | **int** | align (`FormDiv::NONE`, `FormDiv::LEFT`, `FormDiv::RIGHT`, `FormDiv::CLEAR`) |
-| `strID` | **string** | ID of the div |
+| `iWidth` | **int**  | width of the div in percent |
+| `iAlign` | **int**  | align (`FormDiv::NONE`, `FormDiv::LEFT`, `FormDiv::RIGHT`, `FormDiv::CLEAR`) |
+| `strID` | **string**  | ID of the div |
 
 **Return Type:** *\SKien\Formgenerator\FormDiv*
 
@@ -271,9 +271,9 @@ public FormCollection::addFieldSet(string $strLegend, string $strID = '', int $i
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strLegend` | **string** | text or image of the legend |
-| `strID` | **string** | ID of the fieldset |
-| `iType` | **int** | type of the legend (FormFieldSet::TEXT or FormFieldSet::IMAGE) |
+| `strLegend` | **string**  | text or image of the legend |
+| `strID` | **string**  | ID of the fieldset |
+| `iType` | **int**  | type of the legend (FormFieldSet::TEXT or FormFieldSet::IMAGE) |
 
 **Return Type:** *\SKien\Formgenerator\FormFieldSet*
 
@@ -298,7 +298,7 @@ public FormElement::addFlags(int $wFlags) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `wFlags` | **int** |  |
+| `wFlags` | **int**  |  |
 
 
 [[go to top]](#xmlform)
@@ -317,7 +317,7 @@ public FormCollection::addLine(string $strLabel = '&nbsp;') : \SKien\Formgenerat
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strLabel` | **string** | (default: '&nbsp;') |
+| `strLabel` | **string**  | (default: '&nbsp;') |
 
 **Return Type:** *\SKien\Formgenerator\FormLine*
 
@@ -342,8 +342,8 @@ If the style allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | style |
-| `strValue` | **string** | value |
+| `strName` | **string**  | style |
+| `strValue` | **string**  | value |
 
 
 [[go to top]](#xmlform)
@@ -364,8 +364,8 @@ smaller columns is set to the height of the bigger one.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strCol1` | **string** |  |
-| `strCol2` | **string** |  |
+| `strCol1` | **string**  |  |
+| `strCol2` | **string**  |  |
 
 
 [[go to top]](#xmlform)
@@ -488,7 +488,7 @@ If not changed here, <i><b>$_SERVER['QUERY_STRING']</b></i> is used.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strAction` | **string** | (default = '') |
+| `strAction` | **string**  | (default = '') |
 
 
 [[go to top]](#xmlform)
@@ -507,7 +507,7 @@ Any previously setting will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strClass` | **string** |  |
+| `strClass` | **string**  |  |
 
 
 [[go to top]](#xmlform)
@@ -530,8 +530,8 @@ is set or the form generator element is reached.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `aColWidth` | **array** | numeric array of width for each col |
-| `strDim` | **string** | dimension of the width values ('%', 'px', 'em') |
+| `aColWidth` | **array**  | numeric array of width for each col |
+| `strDim` | **string**  | dimension of the width values ('%', 'px', 'em') |
 
 
 [[go to top]](#xmlform)
@@ -550,7 +550,7 @@ public FormGenerator::setConfig(\SKien\Config\ConfigInterface $oConfig) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `oConfig` | **\SKien\Config\ConfigInterface** |  |
+| `oConfig` | **\SKien\Config\ConfigInterface**  |  |
 
 
 [[go to top]](#xmlform)
@@ -569,7 +569,7 @@ public FormGenerator::setData(\SKien\Formgenerator\FormDataInterface $oData) : v
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `oData` | **\SKien\Formgenerator\FormDataInterface** |  |
+| `oData` | **\SKien\Formgenerator\FormDataInterface**  |  |
 
 
 [[go to top]](#xmlform)
@@ -589,7 +589,7 @@ turn on the debug mode.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `bDebugMode` | **bool** |  |
+| `bDebugMode` | **bool**  |  |
 
 
 [[go to top]](#xmlform)
@@ -608,7 +608,7 @@ public FormGenerator::setFormWidth(int $iWidth) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `iWidth` | **int** | width (-1 for default) |
+| `iWidth` | **int**  | width (-1 for default) |
 
 
 [[go to top]](#xmlform)
@@ -627,7 +627,7 @@ public FormElement::setID(string $strID) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strID` | **string** |  |
+| `strID` | **string**  |  |
 
 
 [[go to top]](#xmlform)
@@ -646,7 +646,7 @@ public FormGenerator::setImagePath(string $strPath) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPath` | **string** |  |
+| `strPath` | **string**  |  |
 
 
 [[go to top]](#xmlform)
@@ -666,7 +666,7 @@ with Close-Button
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `bReadOnly` | **bool** |  |
+| `bReadOnly` | **bool**  |  |
 
 
 [[go to top]](#xmlform)
@@ -685,7 +685,7 @@ public FormGenerator::setTarget(string $strFormTarget) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strFormTarget` | **string** |  |
+| `strFormTarget` | **string**  |  |
 
 
 [[go to top]](#xmlform)
@@ -704,7 +704,7 @@ public FormElement::setTitle(string $strTitle) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strTitle` | **string** |  |
+| `strTitle` | **string**  |  |
 
 
 [[go to top]](#xmlform)

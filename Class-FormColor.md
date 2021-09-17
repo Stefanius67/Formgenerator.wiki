@@ -4,7 +4,7 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./Class-FormInput)**
 
 ---
 
-**Element for color input with picker.**
+### Element for color input with picker.
 
 Some settings for the picker can be modified through the configuration: <ul>
 <li>border color  </li>
@@ -58,9 +58,9 @@ public FormColor::__construct(string $strName, int|string $size = 6, int $wFlags
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | Name (if no ID specified, name is used also as ID) |
-| `size` | **int &#124; string** | number set the size-attribute, a string is used for the width attribute |
-| `wFlags` | **int** | any combination of FormFlag constants |
+| `strName` | **string**  | Name (if no ID specified, name is used also as ID) |
+| `size` | **int &#124; string**  | number set the size-attribute, a string is used for the width attribute |
+| `wFlags` | **int**  | any combination of FormFlag constants |
 
 
 [[go to top]](#formcolor)
@@ -84,8 +84,8 @@ If the attribute allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | attribute name |
-| `strValue` | **string** | attribute value |
+| `strName` | **string**  | attribute name |
+| `strValue` | **string**  | attribute value |
 
 
 [[go to top]](#formcolor)
@@ -104,7 +104,7 @@ Class is added to the existing classname separated with a blank
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strClass` | **string** |  |
+| `strClass` | **string**  |  |
 
 
 [[go to top]](#formcolor)
@@ -123,7 +123,7 @@ public FormElement::addFlags(int $wFlags) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `wFlags` | **int** |  |
+| `wFlags` | **int**  |  |
 
 
 [[go to top]](#formcolor)
@@ -142,8 +142,8 @@ If the style allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | style |
-| `strValue` | **string** | value |
+| `strName` | **string**  | style |
+| `strValue` | **string**  | value |
 
 
 [[go to top]](#formcolor)
@@ -162,7 +162,7 @@ Any previously setting will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strClass` | **string** |  |
+| `strClass` | **string**  |  |
 
 
 [[go to top]](#formcolor)
@@ -183,7 +183,7 @@ Only available, if the richfilemanager is configured.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strExpandFolder` | **string** |  |
+| `strExpandFolder` | **string**  |  |
 
 
 **See Also:**
@@ -205,7 +205,7 @@ public FormElement::setID(string $strID) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strID` | **string** |  |
+| `strID` | **string**  |  |
 
 
 [[go to top]](#formcolor)
@@ -224,7 +224,7 @@ public FormInput::setMaxLength(int $iMaxLength) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `iMaxLength` | **int** |  |
+| `iMaxLength` | **int**  |  |
 
 
 [[go to top]](#formcolor)
@@ -243,7 +243,7 @@ public FormInput::setPlaceholder(string $strPlaceholder) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPlaceholder` | **string** |  |
+| `strPlaceholder` | **string**  |  |
 
 
 [[go to top]](#formcolor)
@@ -265,8 +265,8 @@ handler is called with the name of the element the select-button belongs to.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strImg` | **string** | image to display (leave blank for default 'search' - button) |
-| `strTitle` | **string** | (default = '') |
+| `strImg` | **string**  | image to display (leave blank for default 'search' - button) |
+| `strTitle` | **string**  | (default = '') |
 
 
 **See Also:**
@@ -288,7 +288,7 @@ public FormInput::setSuffix(string $strSuffix) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strSuffix` | **string** |  |
+| `strSuffix` | **string**  |  |
 
 
 [[go to top]](#formcolor)
@@ -307,7 +307,7 @@ public FormElement::setTitle(string $strTitle) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strTitle` | **string** |  |
+| `strTitle` | **string**  |  |
 
 
 [[go to top]](#formcolor)

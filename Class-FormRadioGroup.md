@@ -4,7 +4,7 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./Class-FormInput)**
 
 ---
 
-**Group of radio buttons.**
+### Group of radio buttons.
 
 
 
@@ -45,8 +45,8 @@ public FormRadioGroup::__construct(string $strName, int $wFlags)
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | name AND id of the element |
-| `wFlags` | **int** | (default: 0) |
+| `strName` | **string**  | name AND id of the element |
+| `wFlags` | **int**  | (default: 0) |
 
 
 [[go to top]](#formradiogroup)
@@ -66,7 +66,7 @@ attempt is made to determine an assigned list via the data provider.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `aOptions` | **array** |  |
+| `aOptions` | **array**  |  |
 
 
 [[go to top]](#formradiogroup)
@@ -90,8 +90,8 @@ If the attribute allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | attribute name |
-| `strValue` | **string** | attribute value |
+| `strName` | **string**  | attribute name |
+| `strValue` | **string**  | attribute value |
 
 
 [[go to top]](#formradiogroup)
@@ -110,7 +110,7 @@ Class is added to the existing classname separated with a blank
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strClass` | **string** |  |
+| `strClass` | **string**  |  |
 
 
 [[go to top]](#formradiogroup)
@@ -129,7 +129,7 @@ public FormElement::addFlags(int $wFlags) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `wFlags` | **int** |  |
+| `wFlags` | **int**  |  |
 
 
 [[go to top]](#formradiogroup)
@@ -148,8 +148,8 @@ If the style allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | style |
-| `strValue` | **string** | value |
+| `strName` | **string**  | style |
+| `strValue` | **string**  | value |
 
 
 [[go to top]](#formradiogroup)
@@ -168,7 +168,7 @@ Any previously setting will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strClass` | **string** |  |
+| `strClass` | **string**  |  |
 
 
 [[go to top]](#formradiogroup)
@@ -189,7 +189,7 @@ Only available, if the richfilemanager is configured.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strExpandFolder` | **string** |  |
+| `strExpandFolder` | **string**  |  |
 
 
 **See Also:**
@@ -211,7 +211,7 @@ public FormElement::setID(string $strID) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strID` | **string** |  |
+| `strID` | **string**  |  |
 
 
 [[go to top]](#formradiogroup)
@@ -230,7 +230,7 @@ public FormInput::setMaxLength(int $iMaxLength) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `iMaxLength` | **int** |  |
+| `iMaxLength` | **int**  |  |
 
 
 [[go to top]](#formradiogroup)
@@ -249,7 +249,7 @@ public FormInput::setPlaceholder(string $strPlaceholder) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPlaceholder` | **string** |  |
+| `strPlaceholder` | **string**  |  |
 
 
 [[go to top]](#formradiogroup)
@@ -271,8 +271,8 @@ handler is called with the name of the element the select-button belongs to.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strImg` | **string** | image to display (leave blank for default 'search' - button) |
-| `strTitle` | **string** | (default = '') |
+| `strImg` | **string**  | image to display (leave blank for default 'search' - button) |
+| `strTitle` | **string**  | (default = '') |
 
 
 **See Also:**
@@ -294,7 +294,7 @@ public FormInput::setSuffix(string $strSuffix) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strSuffix` | **string** |  |
+| `strSuffix` | **string**  |  |
 
 
 [[go to top]](#formradiogroup)
@@ -313,7 +313,7 @@ public FormElement::setTitle(string $strTitle) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strTitle` | **string** |  |
+| `strTitle` | **string**  |  |
 
 
 [[go to top]](#formradiogroup)

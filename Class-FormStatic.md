@@ -4,7 +4,7 @@ Parent class:    **[\SKien\Formgenerator\FormElement](./Class-FormElement)
 
 ---
 
-**Static Text element.**
+### Static Text element.
 
 The FormStatic element can be used for different purposes:
 - just for the normal output of a text
@@ -52,9 +52,9 @@ public FormStatic::__construct(string $strText, int $wFlags, string $strLabelFor
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strText` | **string** | text to display |
-| `wFlags` | **int** | any combination of FormFlag constants |
-| `strLabelFor` | **string** | crate label for this element |
+| `strText` | **string**  | text to display |
+| `wFlags` | **int**  | any combination of FormFlag constants |
+| `strLabelFor` | **string**  | crate label for this element |
 
 
 [[go to top]](#formstatic)
@@ -73,7 +73,7 @@ public FormStatic::setLabelFor(string $strLabelFor) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strLabelFor` | **string** |  |
+| `strLabelFor` | **string**  |  |
 
 
 [[go to top]](#formstatic)
@@ -97,8 +97,8 @@ If the attribute allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | attribute name |
-| `strValue` | **string** | attribute value |
+| `strName` | **string**  | attribute name |
+| `strValue` | **string**  | attribute value |
 
 
 [[go to top]](#formstatic)
@@ -117,7 +117,7 @@ Class is added to the existing classname separated with a blank
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strClass` | **string** |  |
+| `strClass` | **string**  |  |
 
 
 [[go to top]](#formstatic)
@@ -136,7 +136,7 @@ public FormElement::addFlags(int $wFlags) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `wFlags` | **int** |  |
+| `wFlags` | **int**  |  |
 
 
 [[go to top]](#formstatic)
@@ -155,8 +155,8 @@ If the style allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | style |
-| `strValue` | **string** | value |
+| `strName` | **string**  | style |
+| `strValue` | **string**  | value |
 
 
 [[go to top]](#formstatic)
@@ -175,7 +175,7 @@ Any previously setting will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strClass` | **string** |  |
+| `strClass` | **string**  |  |
 
 
 [[go to top]](#formstatic)
@@ -194,7 +194,7 @@ public FormElement::setID(string $strID) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strID` | **string** |  |
+| `strID` | **string**  |  |
 
 
 [[go to top]](#formstatic)
@@ -213,7 +213,7 @@ public FormElement::setTitle(string $strTitle) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strTitle` | **string** |  |
+| `strTitle` | **string**  |  |
 
 
 [[go to top]](#formstatic)

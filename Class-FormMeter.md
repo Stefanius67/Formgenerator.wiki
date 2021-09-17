@@ -4,7 +4,7 @@ Parent class:    **[\SKien\Formgenerator\FormInput](./Class-FormInput)**
 
 ---
 
-**Meter element.**
+### Meter element.
 
 The meter element represents a scalar measurement within a known range
 (defined by min/max), or a fractional value (also known as a gauge). <br/>
@@ -76,11 +76,11 @@ public FormMeter::__construct(string $strName, string $strWidth, float $fltMin =
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | name of the Element |
-| `strWidth` | **string** | width |
-| `fltMin` | **float** | min value |
-| `fltMax` | **float** | max value |
-| `wFlags` | **int** | any combination of FormFlag constants |
+| `strName` | **string**  | name of the Element |
+| `strWidth` | **string**  | width |
+| `fltMin` | **float**  | min value |
+| `fltMax` | **float**  | max value |
+| `wFlags` | **int**  | any combination of FormFlag constants |
 
 
 [[go to top]](#formmeter)
@@ -99,9 +99,9 @@ public FormMeter::setMessureRange(float $fltLow, float $fltHigh, float $fltOpt =
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `fltLow` | **float** |  |
-| `fltHigh` | **float** |  |
-| `fltOpt` | **float** |  |
+| `fltLow` | **float**  |  |
+| `fltHigh` | **float**  |  |
+| `fltOpt` | **float**  |  |
 
 
 [[go to top]](#formmeter)
@@ -120,8 +120,8 @@ public FormMeter::setMinMax(float $fltMin, float $fltMax) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `fltMin` | **float** |  |
-| `fltMax` | **float** |  |
+| `fltMin` | **float**  |  |
+| `fltMax` | **float**  |  |
 
 
 [[go to top]](#formmeter)
@@ -145,8 +145,8 @@ If the attribute allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | attribute name |
-| `strValue` | **string** | attribute value |
+| `strName` | **string**  | attribute name |
+| `strValue` | **string**  | attribute value |
 
 
 [[go to top]](#formmeter)
@@ -165,7 +165,7 @@ Class is added to the existing classname separated with a blank
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strClass` | **string** |  |
+| `strClass` | **string**  |  |
 
 
 [[go to top]](#formmeter)
@@ -184,7 +184,7 @@ public FormElement::addFlags(int $wFlags) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `wFlags` | **int** |  |
+| `wFlags` | **int**  |  |
 
 
 [[go to top]](#formmeter)
@@ -203,8 +203,8 @@ If the style allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | style |
-| `strValue` | **string** | value |
+| `strName` | **string**  | style |
+| `strValue` | **string**  | value |
 
 
 [[go to top]](#formmeter)
@@ -223,7 +223,7 @@ Any previously setting will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strClass` | **string** |  |
+| `strClass` | **string**  |  |
 
 
 [[go to top]](#formmeter)
@@ -244,7 +244,7 @@ Only available, if the richfilemanager is configured.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strExpandFolder` | **string** |  |
+| `strExpandFolder` | **string**  |  |
 
 
 **See Also:**
@@ -266,7 +266,7 @@ public FormElement::setID(string $strID) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strID` | **string** |  |
+| `strID` | **string**  |  |
 
 
 [[go to top]](#formmeter)
@@ -285,7 +285,7 @@ public FormInput::setMaxLength(int $iMaxLength) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `iMaxLength` | **int** |  |
+| `iMaxLength` | **int**  |  |
 
 
 [[go to top]](#formmeter)
@@ -304,7 +304,7 @@ public FormInput::setPlaceholder(string $strPlaceholder) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPlaceholder` | **string** |  |
+| `strPlaceholder` | **string**  |  |
 
 
 [[go to top]](#formmeter)
@@ -326,8 +326,8 @@ handler is called with the name of the element the select-button belongs to.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strImg` | **string** | image to display (leave blank for default 'search' - button) |
-| `strTitle` | **string** | (default = '') |
+| `strImg` | **string**  | image to display (leave blank for default 'search' - button) |
+| `strTitle` | **string**  | (default = '') |
 
 
 **See Also:**
@@ -349,7 +349,7 @@ public FormInput::setSuffix(string $strSuffix) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strSuffix` | **string** |  |
+| `strSuffix` | **string**  |  |
 
 
 [[go to top]](#formmeter)
@@ -368,7 +368,7 @@ public FormElement::setTitle(string $strTitle) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strTitle` | **string** |  |
+| `strTitle` | **string**  |  |
 
 
 [[go to top]](#formmeter)

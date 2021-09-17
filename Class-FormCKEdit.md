@@ -4,7 +4,7 @@ Parent class:    **[\SKien\Formgenerator\FormTextArea](./Class-FormTextAre
 
 ---
 
-**WYSIWYG - HTML input using CKEditor.**
+### WYSIWYG - HTML input using CKEditor.
 
 uses CKEditor Version 4.15
 
@@ -88,10 +88,10 @@ public FormCKEdit::__construct(string $strName, int $iRows, string $strWidth = '
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** |  |
-| `iRows` | **int** |  |
-| `strWidth` | **string** |  |
-| `wFlags` | **int** |  |
+| `strName` | **string**  |  |
+| `iRows` | **int**  |  |
+| `strWidth` | **string**  |  |
+| `wFlags` | **int**  |  |
 
 
 [[go to top]](#formckedit)
@@ -111,10 +111,10 @@ containing this CKEditor.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | Name (Text) of the Button |
-| `strFunction` | **string** | JS-Function to handle click (func gets editor as paramter) |
-| `strIcon` | **string** | Icon for the button |
-| `iType` | **int** | Type of the button (FormCKEdit::BTN_TEXT, FormCKEdit::BTN_ICON or FormCKEdit::BTN_TXET_ICON) |
+| `strName` | **string**  | Name (Text) of the Button |
+| `strFunction` | **string**  | JS-Function to handle click (func gets editor as paramter) |
+| `strIcon` | **string**  | Icon for the button |
+| `iType` | **int**  | Type of the button (FormCKEdit::BTN_TEXT, FormCKEdit::BTN_ICON or FormCKEdit::BTN_TXET_ICON) |
 
 
 [[go to top]](#formckedit)
@@ -133,8 +133,8 @@ public static FormCKEdit::fromXML(\DOMElement $oXMLElement, \SKien\Formgenerator
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
-| `oFormParent` | **\SKien\Formgenerator\FormCollection** |  |
+| `oXMLElement` | **\DOMElement**  |  |
+| `oFormParent` | **\SKien\Formgenerator\FormCollection**  |  |
 
 **Return Type:** *?\SKien\Formgenerator\FormElement*
 
@@ -193,7 +193,7 @@ public FormCKEdit::readAdditionalXML(\DOMElement $oXMLElement) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `oXMLElement` | **\DOMElement** |  |
+| `oXMLElement` | **\DOMElement**  |  |
 
 
 **See Also:**
@@ -215,7 +215,7 @@ public FormCKEdit::setAllowedContent(string $strAllowedContent = '') : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strAllowedContent` | **string** | leave empty to allow everything (default) |
+| `strAllowedContent` | **string**  | leave empty to allow everything (default) |
 
 
 [[go to top]](#formckedit)
@@ -236,7 +236,7 @@ used for the display here in the editor.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strBodyID` | **string** |  |
+| `strBodyID` | **string**  |  |
 
 
 [[go to top]](#formckedit)
@@ -255,7 +255,7 @@ public FormCKEdit::setBrowseFolderImageLinkURL(string $strBrowseFolderImageLinkU
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strBrowseFolderImageLinkURL` | **string** |  |
+| `strBrowseFolderImageLinkURL` | **string**  |  |
 
 
 [[go to top]](#formckedit)
@@ -274,7 +274,7 @@ public FormCKEdit::setBrowseFolderImageURL(string $strBrowseFolderImageURL) : vo
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strBrowseFolderImageURL` | **string** |  |
+| `strBrowseFolderImageURL` | **string**  |  |
 
 
 [[go to top]](#formckedit)
@@ -293,7 +293,7 @@ public FormCKEdit::setBrowseFolderLinkURL(string $strBrowseFolderLinkURL) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strBrowseFolderLinkURL` | **string** |  |
+| `strBrowseFolderLinkURL` | **string**  |  |
 
 
 [[go to top]](#formckedit)
@@ -312,7 +312,7 @@ public FormCKEdit::setContentsCss(string $strContentsCss) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strContentsCss` | **string** |  |
+| `strContentsCss` | **string**  |  |
 
 
 [[go to top]](#formckedit)
@@ -331,7 +331,7 @@ public FormCKEdit::setToolbar(int $lToolbar) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `lToolbar` | **int** |  |
+| `lToolbar` | **int**  |  |
 
 
 [[go to top]](#formckedit)
@@ -355,8 +355,8 @@ If the attribute allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | attribute name |
-| `strValue` | **string** | attribute value |
+| `strName` | **string**  | attribute name |
+| `strValue` | **string**  | attribute value |
 
 
 [[go to top]](#formckedit)
@@ -375,7 +375,7 @@ Class is added to the existing classname separated with a blank
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strClass` | **string** |  |
+| `strClass` | **string**  |  |
 
 
 [[go to top]](#formckedit)
@@ -394,7 +394,7 @@ public FormElement::addFlags(int $wFlags) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `wFlags` | **int** |  |
+| `wFlags` | **int**  |  |
 
 
 [[go to top]](#formckedit)
@@ -413,8 +413,8 @@ If the style allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | style |
-| `strValue` | **string** | value |
+| `strName` | **string**  | style |
+| `strValue` | **string**  | value |
 
 
 [[go to top]](#formckedit)
@@ -433,7 +433,7 @@ Any previously setting will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strClass` | **string** |  |
+| `strClass` | **string**  |  |
 
 
 [[go to top]](#formckedit)
@@ -454,7 +454,7 @@ Only available, if the richfilemanager is configured.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strExpandFolder` | **string** |  |
+| `strExpandFolder` | **string**  |  |
 
 
 **See Also:**
@@ -476,7 +476,7 @@ public FormElement::setID(string $strID) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strID` | **string** |  |
+| `strID` | **string**  |  |
 
 
 [[go to top]](#formckedit)
@@ -495,7 +495,7 @@ public FormInput::setMaxLength(int $iMaxLength) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `iMaxLength` | **int** |  |
+| `iMaxLength` | **int**  |  |
 
 
 [[go to top]](#formckedit)
@@ -514,7 +514,7 @@ public FormInput::setPlaceholder(string $strPlaceholder) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPlaceholder` | **string** |  |
+| `strPlaceholder` | **string**  |  |
 
 
 [[go to top]](#formckedit)
@@ -536,8 +536,8 @@ handler is called with the name of the element the select-button belongs to.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strImg` | **string** | image to display (leave blank for default 'search' - button) |
-| `strTitle` | **string** | (default = '') |
+| `strImg` | **string**  | image to display (leave blank for default 'search' - button) |
+| `strTitle` | **string**  | (default = '') |
 
 
 **See Also:**
@@ -559,7 +559,7 @@ public FormInput::setSuffix(string $strSuffix) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strSuffix` | **string** |  |
+| `strSuffix` | **string**  |  |
 
 
 [[go to top]](#formckedit)
@@ -578,7 +578,7 @@ public FormElement::setTitle(string $strTitle) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strTitle` | **string** |  |
+| `strTitle` | **string**  |  |
 
 
 [[go to top]](#formckedit)

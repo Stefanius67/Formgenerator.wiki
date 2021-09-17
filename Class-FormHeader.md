@@ -4,7 +4,7 @@ Parent class:    **[\SKien\Formgenerator\FormElement](./Class-FormElement)
 
 ---
 
-**Class to display a header line inside of the form.**
+### Class to display a header line inside of the form.
 
 
 
@@ -31,7 +31,7 @@ Parent class:    **[\SKien\Formgenerator\FormElement](./Class-FormElement)
 Create header element.
 
 ```php
-public FormHeader::__construct(string $strText, \SKien\Formgenerator\number $iLevel = 2)
+public FormHeader::__construct(string $strText, int $iLevel = 2)
 ```
 
 
@@ -39,8 +39,8 @@ public FormHeader::__construct(string $strText, \SKien\Formgenerator\number $iLe
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strText` | **string** | Text to display |
-| `iLevel` | **\SKien\Formgenerator\number** | level of the header (&lt;h1&gt; ... &lt;h5&gt;) |
+| `strText` | **string**  | Text to display |
+| `iLevel` | **int**  | level of the header (&lt;h1&gt; ... &lt;h5&gt;) |
 
 
 [[go to top]](#formheader)
@@ -64,8 +64,8 @@ If the attribute allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | attribute name |
-| `strValue` | **string** | attribute value |
+| `strName` | **string**  | attribute name |
+| `strValue` | **string**  | attribute value |
 
 
 [[go to top]](#formheader)
@@ -84,7 +84,7 @@ Class is added to the existing classname separated with a blank
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strClass` | **string** |  |
+| `strClass` | **string**  |  |
 
 
 [[go to top]](#formheader)
@@ -103,7 +103,7 @@ public FormElement::addFlags(int $wFlags) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `wFlags` | **int** |  |
+| `wFlags` | **int**  |  |
 
 
 [[go to top]](#formheader)
@@ -122,8 +122,8 @@ If the style allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | style |
-| `strValue` | **string** | value |
+| `strName` | **string**  | style |
+| `strValue` | **string**  | value |
 
 
 [[go to top]](#formheader)
@@ -142,7 +142,7 @@ Any previously setting will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strClass` | **string** |  |
+| `strClass` | **string**  |  |
 
 
 [[go to top]](#formheader)
@@ -161,7 +161,7 @@ public FormElement::setID(string $strID) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strID` | **string** |  |
+| `strID` | **string**  |  |
 
 
 [[go to top]](#formheader)
@@ -180,7 +180,7 @@ public FormElement::setTitle(string $strTitle) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strTitle` | **string** |  |
+| `strTitle` | **string**  |  |
 
 
 [[go to top]](#formheader)

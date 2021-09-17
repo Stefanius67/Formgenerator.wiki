@@ -4,7 +4,7 @@ Parent class:    **[\SKien\Formgenerator\FormElement](./Class-FormElement)
 
 ---
 
-**Button-Box with standard buttons to control the form.**
+### Button-Box with standard buttons to control the form.
 
 Supports the most used 'control' buttons for a form like
 `[OK]` `[Save]` `[Cancel]` ... <br/>
@@ -73,8 +73,8 @@ public FormButtonBox::__construct(int $iBtns, int $wFlags)
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `iBtns` | **int** | any combination of the FormButtonBox::XXX constants |
-| `wFlags` | **int** | any combination of FormFlag constants |
+| `iBtns` | **int**  | any combination of the FormButtonBox::XXX constants |
+| `wFlags` | **int**  | any combination of FormFlag constants |
 
 
 [[go to top]](#formbuttonbox)
@@ -96,10 +96,10 @@ Position of the button inside the box can be specified with the param $iAfterBtn
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strText` | **string** | Test to display |
-| `strID` | **string** | ID of the button |
-| `iAfterBtn` | **int** | Position where to insert in the range of buttons |
-| `bSubmit` | **bool** | if true, the button submits the form. |
+| `strText` | **string**  | Test to display |
+| `strID` | **string**  | ID of the button |
+| `iAfterBtn` | **int**  | Position where to insert in the range of buttons |
+| `bSubmit` | **bool**  | if true, the button submits the form. |
 
 
 [[go to top]](#formbuttonbox)
@@ -123,8 +123,8 @@ If the attribute allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | attribute name |
-| `strValue` | **string** | attribute value |
+| `strName` | **string**  | attribute name |
+| `strValue` | **string**  | attribute value |
 
 
 [[go to top]](#formbuttonbox)
@@ -143,7 +143,7 @@ Class is added to the existing classname separated with a blank
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strClass` | **string** |  |
+| `strClass` | **string**  |  |
 
 
 [[go to top]](#formbuttonbox)
@@ -162,7 +162,7 @@ public FormElement::addFlags(int $wFlags) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `wFlags` | **int** |  |
+| `wFlags` | **int**  |  |
 
 
 [[go to top]](#formbuttonbox)
@@ -181,8 +181,8 @@ If the style allready exist, the value will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** | style |
-| `strValue` | **string** | value |
+| `strName` | **string**  | style |
+| `strValue` | **string**  | value |
 
 
 [[go to top]](#formbuttonbox)
@@ -201,7 +201,7 @@ Any previously setting will be overwritten.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strClass` | **string** |  |
+| `strClass` | **string**  |  |
 
 
 [[go to top]](#formbuttonbox)
@@ -220,7 +220,7 @@ public FormElement::setID(string $strID) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strID` | **string** |  |
+| `strID` | **string**  |  |
 
 
 [[go to top]](#formbuttonbox)
@@ -239,7 +239,7 @@ public FormElement::setTitle(string $strTitle) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strTitle` | **string** |  |
+| `strTitle` | **string**  |  |
 
 
 [[go to top]](#formbuttonbox)
